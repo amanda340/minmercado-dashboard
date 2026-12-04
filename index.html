@@ -239,13 +239,13 @@ function copiarJanelaNoturna(btn) {
   const jn = window.JANELA_NOTURNA;
   if (!jn) return;
   const fmtDia = dt => dt.toLocaleDateString('pt-BR', {timeZone:'America/Sao_Paulo'});
-  const fmtHoraBRT = dt => parseInt(dt.toLocaleString('en-GB', {timeZone:'America/Sao_Paulo', hour:'2-digit', hour12:false}), 10);
+  const fmtHoraBRT = dt => { const [h, m] = dt.toLocaleTimeString('en-GB', {timeZone:'America/Sao_Paulo', hour:'2-digit', minute:'2-digit', hourCycle:'h23'}).split(':'); return Number(h) + 'h' + (m === '00' ? '' : m); };
   const inicioD = new Date(jn.inicio);
   const fimD = new Date(jn.fim);
   const hIni = fmtHoraBRT(inicioD);
   const hFim = fmtHoraBRT(fimD);
   const linhas = (jn.itens||[]).map(i => `- *${i.nome}*: ${i.qtd}`).join('\n') || '(nenhuma venda)';
-  const texto = `📦 *Vendas ${fmtDia(inicioD)} ${hIni}h → ${fmtDia(fimD)} ${hFim}h*\n\n${linhas}\n\n*Total: ${jn.total_unidades||0} unidades* (${jn.total_transacoes||0} vendas)`;
+  const texto = `📦 *Vendas ${fmtDia(inicioD)} ${hIni} → ${fmtDia(fimD)} ${hFim}*\n\n${linhas}\n\n*Total: ${jn.total_unidades||0} unidades* (${jn.total_transacoes||0} vendas)`;
   const marcarCopiado = () => {
     const original = btn.textContent;
     btn.textContent = '✅ Copiado!';
@@ -442,7 +442,7 @@ function renderDashboard() {
       const inicioD = new Date(jn.inicio);
       const fimD = new Date(jn.fim);
       const fmtDia = dt => dt.toLocaleDateString('pt-BR', {timeZone:'America/Sao_Paulo'});
-      const fmtHoraBRT = dt => parseInt(dt.toLocaleString('en-GB', {timeZone:'America/Sao_Paulo', hour:'2-digit', hour12:false}), 10);
+      const fmtHoraBRT = dt => { const [h, m] = dt.toLocaleTimeString('en-GB', {timeZone:'America/Sao_Paulo', hour:'2-digit', minute:'2-digit', hourCycle:'h23'}).split(':'); return Number(h) + 'h' + (m === '00' ? '' : m); };
       const hIni = fmtHoraBRT(inicioD);
       const hFim = fmtHoraBRT(fimD);
       const rows = (jn.itens||[]).length ? jn.itens.map(i => `
@@ -451,7 +451,7 @@ function renderDashboard() {
           <span style="font-family:var(--mono);font-weight:700">${i.qtd}</span>
         </div>`).join('') : `<div style="color:var(--muted);font-size:12px;text-align:center;padding:12px">Nenhuma venda nessa janela</div>`;
       return `
-      <div class="section-title">Consolidado da madrugada <span class="card-badge">${fmtDia(inicioD)} ${hIni}h → ${fmtDia(fimD)} ${hFim}h</span></div>
+      <div class="section-title">Consolidado da madrugada <span class="card-badge">${fmtDia(inicioD)} ${hIni} → ${fmtDia(fimD)} ${hFim}</span></div>
       <div class="card" style="margin-bottom:20px">
         <div class="card-title">
           <span><span style="color:var(--accent);font-weight:700">${jn.total_unidades||0} unidades vendidas</span> <span style="color:var(--muted);font-weight:400">(${jn.total_transacoes||0} vendas)</span></span>
