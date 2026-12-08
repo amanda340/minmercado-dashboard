@@ -244,8 +244,8 @@ function copiarJanelaNoturna(btn) {
   const fimD = new Date(jn.fim);
   const hIni = fmtHoraBRT(inicioD);
   const hFim = fmtHoraBRT(fimD);
-  const linhas = (jn.itens||[]).map(i => `- *${i.nome}*: ${i.qtd} (Portaria: ${i.qtd_principal||0} | Nr: ${i.qtd_nr||0})`).join('\n') || '(nenhuma venda)';
-  const texto = `📦 *Vendas ${fmtDia(inicioD)} ${hIni} → ${fmtDia(fimD)} ${hFim}*\n\n${linhas}\n\n*Total: ${jn.total_unidades||0} unidades* (${jn.total_transacoes||0} vendas)\n*Portaria principal: ${jn.total_principal||0}* | *Nr (24h): ${jn.total_nr||0}*`;
+  const linhas = (jn.itens||[]).map(i => `- *${i.nome}*: ${i.qtd} (Principal: ${i.qtd_principal||0} | NR: ${i.qtd_nr||0})`).join('\n') || '(nenhuma venda)';
+  const texto = `📦 *Vendas ${fmtDia(inicioD)} ${hIni} → ${fmtDia(fimD)} ${hFim}*\n\n${linhas}\n\n*Total: ${jn.total_unidades||0} unidades* (${jn.total_transacoes||0} vendas)\n*Principal: ${jn.total_principal||0}* | *NR: ${jn.total_nr||0}*`;
   const marcarCopiado = () => {
     const original = btn.textContent;
     btn.textContent = '✅ Copiado!';
@@ -448,7 +448,7 @@ function renderDashboard() {
       const rows = (jn.itens||[]).length ? jn.itens.map(i => `
         <div style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid var(--border);font-size:12px">
           <span style="font-weight:700;flex:1">${i.nome}</span>
-          <span style="font-family:var(--mono);font-weight:700;width:56px;text-align:right">${i.qtd}</span>
+          <span style="font-family:var(--mono);font-weight:700;width:56px;text-align:right;background:color-mix(in srgb,var(--accent) 22%,transparent);border-radius:6px;padding:2px 6px;">${i.qtd}</span>
           <span style="font-family:var(--mono);width:72px;text-align:right">${i.qtd_principal||0}</span>
           <span style="font-family:var(--mono);width:56px;text-align:right">${i.qtd_nr||0}</span>
         </div>`).join('') : `<div style="color:var(--muted);font-size:12px;text-align:center;padding:12px">Nenhuma venda nessa janela</div>`;
@@ -462,15 +462,15 @@ function renderDashboard() {
         <div style="display:flex;justify-content:space-between;padding:4px 0 6px;border-bottom:1px solid var(--border);font-size:10px;color:var(--muted);font-weight:700;text-transform:uppercase">
           <span style="flex:1">Produto</span>
           <span style="width:56px;text-align:right">Total</span>
-          <span style="width:72px;text-align:right">Portaria</span>
-          <span style="width:56px;text-align:right">Nr 24h</span>
+          <span style="width:72px;text-align:right">Principal</span>
+          <span style="width:56px;text-align:right">NR</span>
         </div>
         <div style="max-height:260px;overflow-y:auto">${rows}</div>
-        <div style="display:flex;justify-content:space-between;padding:8px 0 0;font-size:12px;font-weight:700">
-          <span style="flex:1">Total de unidades</span>
-          <span style="font-family:var(--mono);width:56px;text-align:right;color:var(--accent)">${jn.total_unidades||0}</span>
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:0;margin-top:8px;padding:6px 0;font-size:13px;font-weight:700;background:color-mix(in srgb,var(--accent) 22%,transparent);border-radius:8px">
+          <span style="flex:1;padding-left:8px">Total de unidades</span>
+          <span style="font-family:var(--mono);width:56px;text-align:right">${jn.total_unidades||0}</span>
           <span style="font-family:var(--mono);width:72px;text-align:right">${jn.total_principal||0}</span>
-          <span style="font-family:var(--mono);width:56px;text-align:right">${jn.total_nr||0}</span>
+          <span style="font-family:var(--mono);width:56px;text-align:right;padding-right:8px">${jn.total_nr||0}</span>
         </div>
       </div>`;
     })()}
