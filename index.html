@@ -459,11 +459,11 @@ function renderDashboard() {
           <span><span style="color:var(--accent);font-weight:700">${jn.total_unidades||0} unidades vendidas</span> <span style="color:var(--muted);font-weight:400">(${jn.total_transacoes||0} vendas)</span></span>
           <button id="btn-copiar-jn" onclick="copiarJanelaNoturna(this)" style="background:var(--accent);border:none;color:#000;font-weight:700;padding:6px 14px;border-radius:8px;cursor:pointer;font-size:12px">📋 Copiar</button>
         </div>
-        <div style="display:flex;align-items:stretch;border-bottom:1px solid var(--border);font-size:10px;color:var(--muted);font-weight:700;text-transform:uppercase">
-          <span style="flex:1;padding:6px 0">Produto</span>
-          <span style="width:64px;display:flex;align-items:center;justify-content:flex-end;padding:6px 8px;background:rgba(91,156,246,.22);border-radius:8px 8px 0 0">Total</span>
-          <span style="width:72px;display:flex;align-items:center;justify-content:flex-end;padding:6px 0">Principal</span>
-          <span style="width:56px;display:flex;align-items:center;justify-content:flex-end;padding:6px 0">NR</span>
+        <div style="display:flex;align-items:stretch;border-bottom:1px solid var(--border);font-size:13px;color:var(--text);font-weight:800;text-transform:uppercase;letter-spacing:.04em;border-bottom:2px solid var(--accent)">
+          <span style="flex:1;padding:9px 0">Produto</span>
+          <span style="width:64px;display:flex;align-items:center;justify-content:flex-end;padding:9px 8px;background:rgba(91,156,246,.22);border-radius:8px 8px 0 0">Total</span>
+          <span style="width:72px;display:flex;align-items:center;justify-content:flex-end;padding:9px 0">Principal</span>
+          <span style="width:56px;display:flex;align-items:center;justify-content:flex-end;padding:9px 0">NR</span>
         </div>
         <div style="max-height:260px;overflow-y:auto">${rows}</div>
         <div style="display:flex;justify-content:space-between;align-items:center;gap:0;margin-top:8px;padding:6px 0;font-size:13px;font-weight:700;background:color-mix(in srgb,var(--accent) 22%,transparent);border-radius:8px">
