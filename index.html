@@ -467,10 +467,11 @@ function renderDashboard() {
       const hFim = fmtHoraBRT(fimD);
       const vz = jnVisao(jn);
       const todos = vz.f === 'todos';
+      const cw = todos ? 64 : 100;
       const rows = vz.itens.length ? vz.itens.map(i => `
         <div style="display:flex;align-items:stretch;border-bottom:1px solid var(--border);font-size:12px">
           <span style="font-weight:700;flex:1;padding:5px 0">${i.nome}</span>
-          <span style="font-family:var(--mono);font-weight:700;width:64px;display:flex;align-items:center;justify-content:flex-end;padding:5px 8px;background:rgba(110,175,255,.38)">${vz.val(i)}</span>
+          <span style="font-family:var(--mono);font-weight:700;width:${cw}px;display:flex;align-items:center;justify-content:flex-end;padding:5px 8px;background:rgba(110,175,255,.38)">${vz.val(i)}</span>
           ${todos ? `<span style="font-family:var(--mono);width:88px;display:flex;align-items:center;justify-content:flex-end;padding:5px 0">${i.qtd_principal||0}</span>
           <span style="font-family:var(--mono);width:48px;display:flex;align-items:center;justify-content:flex-end;padding:5px 0">${i.qtd_nr||0}</span>` : ''}
         </div>`).join('') : `<div style="color:var(--muted);font-size:12px;text-align:center;padding:12px">Nenhuma venda nessa janela</div>`;
@@ -486,14 +487,14 @@ function renderDashboard() {
         <div style="display:flex;gap:6px;margin:4px 0 12px">${pill('todos','Todos')}${pill('principal','Principal')}${pill('nr','NR')}</div>
         <div style="display:flex;align-items:stretch;font-size:12px;color:var(--text);font-weight:800;text-transform:uppercase;letter-spacing:.02em;border-bottom:2px solid var(--accent)">
           <span style="flex:1;padding:9px 0">Produto</span>
-          <span style="width:64px;display:flex;align-items:center;justify-content:flex-end;padding:9px 8px;background:rgba(110,175,255,.38);border-radius:8px 8px 0 0">${todos ? 'Total' : vz.rotulo}</span>
+          <span style="width:${cw}px;display:flex;align-items:center;justify-content:flex-end;padding:9px 8px;white-space:nowrap;background:rgba(110,175,255,.38);border-radius:8px 8px 0 0">${todos ? 'Total' : vz.rotulo}</span>
           ${todos ? `<span style="width:88px;display:flex;align-items:center;justify-content:flex-end;padding:9px 0">Principal</span>
           <span style="width:48px;display:flex;align-items:center;justify-content:flex-end;padding:9px 0">NR</span>` : ''}
         </div>
         <div style="max-height:260px;overflow-y:auto">${rows}</div>
         <div style="display:flex;align-items:stretch;margin-top:8px;font-size:13px;font-weight:700">
           <span style="flex:1;padding:8px 0 8px 10px;background:rgba(110,175,255,.38);border-radius:8px 0 0 8px">Total de unidades</span>
-          <span style="font-family:var(--mono);width:64px;display:flex;align-items:center;justify-content:flex-end;padding:8px 8px;background:rgba(110,175,255,.38);border-radius:0 8px 8px 0">${vz.total}</span>
+          <span style="font-family:var(--mono);width:${cw}px;display:flex;align-items:center;justify-content:flex-end;padding:8px 8px;background:rgba(110,175,255,.38);border-radius:0 8px 8px 0">${vz.total}</span>
           ${todos ? `<span style="font-family:var(--mono);width:88px;display:flex;align-items:center;justify-content:flex-end;padding:8px 0">${jn.total_principal||0}</span>
           <span style="font-family:var(--mono);width:48px;display:flex;align-items:center;justify-content:flex-end;padding:8px 0">${jn.total_nr||0}</span>` : ''}
         </div>
