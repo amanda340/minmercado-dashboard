@@ -448,7 +448,7 @@ function renderDashboard() {
       const rows = (jn.itens||[]).length ? jn.itens.map(i => `
         <div style="display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid var(--border);font-size:12px">
           <span style="font-weight:700;flex:1">${i.nome}</span>
-          <span style="font-family:var(--mono);font-weight:700;width:56px;text-align:right;background:color-mix(in srgb,var(--accent) 22%,transparent);border-radius:6px;padding:2px 6px;">${i.qtd}</span>
+          <span style="font-family:var(--mono);font-weight:700;width:56px;text-align:right">${i.qtd}</span>
           <span style="font-family:var(--mono);width:72px;text-align:right">${i.qtd_principal||0}</span>
           <span style="font-family:var(--mono);width:56px;text-align:right">${i.qtd_nr||0}</span>
         </div>`).join('') : `<div style="color:var(--muted);font-size:12px;text-align:center;padding:12px">Nenhuma venda nessa janela</div>`;
