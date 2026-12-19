@@ -1,13 +1,13 @@
 {
   "hoje": {
-    "faturamento": 367.03,
-    "faturamento_delta": -76.2,
-    "ticket_medio": 11.12,
-    "ticket_delta": -3.6,
-    "transacoes": 33,
-    "transacoes_delta": -75.4,
-    "margem_media": 43.7,
-    "margem_delta": 1.6,
+    "faturamento": 735.34,
+    "faturamento_delta": -52.4,
+    "ticket_medio": 10.21,
+    "ticket_delta": -11.4,
+    "transacoes": 72,
+    "transacoes_delta": -46.3,
+    "margem_media": 44.3,
+    "margem_delta": 3,
     "por_hora": [
       11,
       9,
@@ -17,12 +17,12 @@
       8,
       2,
       2,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
+      5,
+      8,
+      8,
+      4,
+      11,
+      3,
       0,
       0,
       0,
@@ -43,12 +43,12 @@
       8,
       1,
       2,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
+      5,
+      8,
+      8,
+      3,
+      11,
+      3,
       0,
       0,
       0,
@@ -72,7 +72,7 @@
       0,
       0,
       0,
-      0,
+      1,
       0,
       0,
       0,
@@ -94,6 +94,36 @@
         "margem": 38
       },
       {
+        "nome": "BUDWEISER CERVEJA 330ML",
+        "vendas": 7,
+        "receita": 48.93,
+        "margem": 30
+      },
+      {
+        "nome": "NESTLÉ BEBIDA CREMOSA",
+        "vendas": 6,
+        "receita": 64.84,
+        "margem": 63
+      },
+      {
+        "nome": "FRESCA ÁGUA 510ML",
+        "vendas": 3,
+        "receita": 11.97,
+        "margem": 65
+      },
+      {
+        "nome": "DORITOS SALGADINHO DE MILHO COM QUEIJO-75G",
+        "vendas": 2,
+        "receita": 24.68,
+        "margem": 29
+      },
+      {
+        "nome": "RED BULL ENERGY DRINK COM TAURINA-250ML",
+        "vendas": 2,
+        "receita": 24.98,
+        "margem": 46
+      },
+      {
         "nome": "STELLA ARTOIS PURE GOLD 330 ML",
         "vendas": 2,
         "receita": 19.98,
@@ -106,49 +136,30 @@
         "margem": 50
       },
       {
-        "nome": "NESTLÉ BEBIDA CREMOSA",
+        "nome": "TABLETE AO LEITE COM CREME DE AVELÃ",
         "vendas": 2,
-        "receita": 20.88,
-        "margem": 62
+        "receita": 27.98,
+        "margem": 44
       },
       {
-        "nome": "FRESCA ÁGUA 510ML",
+        "nome": "TABLETE  BRANCO COM CREME DE AVELÃ",
         "vendas": 2,
-        "receita": 7.98,
-        "margem": 65
-      },
-      {
-        "nome": "TRAKINAS BISCOITO RECHEADO SABOR MORANGO FORTIFICADO COM CÁLCIO-126G",
-        "vendas": 1,
-        "receita": 4.99,
-        "margem": 35
-      },
-      {
-        "nome": "COCA-COLA REFRIGERANTE SABOR ORIGINAL -2L",
-        "vendas": 1,
-        "receita": 13.99,
-        "margem": 36
-      },
-      {
-        "nome": "RED BULL ENERGY DRINK COM TAURINA-250ML",
-        "vendas": 1,
-        "receita": 12.49,
-        "margem": 46
-      },
-      {
-        "nome": "FRESCOA ÁGUA MINERAL NATURAL SEM GÁS-1,5L",
-        "vendas": 1,
-        "receita": 5.99,
-        "margem": 58
-      },
-      {
-        "nome": "SADIA PIZZA MUSSARELA 440 G",
-        "vendas": 1,
-        "receita": 25.99,
-        "margem": 37
+        "receita": 27.98,
+        "margem": 44
       }
     ],
     "analise_margem": [
+      {
+        "nome": "NESTLÉ BEBIDA CREMOSA",
+        "margem": 63,
+        "tem_custo": true,
+        "giro": 6,
+        "receita": 64.84,
+        "lucro": 40.84,
+        "hora_pico": "10h",
+        "classificacao": "estrela",
+        "cls_label": "⭐ Prioridade"
+      },
       {
         "nome": "ENERGY MONST GREN",
         "margem": 50,
@@ -161,13 +172,35 @@
         "cls_label": "⭐ Prioridade"
       },
       {
-        "nome": "NESTLÉ BEBIDA CREMOSA",
-        "margem": 62,
+        "nome": "RED BULL ENERGY DRINK COM TAURINA-250ML",
+        "margem": 46,
         "tem_custo": true,
         "giro": 2,
-        "receita": 20.88,
-        "lucro": 12.88,
-        "hora_pico": "4h",
+        "receita": 24.98,
+        "lucro": 11.6,
+        "hora_pico": "0h",
+        "classificacao": "estrela",
+        "cls_label": "⭐ Prioridade"
+      },
+      {
+        "nome": "NATURAL ONE UVA 300 ML",
+        "margem": 56,
+        "tem_custo": true,
+        "giro": 2,
+        "receita": 15.98,
+        "lucro": 9,
+        "hora_pico": "8h",
+        "classificacao": "estrela",
+        "cls_label": "⭐ Prioridade"
+      },
+      {
+        "nome": "FRESCA ÁGUA 510ML",
+        "margem": 65,
+        "tem_custo": true,
+        "giro": 3,
+        "receita": 11.97,
+        "lucro": 7.8,
+        "hora_pico": "0h",
         "classificacao": "estrela",
         "cls_label": "⭐ Prioridade"
       },
@@ -183,6 +216,17 @@
         "cls_label": "⭐ Prioridade"
       },
       {
+        "nome": "RUFFLES BATATA FRITA ONDULADA ORIGINAL-68G",
+        "margem": 46,
+        "tem_custo": true,
+        "giro": 1,
+        "receita": 12.99,
+        "lucro": 6,
+        "hora_pico": "10h",
+        "classificacao": "estrela",
+        "cls_label": "⭐ Prioridade"
+      },
+      {
         "nome": "YOPRO CHOC 15 G",
         "margem": 46,
         "tem_custo": true,
@@ -190,6 +234,17 @@
         "receita": 12.99,
         "lucro": 6,
         "hora_pico": "5h",
+        "classificacao": "estrela",
+        "cls_label": "⭐ Prioridade"
+      },
+      {
+        "nome": "BIS OREO CAIXA",
+        "margem": 55,
+        "tem_custo": true,
+        "giro": 1,
+        "receita": 10.99,
+        "lucro": 6,
+        "hora_pico": "12h",
         "classificacao": "estrela",
         "cls_label": "⭐ Prioridade"
       },
@@ -205,24 +260,24 @@
         "cls_label": "⭐ Prioridade"
       },
       {
-        "nome": "RED BULL ENERGY DRINK COM TAURINA-250ML",
-        "margem": 46,
+        "nome": "NESTLÉ CAFÉ TORRADO EM GRÃOS",
+        "margem": 75,
         "tem_custo": true,
         "giro": 1,
-        "receita": 12.49,
-        "lucro": 5.8,
-        "hora_pico": "0h",
+        "receita": 7.99,
+        "lucro": 5.99,
+        "hora_pico": "9h",
         "classificacao": "estrela",
         "cls_label": "⭐ Prioridade"
       },
       {
-        "nome": "FRESCA ÁGUA 510ML",
-        "margem": 65,
+        "nome": "LEITE ITALAC 3%",
+        "margem": 54,
         "tem_custo": true,
-        "giro": 2,
-        "receita": 7.98,
-        "lucro": 5.2,
-        "hora_pico": "0h",
+        "giro": 1,
+        "receita": 9.99,
+        "lucro": 5.4,
+        "hora_pico": "8h",
         "classificacao": "estrela",
         "cls_label": "⭐ Prioridade"
       },
@@ -249,6 +304,28 @@
         "cls_label": "⭐ Prioridade"
       },
       {
+        "nome": "LAKA BARRINHA",
+        "margem": 53,
+        "tem_custo": true,
+        "giro": 1,
+        "receita": 6.99,
+        "lucro": 3.69,
+        "hora_pico": "12h",
+        "classificacao": "estrela",
+        "cls_label": "⭐ Prioridade"
+      },
+      {
+        "nome": "NESTLÉ WAFER  CHOCOLATE  LEITE- KITKAT-41,5G",
+        "margem": 47,
+        "tem_custo": true,
+        "giro": 1,
+        "receita": 7.49,
+        "lucro": 3.5,
+        "hora_pico": "12h",
+        "classificacao": "estrela",
+        "cls_label": "⭐ Prioridade"
+      },
+      {
         "nome": "FRESCOA ÁGUA MINERAL NATURAL SEM GÁS-1,5L",
         "margem": 58,
         "tem_custo": true,
@@ -260,136 +337,59 @@
         "cls_label": "⭐ Prioridade"
       },
       {
-        "nome": "BAUDUCCO BOLINHO SABOR GOTAS DE CHOCOLATE-40G",
-        "margem": 63,
+        "nome": "SUCRILHOS ORIGINAL 25G",
+        "margem": 57,
         "tem_custo": true,
         "giro": 1,
-        "receita": 3.99,
-        "lucro": 2.5,
-        "hora_pico": "6h",
+        "receita": 5.29,
+        "lucro": 3,
+        "hora_pico": "8h",
         "classificacao": "estrela",
         "cls_label": "⭐ Prioridade"
       },
       {
-        "nome": "HEINEKEN CERVEJA PURO MALTE COM ÁLCOOL-350ML",
-        "margem": 38,
-        "tem_custo": true,
-        "giro": 8,
-        "receita": 63.92,
-        "lucro": 24,
-        "hora_pico": "5h",
-        "classificacao": "volume",
-        "cls_label": "📦 Volume"
-      },
-      {
-        "nome": "CREPE PEITO DE PERU COM CATUPIRY",
-        "margem": 44,
+        "nome": "GUARA VITON AÇAÍ BEBIDA DE GUARANÁ ADOÇADA-500ML",
+        "margem": 60,
         "tem_custo": true,
         "giro": 1,
-        "receita": 23.99,
-        "lucro": 10.66,
-        "hora_pico": "0h",
-        "classificacao": "volume",
-        "cls_label": "📦 Volume"
+        "receita": 4.49,
+        "lucro": 2.7,
+        "hora_pico": "12h",
+        "classificacao": "estrela",
+        "cls_label": "⭐ Prioridade"
       },
       {
-        "nome": "PICOLÉ BROWNIE BACIO",
-        "margem": 40,
+        "nome": "FANTA REFRIGERANTE SABORIZADO COM FRUTAS SABOR UVA-350ML",
+        "margem": 46,
         "tem_custo": true,
         "giro": 1,
-        "receita": 23.99,
-        "lucro": 9.61,
-        "hora_pico": "1h",
-        "classificacao": "volume",
-        "cls_label": "📦 Volume"
-      },
-      {
-        "nome": "SADIA PIZZA MUSSARELA 440 G",
-        "margem": 37,
-        "tem_custo": true,
-        "giro": 1,
-        "receita": 25.99,
-        "lucro": 9.55,
-        "hora_pico": "5h",
-        "classificacao": "volume",
-        "cls_label": "📦 Volume"
-      },
-      {
-        "nome": "STELLA ARTOIS PURE GOLD 330 ML",
-        "margem": 35,
-        "tem_custo": true,
-        "giro": 2,
-        "receita": 19.98,
-        "lucro": 7,
-        "hora_pico": "0h",
-        "classificacao": "volume",
-        "cls_label": "📦 Volume"
-      },
-      {
-        "nome": "IPANEMA QUEIJO PRATO-150G",
-        "margem": 43,
-        "tem_custo": true,
-        "giro": 1,
-        "receita": 14.99,
-        "lucro": 6.5,
-        "hora_pico": "1h",
-        "classificacao": "volume",
-        "cls_label": "📦 Volume"
-      },
-      {
-        "nome": "LAYS SABOR SOUR",
-        "margem": 43,
-        "tem_custo": true,
-        "giro": 1,
-        "receita": 13.99,
-        "lucro": 6,
-        "hora_pico": "0h",
-        "classificacao": "volume",
-        "cls_label": "📦 Volume"
-      },
-      {
-        "nome": "COCA-COLA REFRIGERANTE SABOR ORIGINAL -2L",
-        "margem": 36,
-        "tem_custo": true,
-        "giro": 1,
-        "receita": 13.99,
-        "lucro": 5,
-        "hora_pico": "1h",
-        "classificacao": "volume",
-        "cls_label": "📦 Volume"
-      },
-      {
-        "nome": "SUFLAIR DUO 50G",
-        "margem": 42,
-        "tem_custo": true,
-        "giro": 1,
-        "receita": 11.95,
-        "lucro": 4.96,
-        "hora_pico": "1h",
-        "classificacao": "volume",
-        "cls_label": "📦 Volume"
+        "receita": 5.49,
+        "lucro": 2.5,
+        "hora_pico": "13h",
+        "classificacao": "estrela",
+        "cls_label": "⭐ Prioridade"
       }
     ],
     "estoque_baixo": [],
     "instalacoes": {
       "soul_brooklin": {
         "nome": "Mercadinho 1",
-        "faturamento": 322.59,
-        "transacoes": 27
+        "faturamento": 682.91,
+        "transacoes": 65
       },
       "minimart": {
         "nome": "Mercadinho 2",
-        "faturamento": 44.44,
-        "transacoes": 6
+        "faturamento": 52.43,
+        "transacoes": 7
       }
     }
   },
   "semana": {
-    "faturamento": 11898.94,
+    "faturamento": 12267.25,
     "faturamento_delta": 0,
-    "ticket_medio": 9.92,
+    "ticket_medio": 9.91,
     "ticket_delta": 0,
-    "transacoes": 1199,
+    "transacoes": 1238,
     "transacoes_delta": 0,
     "margem_media": 44.4,
     "margem_delta": 0,
@@ -402,12 +402,12 @@
       12,
       12,
       27,
-      17,
-      74,
-      51,
-      58,
-      71,
-      38,
+      22,
+      82,
+      59,
+      62,
+      82,
+      41,
       49,
       56,
       40,
@@ -428,12 +428,12 @@
       12,
       7,
       23,
-      15,
-      72,
-      45,
-      55,
-      68,
-      37,
+      20,
+      80,
+      53,
+      58,
+      79,
+      40,
       45,
       52,
       39,
@@ -457,7 +457,7 @@
       2,
       2,
       6,
-      3,
+      4,
       3,
       1,
       4,
@@ -480,8 +480,8 @@
       },
       {
         "nome": "BUDWEISER CERVEJA 330ML",
-        "vendas": 54,
-        "receita": 377.46,
+        "vendas": 61,
+        "receita": 426.39,
         "margem": 30
       },
       {
@@ -492,21 +492,21 @@
       },
       {
         "nome": "FRESCA ÁGUA 510ML",
-        "vendas": 48,
-        "receita": 191.52,
+        "vendas": 49,
+        "receita": 195.51,
         "margem": 65
+      },
+      {
+        "nome": "NESTLÉ BEBIDA CREMOSA",
+        "vendas": 32,
+        "receita": 350.58,
+        "margem": 63
       },
       {
         "nome": "COCA-COLA ZERO 600 ML",
         "vendas": 28,
         "receita": 250.82,
         "margem": 48
-      },
-      {
-        "nome": "NESTLÉ BEBIDA CREMOSA",
-        "vendas": 28,
-        "receita": 306.62,
-        "margem": 63
       },
       {
         "nome": "STELLA ARTOIS PURE GOLD 330 ML",
@@ -528,8 +528,8 @@
       },
       {
         "nome": "NESTLÉ CAFÉ TORRADO EM GRÃOS",
-        "vendas": 25,
-        "receita": 199.75,
+        "vendas": 26,
+        "receita": 207.74,
         "margem": 75
       }
     ],
@@ -549,10 +549,10 @@
         "nome": "NESTLÉ BEBIDA CREMOSA",
         "margem": 63,
         "tem_custo": true,
-        "giro": 28,
-        "receita": 306.62,
-        "lucro": 194.62,
-        "hora_pico": "11h",
+        "giro": 32,
+        "receita": 350.58,
+        "lucro": 222.58,
+        "hora_pico": "10h",
         "classificacao": "estrela",
         "cls_label": "⭐ Prioridade"
       },
@@ -560,10 +560,10 @@
         "nome": "NESTLÉ CAFÉ TORRADO EM GRÃOS",
         "margem": 75,
         "tem_custo": true,
-        "giro": 25,
-        "receita": 199.75,
-        "lucro": 149.75,
-        "hora_pico": "8h",
+        "giro": 26,
+        "receita": 207.74,
+        "lucro": 155.74,
+        "hora_pico": "9h",
         "classificacao": "estrela",
         "cls_label": "⭐ Prioridade"
       },
@@ -571,9 +571,9 @@
         "nome": "FRESCA ÁGUA 510ML",
         "margem": 65,
         "tem_custo": true,
-        "giro": 48,
-        "receita": 191.52,
-        "lucro": 124.8,
+        "giro": 49,
+        "receita": 195.51,
+        "lucro": 127.4,
         "hora_pico": "9h",
         "classificacao": "estrela",
         "cls_label": "⭐ Prioridade"
@@ -604,9 +604,9 @@
         "nome": "RED BULL ENERGY DRINK COM TAURINA-250ML",
         "margem": 46,
         "tem_custo": true,
-        "giro": 13,
-        "receita": 162.37,
-        "lucro": 75.4,
+        "giro": 14,
+        "receita": 174.86,
+        "lucro": 81.2,
         "hora_pico": "12h",
         "classificacao": "estrela",
         "cls_label": "⭐ Prioridade"
@@ -656,13 +656,13 @@
         "cls_label": "⭐ Prioridade"
       },
       {
-        "nome": "TABLETE  BRANCO COM CREME DE AVELÃ",
-        "margem": 44,
+        "nome": "LEITE ITALAC 3%",
+        "margem": 54,
         "tem_custo": true,
-        "giro": 7,
-        "receita": 97.93,
-        "lucro": 42.63,
-        "hora_pico": "19h",
+        "giro": 8,
+        "receita": 79.92,
+        "lucro": 43.2,
+        "hora_pico": "9h",
         "classificacao": "estrela",
         "cls_label": "⭐ Prioridade"
       },
@@ -700,34 +700,12 @@
         "cls_label": "⭐ Prioridade"
       },
       {
-        "nome": "LEITE ITALAC 3%",
-        "margem": 54,
-        "tem_custo": true,
-        "giro": 7,
-        "receita": 69.93,
-        "lucro": 37.8,
-        "hora_pico": "9h",
-        "classificacao": "estrela",
-        "cls_label": "⭐ Prioridade"
-      },
-      {
         "nome": "BAUDUCCO BOLINHO SABOR GOTAS DE CHOCOLATE-40G",
         "margem": 63,
         "tem_custo": true,
         "giro": 15,
         "receita": 59.85,
         "lucro": 37.5,
-        "hora_pico": "20h",
-        "classificacao": "estrela",
-        "cls_label": "⭐ Prioridade"
-      },
-      {
-        "nome": "TABLETE AO LEITE COM CREME DE AVELÃ",
-        "margem": 44,
-        "tem_custo": true,
-        "giro": 6,
-        "receita": 83.94,
-        "lucro": 36.54,
         "hora_pico": "20h",
         "classificacao": "estrela",
         "cls_label": "⭐ Prioridade"
@@ -753,28 +731,50 @@
         "hora_pico": "12h",
         "classificacao": "estrela",
         "cls_label": "⭐ Prioridade"
+      },
+      {
+        "nome": "WRAP FRANGO",
+        "margem": 45,
+        "tem_custo": true,
+        "giro": 5,
+        "receita": 74.95,
+        "lucro": 34.05,
+        "hora_pico": "20h",
+        "classificacao": "estrela",
+        "cls_label": "⭐ Prioridade"
+      },
+      {
+        "nome": "YOPRO BARRA MORANGO",
+        "margem": 53,
+        "tem_custo": true,
+        "giro": 4,
+        "receita": 59.96,
+        "lucro": 32,
+        "hora_pico": "20h",
+        "classificacao": "estrela",
+        "cls_label": "⭐ Prioridade"
       }
     ],
     "estoque_baixo": [],
     "instalacoes": {
       "soul_brooklin": {
         "nome": "Mercadinho 1",
-        "faturamento": 11093.6,
-        "transacoes": 1103
+        "faturamento": 11453.92,
+        "transacoes": 1141
       },
       "minimart": {
         "nome": "Mercadinho 2",
-        "faturamento": 805.34,
-        "transacoes": 96
+        "faturamento": 813.33,
+        "transacoes": 97
       }
     }
   },
   "mes": {
-    "faturamento": 33633.02,
+    "faturamento": 34001.33,
     "faturamento_delta": 0,
-    "ticket_medio": 9.98,
+    "ticket_medio": 9.97,
     "ticket_delta": 0,
-    "transacoes": 3370,
+    "transacoes": 3409,
     "transacoes_delta": 0,
     "margem_media": 44.6,
     "margem_delta": 0,
@@ -787,12 +787,12 @@
       23,
       29,
       65,
-      84,
-      125,
-      120,
-      127,
-      156,
-      104,
+      89,
+      133,
+      128,
+      131,
+      167,
+      107,
       130,
       186,
       161,
@@ -813,12 +813,12 @@
       23,
       23,
       55,
-      74,
-      116,
-      106,
-      115,
-      135,
-      91,
+      79,
+      124,
+      114,
+      118,
+      146,
+      94,
       114,
       166,
       143,
@@ -842,7 +842,7 @@
       10,
       9,
       14,
-      12,
+      13,
       21,
       13,
       16,
@@ -865,8 +865,8 @@
       },
       {
         "nome": "BUDWEISER CERVEJA 330ML",
-        "vendas": 144,
-        "receita": 1006.56,
+        "vendas": 151,
+        "receita": 1055.49,
         "margem": 30
       },
       {
@@ -883,8 +883,8 @@
       },
       {
         "nome": "FRESCA ÁGUA 510ML",
-        "vendas": 113,
-        "receita": 450.87,
+        "vendas": 114,
+        "receita": 454.86,
         "margem": 65
       },
       {
@@ -901,14 +901,14 @@
       },
       {
         "nome": "NESTLÉ BEBIDA CREMOSA",
-        "vendas": 65,
-        "receita": 711.05,
+        "vendas": 69,
+        "receita": 755.01,
         "margem": 63
       },
       {
         "nome": "NESTLÉ CAFÉ TORRADO EM GRÃOS",
-        "vendas": 64,
-        "receita": 511.36,
+        "vendas": 65,
+        "receita": 519.35,
         "margem": 75
       },
       {
@@ -934,10 +934,21 @@
         "nome": "NESTLÉ BEBIDA CREMOSA",
         "margem": 63,
         "tem_custo": true,
-        "giro": 65,
-        "receita": 711.05,
-        "lucro": 451.05,
+        "giro": 69,
+        "receita": 755.01,
+        "lucro": 479.01,
         "hora_pico": "10h",
+        "classificacao": "estrela",
+        "cls_label": "⭐ Prioridade"
+      },
+      {
+        "nome": "NESTLÉ CAFÉ TORRADO EM GRÃOS",
+        "margem": 75,
+        "tem_custo": true,
+        "giro": 65,
+        "receita": 519.35,
+        "lucro": 389.35,
+        "hora_pico": "9h",
         "classificacao": "estrela",
         "cls_label": "⭐ Prioridade"
       },
@@ -953,23 +964,12 @@
         "cls_label": "⭐ Prioridade"
       },
       {
-        "nome": "NESTLÉ CAFÉ TORRADO EM GRÃOS",
-        "margem": 75,
-        "tem_custo": true,
-        "giro": 64,
-        "receita": 511.36,
-        "lucro": 383.36,
-        "hora_pico": "9h",
-        "classificacao": "estrela",
-        "cls_label": "⭐ Prioridade"
-      },
-      {
         "nome": "FRESCA ÁGUA 510ML",
         "margem": 65,
         "tem_custo": true,
-        "giro": 113,
-        "receita": 450.87,
-        "lucro": 293.8,
+        "giro": 114,
+        "receita": 454.86,
+        "lucro": 296.4,
         "hora_pico": "0h",
         "classificacao": "estrela",
         "cls_label": "⭐ Prioridade"
@@ -1000,9 +1000,9 @@
         "nome": "RED BULL ENERGY DRINK COM TAURINA-250ML",
         "margem": 46,
         "tem_custo": true,
-        "giro": 25,
-        "receita": 312.25,
-        "lucro": 145,
+        "giro": 26,
+        "receita": 324.74,
+        "lucro": 150.8,
         "hora_pico": "11h",
         "classificacao": "estrela",
         "cls_label": "⭐ Prioridade"
@@ -1055,9 +1055,9 @@
         "nome": "LEITE ITALAC 3%",
         "margem": 54,
         "tem_custo": true,
-        "giro": 19,
-        "receita": 189.81,
-        "lucro": 102.6,
+        "giro": 20,
+        "receita": 199.8,
+        "lucro": 108,
         "hora_pico": "8h",
         "classificacao": "estrela",
         "cls_label": "⭐ Prioridade"
@@ -1129,13 +1129,13 @@
         "cls_label": "⭐ Prioridade"
       },
       {
-        "nome": "OVOS MANT",
-        "margem": 52,
+        "nome": "NESTLÉ WAFER  CHOCOLATE  LEITE- KITKAT-41,5G",
+        "margem": 47,
         "tem_custo": true,
-        "giro": 9,
-        "receita": 151.21,
-        "lucro": 79.3,
-        "hora_pico": "8h",
+        "giro": 23,
+        "receita": 172.27,
+        "lucro": 80.5,
+        "hora_pico": "9h",
         "classificacao": "estrela",
         "cls_label": "⭐ Prioridade"
       }
@@ -1144,40 +1144,40 @@
     "instalacoes": {
       "soul_brooklin": {
         "nome": "Mercadinho 1",
-        "faturamento": 30161.42,
-        "transacoes": 2940
+        "faturamento": 30521.74,
+        "transacoes": 2978
       },
       "minimart": {
         "nome": "Mercadinho 2",
-        "faturamento": 3471.6,
-        "transacoes": 430
+        "faturamento": 3479.59,
+        "transacoes": 431
       }
     }
   },
   "todas": {
-    "faturamento": 81585.87,
+    "faturamento": 81538.37,
     "faturamento_delta": 0,
-    "ticket_medio": 10.2,
+    "ticket_medio": 10.19,
     "ticket_delta": 0,
     "transacoes": 8000,
     "transacoes_delta": 0,
     "margem_media": 44.7,
     "margem_delta": 0,
     "por_hora": [
-      338,
-      158,
+      327,
+      156,
       166,
-      109,
+      108,
       77,
       54,
-      110,
-      161,
-      197,
-      274,
-      263,
-      239,
-      330,
-      299,
+      103,
+      159,
+      199,
+      280,
+      271,
+      243,
+      341,
+      302,
       302,
       412,
       340,
@@ -1187,23 +1187,23 @@
       759,
       641,
       587,
-      471
+      460
     ],
     "por_hora_soul": [
-      269,
-      132,
+      261,
       130,
-      92,
+      130,
+      91,
       69,
       54,
-      98,
-      146,
-      175,
-      255,
-      246,
-      217,
-      299,
-      273,
+      91,
+      144,
+      177,
+      262,
+      254,
+      220,
+      310,
+      276,
       275,
       377,
       316,
@@ -1213,10 +1213,10 @@
       696,
       585,
       536,
-      419
+      412
     ],
     "por_hora_mini": [
-      69,
+      66,
       26,
       36,
       17,
@@ -1225,9 +1225,9 @@
       12,
       15,
       22,
-      19,
+      18,
       17,
-      22,
+      23,
       31,
       26,
       27,
@@ -1239,13 +1239,13 @@
       63,
       56,
       51,
-      52
+      48
     ],
     "top_produtos": [
       {
         "nome": "FRESCOA ÁGUA MINERAL NATURAL SEM GÁS-1,5L",
-        "vendas": 707,
-        "receita": 4234.93,
+        "vendas": 704,
+        "receita": 4216.96,
         "margem": 58
       },
       {
@@ -1262,8 +1262,8 @@
       },
       {
         "nome": "BUDWEISER CERVEJA 330ML",
-        "vendas": 274,
-        "receita": 1915.26,
+        "vendas": 281,
+        "receita": 1964.19,
         "margem": 30
       },
       {
@@ -1274,32 +1274,32 @@
       },
       {
         "nome": "COCA-COLA ZERO 600 ML",
-        "vendas": 206,
-        "receita": 1785.64,
+        "vendas": 205,
+        "receita": 1777.15,
         "margem": 46
       },
       {
         "nome": "STELLA ARTOIS PURE GOLD 330 ML",
-        "vendas": 200,
-        "receita": 1942.5,
+        "vendas": 199,
+        "receita": 1933.01,
         "margem": 33
       },
       {
         "nome": "COCA-COLA REFRIGERANTE ZERO AÇÚCAR -350ML",
-        "vendas": 162,
-        "receita": 969.18,
+        "vendas": 161,
+        "receita": 963.19,
         "margem": 47
       },
       {
         "nome": "NESTLÉ BEBIDA CREMOSA",
-        "vendas": 146,
-        "receita": 1601.24,
+        "vendas": 148,
+        "receita": 1623.22,
         "margem": 64
       },
       {
         "nome": "NESTLÉ CAFÉ TORRADO EM GRÃOS",
-        "vendas": 143,
-        "receita": 1142.57,
+        "vendas": 142,
+        "receita": 1134.58,
         "margem": 75
       }
     ],
@@ -1308,9 +1308,9 @@
         "nome": "FRESCOA ÁGUA MINERAL NATURAL SEM GÁS-1,5L",
         "margem": 58,
         "tem_custo": true,
-        "giro": 707,
-        "receita": 4234.93,
-        "lucro": 2474.5,
+        "giro": 704,
+        "receita": 4216.96,
+        "lucro": 2464,
         "hora_pico": "20h",
         "classificacao": "estrela",
         "cls_label": "⭐ Prioridade"
@@ -1319,9 +1319,9 @@
         "nome": "NESTLÉ BEBIDA CREMOSA",
         "margem": 64,
         "tem_custo": true,
-        "giro": 146,
-        "receita": 1601.24,
-        "lucro": 1017.24,
+        "giro": 148,
+        "receita": 1623.22,
+        "lucro": 1031.22,
         "hora_pico": "9h",
         "classificacao": "estrela",
         "cls_label": "⭐ Prioridade"
@@ -1330,9 +1330,9 @@
         "nome": "NESTLÉ CAFÉ TORRADO EM GRÃOS",
         "margem": 75,
         "tem_custo": true,
-        "giro": 143,
-        "receita": 1142.57,
-        "lucro": 856.57,
+        "giro": 142,
+        "receita": 1134.58,
+        "lucro": 850.58,
         "hora_pico": "9h",
         "classificacao": "estrela",
         "cls_label": "⭐ Prioridade"
@@ -1341,9 +1341,9 @@
         "nome": "COCA-COLA ZERO 600 ML",
         "margem": 46,
         "tem_custo": true,
-        "giro": 206,
-        "receita": 1785.64,
-        "lucro": 819.5,
+        "giro": 205,
+        "receita": 1777.15,
+        "lucro": 815.7,
         "hora_pico": "20h",
         "classificacao": "estrela",
         "cls_label": "⭐ Prioridade"
@@ -1374,9 +1374,9 @@
         "nome": "COCA-COLA REFRIGERANTE ZERO AÇÚCAR -350ML",
         "margem": 47,
         "tem_custo": true,
-        "giro": 162,
-        "receita": 969.18,
-        "lucro": 452.4,
+        "giro": 161,
+        "receita": 963.19,
+        "lucro": 449.6,
         "hora_pico": "20h",
         "classificacao": "estrela",
         "cls_label": "⭐ Prioridade"
@@ -1385,9 +1385,9 @@
         "nome": "RED BULL ENERGY DRINK COM TAURINA-250ML",
         "margem": 46,
         "tem_custo": true,
-        "giro": 68,
-        "receita": 849.32,
-        "lucro": 394.4,
+        "giro": 69,
+        "receita": 861.81,
+        "lucro": 400.2,
         "hora_pico": "15h",
         "classificacao": "estrela",
         "cls_label": "⭐ Prioridade"
@@ -1432,7 +1432,7 @@
         "giro": 43,
         "receita": 429.57,
         "lucro": 232.2,
-        "hora_pico": "7h",
+        "hora_pico": "8h",
         "classificacao": "estrela",
         "cls_label": "⭐ Prioridade"
       },
@@ -1448,17 +1448,6 @@
         "cls_label": "⭐ Prioridade"
       },
       {
-        "nome": "YOPRO BARRA MORANGO",
-        "margem": 53,
-        "tem_custo": true,
-        "giro": 26,
-        "receita": 389.74,
-        "lucro": 208,
-        "hora_pico": "6h",
-        "classificacao": "estrela",
-        "cls_label": "⭐ Prioridade"
-      },
-      {
         "nome": "MONSTER ENERGY SEM AÇÚCARES",
         "margem": 46,
         "tem_custo": true,
@@ -1470,13 +1459,13 @@
         "cls_label": "⭐ Prioridade"
       },
       {
-        "nome": "BAUDUCCO CHOCO",
-        "margem": 55,
+        "nome": "YOPRO BARRA MORANGO",
+        "margem": 53,
         "tem_custo": true,
-        "giro": 33,
-        "receita": 362.67,
-        "lucro": 198,
-        "hora_pico": "21h",
+        "giro": 25,
+        "receita": 374.75,
+        "lucro": 200,
+        "hora_pico": "6h",
         "classificacao": "estrela",
         "cls_label": "⭐ Prioridade"
       },
@@ -1514,13 +1503,24 @@
         "cls_label": "⭐ Prioridade"
       },
       {
-        "nome": "ENERGY MONST GREN",
-        "margem": 50,
+        "nome": "BAUDUCCO CHOCO",
+        "margem": 55,
         "tem_custo": true,
-        "giro": 26,
-        "receita": 363.74,
-        "lucro": 182,
-        "hora_pico": "7h",
+        "giro": 32,
+        "receita": 351.68,
+        "lucro": 192,
+        "hora_pico": "21h",
+        "classificacao": "estrela",
+        "cls_label": "⭐ Prioridade"
+      },
+      {
+        "nome": "NESTLÉ WAFER  CHOCOLATE  LEITE- KITKAT-41,5G",
+        "margem": 47,
+        "tem_custo": true,
+        "giro": 53,
+        "receita": 396.27,
+        "lucro": 184.8,
+        "hora_pico": "21h",
         "classificacao": "estrela",
         "cls_label": "⭐ Prioridade"
       }
@@ -1529,22 +1529,22 @@
     "instalacoes": {
       "soul_brooklin": {
         "nome": "Mercadinho 1",
-        "faturamento": 75386.35,
-        "transacoes": 7228
+        "faturamento": 75410.28,
+        "transacoes": 7235
       },
       "minimart": {
         "nome": "Mercadinho 2",
-        "faturamento": 6199.52,
-        "transacoes": 772
+        "faturamento": 6128.09,
+        "transacoes": 765
       }
     }
   },
   "categorias_mes": [
     {
       "nome": "Águas",
-      "lucro": 1469.8,
-      "receita": 2463.51,
-      "giro": 449,
+      "lucro": 1472.4,
+      "receita": 2467.5,
+      "giro": 450,
       "margem_media": 62,
       "n_produtos": 2,
       "top3": [
@@ -1556,37 +1556,37 @@
         },
         {
           "nome": "FRESCA ÁGUA 510ML",
-          "lucro": 293.8,
+          "lucro": 296.4,
           "margem": 65,
-          "giro": 113
+          "giro": 114
         }
       ]
     },
     {
       "nome": "Laticínios/Café",
-      "lucro": 937.01,
-      "receita": 1412.22,
-      "giro": 148,
-      "margem_media": 64,
-      "n_produtos": 3,
+      "lucro": 1056.86,
+      "receita": 1646.43,
+      "giro": 177,
+      "margem_media": 60,
+      "n_produtos": 4,
       "top3": [
         {
           "nome": "NESTLÉ BEBIDA CREMOSA",
-          "lucro": 451.05,
+          "lucro": 479.01,
           "margem": 63,
-          "giro": 65
+          "giro": 69
         },
         {
           "nome": "NESTLÉ CAFÉ TORRADO EM GRÃOS",
-          "lucro": 383.36,
+          "lucro": 389.35,
           "margem": 75,
-          "giro": 64
+          "giro": 65
         },
         {
           "nome": "LEITE ITALAC 3%",
-          "lucro": 102.6,
+          "lucro": 108,
           "margem": 54,
-          "giro": 19
+          "giro": 20
         }
       ]
     },
@@ -1619,12 +1619,40 @@
       ]
     },
     {
+      "nome": "Energéticos",
+      "lucro": 357.3,
+      "receita": 768.9,
+      "giro": 60,
+      "margem_media": 47,
+      "n_produtos": 3,
+      "top3": [
+        {
+          "nome": "RED BULL ENERGY DRINK COM TAURINA-250ML",
+          "lucro": 150.8,
+          "margem": 46,
+          "giro": 26
+        },
+        {
+          "nome": "RED BULL",
+          "lucro": 115.5,
+          "margem": 44,
+          "giro": 21
+        },
+        {
+          "nome": "ENERGY MONST GREN",
+          "lucro": 91,
+          "margem": 50,
+          "giro": 13
+        }
+      ]
+    },
+    {
       "nome": "Outros",
-      "lucro": 400.48,
-      "receita": 791.73,
-      "giro": 57,
-      "margem_media": 51,
-      "n_produtos": 4,
+      "lucro": 321.18,
+      "receita": 640.52,
+      "giro": 48,
+      "margem_media": 50,
+      "n_produtos": 3,
       "top3": [
         {
           "nome": "NUTELLA B READY",
@@ -1643,34 +1671,6 @@
           "lucro": 90.45,
           "margem": 48,
           "giro": 5
-        }
-      ]
-    },
-    {
-      "nome": "Energéticos",
-      "lucro": 351.5,
-      "receita": 756.41,
-      "giro": 59,
-      "margem_media": 47,
-      "n_produtos": 3,
-      "top3": [
-        {
-          "nome": "RED BULL ENERGY DRINK COM TAURINA-250ML",
-          "lucro": 145,
-          "margem": 46,
-          "giro": 25
-        },
-        {
-          "nome": "RED BULL",
-          "lucro": 115.5,
-          "margem": 44,
-          "giro": 21
-        },
-        {
-          "nome": "ENERGY MONST GREN",
-          "lucro": 91,
-          "margem": 50,
-          "giro": 13
         }
       ]
     },
@@ -1749,14 +1749,46 @@
     {
       "manufacturer_id": 3301668,
       "nome": "FEMSA",
-      "receita": 3612.09,
-      "custo": 2251.03,
-      "lucro": 1361.06,
+      "receita": 3680.49,
+      "custo": 2296.73,
+      "lucro": 1383.76,
       "margem": 38,
       "margem_parcial": null,
       "pct_com_custo": 100,
-      "giro": 441,
+      "giro": 451,
       "produtos": [
+        {
+          "nome": "FANTA REFRIGERANTE SABORIZADO COM FRUTAS SABOR UVA-350ML",
+          "qtd": 10,
+          "receita": 54.9,
+          "custo": 29.9,
+          "lucro": 25,
+          "margem": 46
+        },
+        {
+          "nome": "SCHWEPPES  REFRIGERANTE  SABOR CÍTRICO CONTÉM AROMATIZANTE-350ML",
+          "qtd": 20,
+          "receita": 119.8,
+          "custo": 75.8,
+          "lucro": 44,
+          "margem": 37
+        },
+        {
+          "nome": "BUDWEISER CERVEJA 330ML",
+          "qtd": 151,
+          "receita": 1055.49,
+          "custo": 738.39,
+          "lucro": 317.1,
+          "margem": 30
+        },
+        {
+          "nome": "FANTA LARANJA-600ML",
+          "qtd": 16,
+          "receita": 127.84,
+          "custo": 75.04,
+          "lucro": 52.8,
+          "margem": 41
+        },
         {
           "nome": "COCA-COLA REFRIGERANTE SABOR ORIGINAL -2L",
           "qtd": 24,
@@ -1782,28 +1814,12 @@
           "margem": 42
         },
         {
-          "nome": "FANTA REFRIGERANTE SABORIZADO COM FRUTAS SABOR UVA-350ML",
-          "qtd": 9,
-          "receita": 49.41,
-          "custo": 26.91,
-          "lucro": 22.5,
-          "margem": 46
-        },
-        {
           "nome": "COCA-COLA REFRIGERANTE ZERO AÇÚCAR -2L",
           "qtd": 57,
           "receita": 852.93,
           "custo": 526.68,
           "lucro": 326.25,
           "margem": 38
-        },
-        {
-          "nome": "BUDWEISER CERVEJA 330ML",
-          "qtd": 144,
-          "receita": 1006.56,
-          "custo": 704.16,
-          "lucro": 302.4,
-          "margem": 30
         },
         {
           "nome": "COCA-COLA REFRIGERANTE ZERO AÇÚCAR -350ML",
@@ -1819,22 +1835,6 @@
           "receita": 223.72,
           "custo": 131.32,
           "lucro": 92.4,
-          "margem": 41
-        },
-        {
-          "nome": "SCHWEPPES  REFRIGERANTE  SABOR CÍTRICO CONTÉM AROMATIZANTE-350ML",
-          "qtd": 19,
-          "receita": 113.81,
-          "custo": 72.01,
-          "lucro": 41.8,
-          "margem": 37
-        },
-        {
-          "nome": "FANTA LARANJA-600ML",
-          "qtd": 15,
-          "receita": 119.85,
-          "custo": 70.35,
-          "lucro": 49.5,
           "margem": 41
         },
         {
@@ -1874,14 +1874,22 @@
     {
       "manufacturer_id": 3301671,
       "nome": "FRESCOA",
-      "receita": 2463.51,
-      "custo": 993.71,
-      "lucro": 1469.8,
+      "receita": 2467.5,
+      "custo": 995.1,
+      "lucro": 1472.4,
       "margem": 60,
       "margem_parcial": null,
       "pct_com_custo": 100,
-      "giro": 449,
+      "giro": 450,
       "produtos": [
+        {
+          "nome": "FRESCA ÁGUA 510ML",
+          "qtd": 114,
+          "receita": 454.86,
+          "custo": 158.46,
+          "lucro": 296.4,
+          "margem": 65
+        },
         {
           "nome": "FRESCOA ÁGUA MINERAL NATURAL SEM GÁS-1,5L",
           "qtd": 336,
@@ -1889,14 +1897,6 @@
           "custo": 836.64,
           "lucro": 1176,
           "margem": 58
-        },
-        {
-          "nome": "FRESCA ÁGUA 510ML",
-          "qtd": 113,
-          "receita": 450.87,
-          "custo": 157.07,
-          "lucro": 293.8,
-          "margem": 65
         }
       ]
     },
@@ -1994,125 +1994,32 @@
       ]
     },
     {
-      "manufacturer_id": 3301713,
-      "nome": "KIBON",
-      "receita": 1397.61,
-      "custo": 859.24,
-      "lucro": 538.37,
-      "margem": 39,
-      "margem_parcial": null,
-      "pct_com_custo": 100,
-      "giro": 89,
-      "produtos": [
-        {
-          "nome": "KIBON ESK SORV M BBOM 92,1G",
-          "qtd": 13,
-          "receita": 285.87,
-          "custo": 176.54,
-          "lucro": 109.33,
-          "margem": 38
-        },
-        {
-          "nome": "KIBON MINI CHICABON 12X114ML",
-          "qtd": 9,
-          "receita": 197.91,
-          "custo": 122.22,
-          "lucro": 75.69,
-          "margem": 38
-        },
-        {
-          "nome": "TABLITO 3 CHOCOLATES",
-          "qtd": 5,
-          "receita": 74.95,
-          "custo": 45.8,
-          "lucro": 29.15,
-          "margem": 39
-        },
-        {
-          "nome": "KIBON SORV PLTO TABLITO 59G",
-          "qtd": 8,
-          "receita": 118.42,
-          "custo": 73.36,
-          "lucro": 45.06,
-          "margem": 38
-        },
-        {
-          "nome": "KIBON SORV PALITO BRIGADEIRO 52G",
-          "qtd": 12,
-          "receita": 179.88,
-          "custo": 114.48,
-          "lucro": 65.4,
-          "margem": 36
-        },
-        {
-          "nome": "KIBON FRUTTARE SORV PALITO LIMAO 58G",
-          "qtd": 6,
-          "receita": 65.94,
-          "custo": 42.24,
-          "lucro": 23.7,
-          "margem": 36
-        },
-        {
-          "nome": "KIBON CORNETTO SORV CROCANTE 60G",
-          "qtd": 2,
-          "receita": 34.98,
-          "custo": 21.66,
-          "lucro": 13.32,
-          "margem": 38
-        },
-        {
-          "nome": "KIBON SORV FRUTILLY MOR 40G",
-          "qtd": 2,
-          "receita": 17.98,
-          "custo": 11.08,
-          "lucro": 6.9,
-          "margem": 38
-        },
-        {
-          "nome": "FRUTTARE SABOR TANGERINA MEXERICA",
-          "qtd": 3,
-          "receita": 32.97,
-          "custo": 21.12,
-          "lucro": 11.85,
-          "margem": 36
-        },
-        {
-          "nome": "KIBON CHICABON SORV PLTO 62G",
-          "qtd": 24,
-          "receita": 335.76,
-          "custo": 197.04,
-          "lucro": 138.72,
-          "margem": 41
-        },
-        {
-          "nome": "KIBON FRUTTARE SORV PALITO SABOR DA FRUTA UVA -59G",
-          "qtd": 4,
-          "receita": 43.96,
-          "custo": 28.16,
-          "lucro": 15.8,
-          "margem": 36
-        },
-        {
-          "nome": "KIBON FRUTILLY SORV CHICLETE 28X54ML/40G",
-          "qtd": 1,
-          "receita": 8.99,
-          "custo": 5.54,
-          "lucro": 3.45,
-          "margem": 38
-        }
-      ]
-    },
-    {
       "manufacturer_id": 3316772,
       "nome": "OUTROS",
-      "receita": 1382.5,
-      "custo": 686.84,
-      "lucro": 695.66,
+      "receita": 1405.47,
+      "custo": 697.81,
+      "lucro": 707.66,
       "margem": 50,
       "margem_parcial": null,
       "pct_com_custo": 100,
-      "giro": 92,
+      "giro": 95,
       "produtos": [
+        {
+          "nome": "CANDIDA 1 L",
+          "qtd": 6,
+          "receita": 41.94,
+          "custo": 23.94,
+          "lucro": 18,
+          "margem": 43
+        },
+        {
+          "nome": "NATURAL ONE UVA 300 ML",
+          "qtd": 18,
+          "receita": 143.02,
+          "custo": 62.82,
+          "lucro": 80.2,
+          "margem": 56
+        },
         {
           "nome": "DIVELLA",
           "qtd": 2,
@@ -2120,14 +2027,6 @@
           "custo": 16,
           "lucro": 9.98,
           "margem": 38
-        },
-        {
-          "nome": "CANDIDA 1 L",
-          "qtd": 5,
-          "receita": 34.95,
-          "custo": 19.95,
-          "lucro": 15,
-          "margem": 43
         },
         {
           "nome": "ATUM SÓLIDO GOMES",
@@ -2168,14 +2067,6 @@
           "custo": 11.4,
           "lucro": 7.59,
           "margem": 40
-        },
-        {
-          "nome": "NATURAL ONE UVA 300 ML",
-          "qtd": 16,
-          "receita": 127.04,
-          "custo": 55.84,
-          "lucro": 71.2,
-          "margem": 56
         },
         {
           "nome": "COTONETES TOPZ",
@@ -2300,30 +2191,139 @@
       ]
     },
     {
+      "manufacturer_id": 3301713,
+      "nome": "KIBON",
+      "receita": 1397.61,
+      "custo": 859.24,
+      "lucro": 538.37,
+      "margem": 39,
+      "margem_parcial": null,
+      "pct_com_custo": 100,
+      "giro": 89,
+      "produtos": [
+        {
+          "nome": "KIBON ESK SORV M BBOM 92,1G",
+          "qtd": 13,
+          "receita": 285.87,
+          "custo": 176.54,
+          "lucro": 109.33,
+          "margem": 38
+        },
+        {
+          "nome": "KIBON MINI CHICABON 12X114ML",
+          "qtd": 9,
+          "receita": 197.91,
+          "custo": 122.22,
+          "lucro": 75.69,
+          "margem": 38
+        },
+        {
+          "nome": "TABLITO 3 CHOCOLATES",
+          "qtd": 5,
+          "receita": 74.95,
+          "custo": 45.8,
+          "lucro": 29.15,
+          "margem": 39
+        },
+        {
+          "nome": "KIBON SORV PLTO TABLITO 59G",
+          "qtd": 8,
+          "receita": 118.42,
+          "custo": 73.36,
+          "lucro": 45.06,
+          "margem": 38
+        },
+        {
+          "nome": "KIBON SORV PALITO BRIGADEIRO 52G",
+          "qtd": 12,
+          "receita": 179.88,
+          "custo": 114.48,
+          "lucro": 65.4,
+          "margem": 36
+        },
+        {
+          "nome": "KIBON FRUTTARE SORV PALITO LIMAO 58G",
+          "qtd": 6,
+          "receita": 65.94,
+          "custo": 42.24,
+          "lucro": 23.7,
+          "margem": 36
+        },
+        {
+          "nome": "KIBON CORNETTO SORV CROCANTE 60G",
+          "qtd": 2,
+          "receita": 34.98,
+          "custo": 21.66,
+          "lucro": 13.32,
+          "margem": 38
+        },
+        {
+          "nome": "KIBON SORV FRUTILLY MOR 40G",
+          "qtd": 2,
+          "receita": 17.98,
+          "custo": 11.08,
+          "lucro": 6.9,
+          "margem": 38
+        },
+        {
+          "nome": "FRUTTARE SABOR TANGERINA MEXERICA",
+          "qtd": 3,
+          "receita": 32.97,
+          "custo": 21.12,
+          "lucro": 11.85,
+          "margem": 36
+        },
+        {
+          "nome": "KIBON CHICABON SORV PLTO 62G",
+          "qtd": 24,
+          "receita": 335.76,
+          "custo": 197.04,
+          "lucro": 138.72,
+          "margem": 41
+        },
+        {
+          "nome": "KIBON FRUTTARE SORV PALITO SABOR DA FRUTA UVA -59G",
+          "qtd": 4,
+          "receita": 43.96,
+          "custo": 28.16,
+          "lucro": 15.8,
+          "margem": 36
+        },
+        {
+          "nome": "KIBON FRUTILLY SORV CHICLETE 28X54ML/40G",
+          "qtd": 1,
+          "receita": 8.99,
+          "custo": 5.54,
+          "lucro": 3.45,
+          "margem": 38
+        }
+      ]
+    },
+    {
       "manufacturer_id": 4209575,
       "nome": "MÁQUINA NESTLÉ",
-      "receita": 1222.41,
-      "custo": 388,
-      "lucro": 834.41,
+      "receita": 1274.36,
+      "custo": 406,
+      "lucro": 868.36,
       "margem": 68,
       "margem_parcial": null,
       "pct_com_custo": 100,
-      "giro": 129,
+      "giro": 134,
       "produtos": [
         {
           "nome": "NESTLÉ BEBIDA CREMOSA",
-          "qtd": 65,
-          "receita": 711.05,
-          "custo": 260,
-          "lucro": 451.05,
+          "qtd": 69,
+          "receita": 755.01,
+          "custo": 276,
+          "lucro": 479.01,
           "margem": 63
         },
         {
           "nome": "NESTLÉ CAFÉ TORRADO EM GRÃOS",
-          "qtd": 64,
-          "receita": 511.36,
-          "custo": 128,
-          "lucro": 383.36,
+          "qtd": 65,
+          "receita": 519.35,
+          "custo": 130,
+          "lucro": 389.35,
           "margem": 75
         }
       ]
@@ -2331,14 +2331,30 @@
     {
       "manufacturer_id": 3301635,
       "nome": "PEPSICO",
-      "receita": 1189.47,
-      "custo": 663,
-      "lucro": 526.47,
+      "receita": 1227.14,
+      "custo": 687.57,
+      "lucro": 539.57,
       "margem": 44,
       "margem_parcial": null,
       "pct_com_custo": 100,
-      "giro": 103,
+      "giro": 106,
       "produtos": [
+        {
+          "nome": "DORITOS SALGADINHO DE MILHO COM QUEIJO-75G",
+          "qtd": 17,
+          "receita": 219.53,
+          "custo": 149.43,
+          "lucro": 70.1,
+          "margem": 32
+        },
+        {
+          "nome": "RUFFLES BATATA FRITA ONDULADA ORIGINAL-68G",
+          "qtd": 4,
+          "receita": 51.96,
+          "custo": 27.96,
+          "lucro": 24,
+          "margem": 46
+        },
         {
           "nome": "LAYS SABOR SOUR",
           "qtd": 12,
@@ -2356,14 +2372,6 @@
           "margem": 46
         },
         {
-          "nome": "DORITOS SALGADINHO DE MILHO COM QUEIJO-75G",
-          "qtd": 15,
-          "receita": 194.85,
-          "custo": 131.85,
-          "lucro": 63,
-          "margem": 32
-        },
-        {
           "nome": "ELMA CHIPS OVINHOS AMENDOIM-145",
           "qtd": 8,
           "receita": 87.92,
@@ -2378,14 +2386,6 @@
           "custo": 48.9,
           "lucro": 31,
           "margem": 39
-        },
-        {
-          "nome": "RUFFLES BATATA FRITA ONDULADA ORIGINAL-68G",
-          "qtd": 3,
-          "receita": 38.97,
-          "custo": 20.97,
-          "lucro": 18,
-          "margem": 46
         },
         {
           "nome": "ELMA CHIPS OVINHOS AMENDOIM-65G",
@@ -2456,14 +2456,22 @@
     {
       "manufacturer_id": 3301616,
       "nome": "NESTLÉ",
-      "receita": 1130.53,
-      "custo": 656.25,
-      "lucro": 474.28,
+      "receita": 1138.02,
+      "custo": 660.24,
+      "lucro": 477.78,
       "margem": 42,
       "margem_parcial": null,
       "pct_com_custo": 100,
-      "giro": 117,
+      "giro": 118,
       "produtos": [
+        {
+          "nome": "NESTLÉ WAFER  CHOCOLATE  LEITE- KITKAT-41,5G",
+          "qtd": 23,
+          "receita": 172.27,
+          "custo": 91.77,
+          "lucro": 80.5,
+          "margem": 47
+        },
         {
           "nome": "SUFLAIR DUO 50G",
           "qtd": 5,
@@ -2495,14 +2503,6 @@
           "custo": 28.36,
           "lucro": 11.6,
           "margem": 29
-        },
-        {
-          "nome": "NESTLÉ WAFER  CHOCOLATE  LEITE- KITKAT-41,5G",
-          "qtd": 22,
-          "receita": 164.78,
-          "custo": 87.78,
-          "lucro": 77,
-          "margem": 47
         },
         {
           "nome": "NESTLÉ WAFER  CHOCOLATE BRANCO-KITKAT-41,5G",
@@ -2653,14 +2653,30 @@
     {
       "manufacturer_id": 3301622,
       "nome": "MONDELEZ",
-      "receita": 1102.86,
-      "custo": 517.79,
-      "lucro": 585.07,
+      "receita": 1120.84,
+      "custo": 526.08,
+      "lucro": 594.76,
       "margem": 53,
       "margem_parcial": null,
       "pct_com_custo": 100,
-      "giro": 164,
+      "giro": 166,
       "produtos": [
+        {
+          "nome": "LAKA BARRINHA",
+          "qtd": 12,
+          "receita": 83.88,
+          "custo": 39.6,
+          "lucro": 44.28,
+          "margem": 53
+        },
+        {
+          "nome": "BIS OREO CAIXA",
+          "qtd": 3,
+          "receita": 32.97,
+          "custo": 14.97,
+          "lucro": 18,
+          "margem": 55
+        },
         {
           "nome": "BIS ORIGINAL 100,8G",
           "qtd": 5,
@@ -2742,14 +2758,6 @@
           "margem": 67
         },
         {
-          "nome": "LAKA BARRINHA",
-          "qtd": 11,
-          "receita": 76.89,
-          "custo": 36.3,
-          "lucro": 40.59,
-          "margem": 53
-        },
-        {
           "nome": "LAKA OREO",
           "qtd": 5,
           "receita": 64.95,
@@ -2796,28 +2804,28 @@
           "custo": 35.75,
           "lucro": 19.14,
           "margem": 35
-        },
-        {
-          "nome": "BIS OREO CAIXA",
-          "qtd": 2,
-          "receita": 21.98,
-          "custo": 9.98,
-          "lucro": 12,
-          "margem": 55
         }
       ]
     },
     {
       "manufacturer_id": 3301728,
       "nome": "SADIA",
-      "receita": 1032.92,
-      "custo": 691.29,
-      "lucro": 341.63,
+      "receita": 1057.91,
+      "custo": 708.59,
+      "lucro": 349.32,
       "margem": 33,
       "margem_parcial": null,
       "pct_com_custo": 100,
-      "giro": 48,
+      "giro": 49,
       "produtos": [
+        {
+          "nome": "SAD LAS BOLONHE-600G",
+          "qtd": 22,
+          "receita": 544.78,
+          "custo": 380.6,
+          "lucro": 164.18,
+          "margem": 30
+        },
         {
           "nome": "SADIA PIZZA MUSSARELA 440 G",
           "qtd": 3,
@@ -2825,14 +2833,6 @@
           "custo": 49.32,
           "lucro": 28.65,
           "margem": 37
-        },
-        {
-          "nome": "SAD LAS BOLONHE-600G",
-          "qtd": 21,
-          "receita": 519.79,
-          "custo": 363.3,
-          "lucro": 156.49,
-          "margem": 30
         },
         {
           "nome": "MAC N CHEESE CHEDDAR C",
@@ -2977,14 +2977,22 @@
     {
       "manufacturer_id": 3301667,
       "nome": "GUARA VITON",
-      "receita": 866.47,
-      "custo": 454.07,
-      "lucro": 412.4,
+      "receita": 870.96,
+      "custo": 455.86,
+      "lucro": 415.1,
       "margem": 48,
       "margem_parcial": null,
       "pct_com_custo": 100,
-      "giro": 103,
+      "giro": 104,
       "produtos": [
+        {
+          "nome": "GUARA VITON AÇAÍ BEBIDA DE GUARANÁ ADOÇADA-500ML",
+          "qtd": 11,
+          "receita": 49.39,
+          "custo": 19.69,
+          "lucro": 29.7,
+          "margem": 60
+        },
         {
           "nome": "COCA-COLA ZERO 600 ML",
           "qtd": 93,
@@ -2992,14 +3000,6 @@
           "custo": 436.17,
           "lucro": 385.4,
           "margem": 47
-        },
-        {
-          "nome": "GUARA VITON AÇAÍ BEBIDA DE GUARANÁ ADOÇADA-500ML",
-          "qtd": 10,
-          "receita": 44.9,
-          "custo": 17.9,
-          "lucro": 27,
-          "margem": 60
         }
       ]
     },
@@ -3080,20 +3080,20 @@
     {
       "manufacturer_id": 3301670,
       "nome": "RED BULL",
-      "receita": 704.44,
-      "custo": 388.94,
-      "lucro": 315.5,
+      "receita": 716.93,
+      "custo": 395.63,
+      "lucro": 321.3,
       "margem": 45,
       "margem_parcial": null,
       "pct_com_custo": 100,
-      "giro": 56,
+      "giro": 57,
       "produtos": [
         {
           "nome": "RED BULL ENERGY DRINK COM TAURINA-250ML",
-          "qtd": 25,
-          "receita": 312.25,
-          "custo": 167.25,
-          "lucro": 145,
+          "qtd": 26,
+          "receita": 324.74,
+          "custo": 173.94,
+          "lucro": 150.8,
           "margem": 46
         },
         {
@@ -3194,14 +3194,30 @@
     {
       "manufacturer_id": 6502640,
       "nome": "CACAU OURO NEGRO",
-      "receita": 587.56,
-      "custo": 319.6,
-      "lucro": 267.96,
-      "margem": 46,
+      "receita": 643.52,
+      "custo": 351.2,
+      "lucro": 292.32,
+      "margem": 45,
       "margem_parcial": null,
       "pct_com_custo": 100,
-      "giro": 44,
+      "giro": 48,
       "produtos": [
+        {
+          "nome": "TABLETE  BRANCO COM CREME DE AVELÃ",
+          "qtd": 18,
+          "receita": 251.82,
+          "custo": 142.2,
+          "lucro": 109.62,
+          "margem": 44
+        },
+        {
+          "nome": "TABLETE AO LEITE COM CREME DE AVELÃ",
+          "qtd": 16,
+          "receita": 223.84,
+          "custo": 126.4,
+          "lucro": 97.44,
+          "margem": 44
+        },
         {
           "nome": "TABLETE  BRANCO CARAMELO",
           "qtd": 4,
@@ -3211,28 +3227,12 @@
           "margem": 51
         },
         {
-          "nome": "TABLETE  BRANCO COM CREME DE AVELÃ",
-          "qtd": 16,
-          "receita": 223.84,
-          "custo": 126.4,
-          "lucro": 97.44,
-          "margem": 44
-        },
-        {
           "nome": "TABLETE AO LEITE CROCANTE",
           "qtd": 7,
           "receita": 83.93,
           "custo": 41.3,
           "lucro": 42.63,
           "margem": 51
-        },
-        {
-          "nome": "TABLETE AO LEITE COM CREME DE AVELÃ",
-          "qtd": 14,
-          "receita": 195.86,
-          "custo": 110.6,
-          "lucro": 85.26,
-          "margem": 44
         },
         {
           "nome": "TABLETE MEIO AMARGO",
@@ -3255,14 +3255,22 @@
     {
       "manufacturer_id": 4209578,
       "nome": "NORAC",
-      "receita": 576.6,
-      "custo": 340.66,
-      "lucro": 235.94,
+      "receita": 593.59,
+      "custo": 351,
+      "lucro": 242.59,
       "margem": 41,
       "margem_parcial": null,
       "pct_com_custo": 100,
-      "giro": 40,
+      "giro": 41,
       "produtos": [
+        {
+          "nome": "PÃO BRIOCHE FATIADO",
+          "qtd": 5,
+          "receita": 84.95,
+          "custo": 51.7,
+          "lucro": 33.25,
+          "margem": 39
+        },
         {
           "nome": "WRAP FRANGO",
           "qtd": 12,
@@ -3278,14 +3286,6 @@
           "custo": 98.8,
           "lucro": 70.07,
           "margem": 41
-        },
-        {
-          "nome": "PÃO BRIOCHE FATIADO",
-          "qtd": 4,
-          "receita": 67.96,
-          "custo": 41.36,
-          "lucro": 26.6,
-          "margem": 39
         },
         {
           "nome": "BRIOCHE PADERRI TRANÇADO À MÃO - 350G",
@@ -3459,6 +3459,51 @@
       ]
     },
     {
+      "manufacturer_id": 3301625,
+      "nome": "MARS",
+      "receita": 387.75,
+      "custo": 195.75,
+      "lucro": 192,
+      "margem": 50,
+      "margem_parcial": null,
+      "pct_com_custo": 100,
+      "giro": 45,
+      "produtos": [
+        {
+          "nome": "TWIX 15G",
+          "qtd": 30,
+          "receita": 119.7,
+          "custo": 52.5,
+          "lucro": 67.2,
+          "margem": 56
+        },
+        {
+          "nome": "PRINGLES ORIGINAL",
+          "qtd": 9,
+          "receita": 160.11,
+          "custo": 87.21,
+          "lucro": 72.9,
+          "margem": 46
+        },
+        {
+          "nome": "PRINGLES CHURRASCO",
+          "qtd": 3,
+          "receita": 53.97,
+          "custo": 29.07,
+          "lucro": 24.9,
+          "margem": 46
+        },
+        {
+          "nome": "PRINGLES CEBOLA",
+          "qtd": 3,
+          "receita": 53.97,
+          "custo": 26.97,
+          "lucro": 27,
+          "margem": 50
+        }
+      ]
+    },
+    {
       "manufacturer_id": 6738405,
       "nome": "EZE ",
       "receita": 383.84,
@@ -3500,51 +3545,6 @@
           "custo": 39.99,
           "lucro": 31.98,
           "margem": 44
-        }
-      ]
-    },
-    {
-      "manufacturer_id": 3301625,
-      "nome": "MARS",
-      "receita": 383.76,
-      "custo": 194,
-      "lucro": 189.76,
-      "margem": 49,
-      "margem_parcial": null,
-      "pct_com_custo": 100,
-      "giro": 44,
-      "produtos": [
-        {
-          "nome": "TWIX 15G",
-          "qtd": 29,
-          "receita": 115.71,
-          "custo": 50.75,
-          "lucro": 64.96,
-          "margem": 56
-        },
-        {
-          "nome": "PRINGLES ORIGINAL",
-          "qtd": 9,
-          "receita": 160.11,
-          "custo": 87.21,
-          "lucro": 72.9,
-          "margem": 46
-        },
-        {
-          "nome": "PRINGLES CHURRASCO",
-          "qtd": 3,
-          "receita": 53.97,
-          "custo": 29.07,
-          "lucro": 24.9,
-          "margem": 46
-        },
-        {
-          "nome": "PRINGLES CEBOLA",
-          "qtd": 3,
-          "receita": 53.97,
-          "custo": 26.97,
-          "lucro": 27,
-          "margem": 50
         }
       ]
     },
@@ -3758,6 +3758,43 @@
       ]
     },
     {
+      "manufacturer_id": 3301727,
+      "nome": "ITALAC",
+      "receita": 286.2,
+      "custo": 124.4,
+      "lucro": 161.8,
+      "margem": 57,
+      "margem_parcial": null,
+      "pct_com_custo": 100,
+      "giro": 30,
+      "produtos": [
+        {
+          "nome": "LEITE ITALAC 3%",
+          "qtd": 20,
+          "receita": 199.8,
+          "custo": 91.8,
+          "lucro": 108,
+          "margem": 54
+        },
+        {
+          "nome": "ITALAC L SEMI-1L",
+          "qtd": 9,
+          "receita": 76.41,
+          "custo": 26.91,
+          "lucro": 49.5,
+          "margem": 65
+        },
+        {
+          "nome": "ITALAC LEITE COND",
+          "qtd": 1,
+          "receita": 9.99,
+          "custo": 5.69,
+          "lucro": 4.3,
+          "margem": 43
+        }
+      ]
+    },
+    {
       "manufacturer_id": 3301702,
       "nome": "DURACELL",
       "receita": 285.92,
@@ -3832,43 +3869,6 @@
       ]
     },
     {
-      "manufacturer_id": 3301727,
-      "nome": "ITALAC",
-      "receita": 276.21,
-      "custo": 119.81,
-      "lucro": 156.4,
-      "margem": 57,
-      "margem_parcial": null,
-      "pct_com_custo": 100,
-      "giro": 29,
-      "produtos": [
-        {
-          "nome": "LEITE ITALAC 3%",
-          "qtd": 19,
-          "receita": 189.81,
-          "custo": 87.21,
-          "lucro": 102.6,
-          "margem": 54
-        },
-        {
-          "nome": "ITALAC L SEMI-1L",
-          "qtd": 9,
-          "receita": 76.41,
-          "custo": 26.91,
-          "lucro": 49.5,
-          "margem": 65
-        },
-        {
-          "nome": "ITALAC LEITE COND",
-          "qtd": 1,
-          "receita": 9.99,
-          "custo": 5.69,
-          "lucro": 4.3,
-          "margem": 43
-        }
-      ]
-    },
-    {
       "manufacturer_id": 3301673,
       "nome": "CORONA",
       "receita": 233.74,
@@ -3927,51 +3927,30 @@
       ]
     },
     {
-      "manufacturer_id": 3301715,
-      "nome": "AURORA",
-      "receita": 207.84,
-      "custo": 111.84,
-      "lucro": 96,
-      "margem": 46,
-      "margem_parcial": null,
-      "pct_com_custo": 100,
-      "giro": 16,
-      "produtos": [
-        {
-          "nome": "AURORA PRESUNTO COZIDO FATIADO-180G",
-          "qtd": 16,
-          "receita": 207.84,
-          "custo": 111.84,
-          "lucro": 96,
-          "margem": 46
-        }
-      ]
-    },
-    {
       "manufacturer_id": 4157550,
       "nome": "MUAI WHEY",
-      "receita": 197.82,
-      "custo": 114.3,
-      "lucro": 83.52,
+      "receita": 208.81,
+      "custo": 120.65,
+      "lucro": 88.16,
       "margem": 42,
       "margem_parcial": null,
       "pct_com_custo": 100,
-      "giro": 18,
+      "giro": 19,
       "produtos": [
+        {
+          "nome": "IOGURTE DESNATADO COM PREPARADO DE FRUTAS VERMELHAS HIBISCO E CEREAL PARA DIETAS COM RESTRICAO DE LACTOSE 250G",
+          "qtd": 4,
+          "receita": 43.96,
+          "custo": 25.4,
+          "lucro": 18.56,
+          "margem": 42
+        },
         {
           "nome": "IOGURTE DESNATADO COM PREPARADO DE MARACUJA PARA DIETAS COM RESTRICAO DE LACTOSE 250G",
           "qtd": 2,
           "receita": 21.98,
           "custo": 12.7,
           "lucro": 9.28,
-          "margem": 42
-        },
-        {
-          "nome": "IOGURTE DESNATADO COM PREPARADO DE FRUTAS VERMELHAS HIBISCO E CEREAL PARA DIETAS COM RESTRICAO DE LACTOSE 250G",
-          "qtd": 3,
-          "receita": 32.97,
-          "custo": 19.05,
-          "lucro": 13.92,
           "margem": 42
         },
         {
@@ -3997,6 +3976,27 @@
           "custo": 19.05,
           "lucro": 13.92,
           "margem": 42
+        }
+      ]
+    },
+    {
+      "manufacturer_id": 3301715,
+      "nome": "AURORA",
+      "receita": 207.84,
+      "custo": 111.84,
+      "lucro": 96,
+      "margem": 46,
+      "margem_parcial": null,
+      "pct_com_custo": 100,
+      "giro": 16,
+      "produtos": [
+        {
+          "nome": "AURORA PRESUNTO COZIDO FATIADO-180G",
+          "qtd": 16,
+          "receita": 207.84,
+          "custo": 111.84,
+          "lucro": 96,
+          "margem": 46
         }
       ]
     },
@@ -4034,6 +4034,35 @@
           "custo": 43.33,
           "lucro": 33.6,
           "margem": 44
+        }
+      ]
+    },
+    {
+      "manufacturer_id": 5063332,
+      "nome": "GATORADE",
+      "receita": 151.81,
+      "custo": 94.81,
+      "lucro": 57,
+      "margem": 38,
+      "margem_parcial": null,
+      "pct_com_custo": 100,
+      "giro": 19,
+      "produtos": [
+        {
+          "nome": "GATORADE SUPLEMENTO ALIMENTAR SABOR LIMÃO-500ML",
+          "qtd": 8,
+          "receita": 63.92,
+          "custo": 39.92,
+          "lucro": 24,
+          "margem": 38
+        },
+        {
+          "nome": "GATORADE TANGERINA-500MG",
+          "qtd": 11,
+          "receita": 87.89,
+          "custo": 54.89,
+          "lucro": 33,
+          "margem": 38
         }
       ]
     },
@@ -4092,35 +4121,6 @@
           "custo": 2.39,
           "lucro": 3.1,
           "margem": 56
-        }
-      ]
-    },
-    {
-      "manufacturer_id": 5063332,
-      "nome": "GATORADE",
-      "receita": 143.82,
-      "custo": 89.82,
-      "lucro": 54,
-      "margem": 38,
-      "margem_parcial": null,
-      "pct_com_custo": 100,
-      "giro": 18,
-      "produtos": [
-        {
-          "nome": "GATORADE SUPLEMENTO ALIMENTAR SABOR LIMÃO-500ML",
-          "qtd": 7,
-          "receita": 55.93,
-          "custo": 34.93,
-          "lucro": 21,
-          "margem": 38
-        },
-        {
-          "nome": "GATORADE TANGERINA-500MG",
-          "qtd": 11,
-          "receita": 87.89,
-          "custo": 54.89,
-          "lucro": 33,
-          "margem": 38
         }
       ]
     },
@@ -4743,6 +4743,27 @@
       ]
     },
     {
+      "manufacturer_id": 3312276,
+      "nome": "KELLOGGS",
+      "receita": 52.9,
+      "custo": 22.9,
+      "lucro": 30,
+      "margem": 57,
+      "margem_parcial": null,
+      "pct_com_custo": 100,
+      "giro": 10,
+      "produtos": [
+        {
+          "nome": "SUCRILHOS ORIGINAL 25G",
+          "qtd": 10,
+          "receita": 52.9,
+          "custo": 22.9,
+          "lucro": 30,
+          "margem": 57
+        }
+      ]
+    },
+    {
       "manufacturer_id": 3301672,
       "nome": "MAGUARY",
       "receita": 48.95,
@@ -4776,27 +4797,6 @@
           "custo": 11.98,
           "lucro": 8,
           "margem": 40
-        }
-      ]
-    },
-    {
-      "manufacturer_id": 3312276,
-      "nome": "KELLOGGS",
-      "receita": 47.61,
-      "custo": 20.61,
-      "lucro": 27,
-      "margem": 57,
-      "margem_parcial": null,
-      "pct_com_custo": 100,
-      "giro": 9,
-      "produtos": [
-        {
-          "nome": "SUCRILHOS ORIGINAL 25G",
-          "qtd": 9,
-          "receita": 47.61,
-          "custo": 20.61,
-          "lucro": 27,
-          "margem": 57
         }
       ]
     },
@@ -4922,6 +4922,35 @@
       ]
     },
     {
+      "manufacturer_id": 3301658,
+      "nome": "BOMBRIL",
+      "receita": 42.21,
+      "custo": 20.61,
+      "lucro": 21.6,
+      "margem": 51,
+      "margem_parcial": null,
+      "pct_com_custo": 100,
+      "giro": 9,
+      "produtos": [
+        {
+          "nome": "LIMPOL DETERGENTE LAVA COCO COM GLICERINA-500ML",
+          "qtd": 4,
+          "receita": 18.76,
+          "custo": 9.16,
+          "lucro": 9.6,
+          "margem": 51
+        },
+        {
+          "nome": "LIMPOL NEUTRO",
+          "qtd": 5,
+          "receita": 23.45,
+          "custo": 11.45,
+          "lucro": 12,
+          "margem": 51
+        }
+      ]
+    },
+    {
       "manufacturer_id": 3301628,
       "nome": "JDE",
       "receita": 41.99,
@@ -4968,35 +4997,6 @@
           "custo": 12.75,
           "lucro": 9.24,
           "margem": 42
-        }
-      ]
-    },
-    {
-      "manufacturer_id": 3301658,
-      "nome": "BOMBRIL",
-      "receita": 37.52,
-      "custo": 18.32,
-      "lucro": 19.2,
-      "margem": 51,
-      "margem_parcial": null,
-      "pct_com_custo": 100,
-      "giro": 8,
-      "produtos": [
-        {
-          "nome": "LIMPOL NEUTRO",
-          "qtd": 5,
-          "receita": 23.45,
-          "custo": 11.45,
-          "lucro": 12,
-          "margem": 51
-        },
-        {
-          "nome": "LIMPOL DETERGENTE LAVA COCO COM GLICERINA-500ML",
-          "qtd": 3,
-          "receita": 14.07,
-          "custo": 6.87,
-          "lucro": 7.2,
-          "margem": 51
         }
       ]
     },
@@ -5693,7 +5693,7 @@
     {
       "tipo": "positivo",
       "titulo": "🏆 Águas é sua categoria mais lucrativa",
-      "texto": "Gerou R$ 1469.80 de lucro em junho com margem média de 62%. Garanta sempre o estoque desta categoria."
+      "texto": "Gerou R$ 1472.40 de lucro em junho com margem média de 62%. Garanta sempre o estoque desta categoria."
     },
     {
       "tipo": "positivo",
@@ -5708,7 +5708,7 @@
     {
       "tipo": "info",
       "titulo": "🏪 Mercadinho 1 representa 90% do faturamento",
-      "texto": "Soul Brooklin: R$ 30161.42 (2940 transações) · Minimart: R$ 3471.60 (430 transações)."
+      "texto": "Soul Brooklin: R$ 30521.74 (2978 transações) · Minimart: R$ 3479.59 (431 transações)."
     },
     {
       "tipo": "info",
@@ -6195,8 +6195,8 @@
     "total_transacoes": 149
   },
   "total_buscado": 8000,
-  "produtos_com_custo": 1320,
+  "produtos_com_custo": 1323,
   "total_fabricantes_mapeados": 328,
-  "atualizado_em": "2026-12-19T11:00:47.737Z",
-  "atualizado_brt": "2026-12-19 08:00"
+  "atualizado_em": "2026-12-19T17:01:04.606Z",
+  "atualizado_brt": "2026-12-19 14:01"
 }
