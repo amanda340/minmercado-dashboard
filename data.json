@@ -1,13 +1,13 @@
 {
   "hoje": {
-    "faturamento": 74.91,
-    "faturamento_delta": -89.5,
-    "ticket_medio": 8.32,
-    "ticket_delta": -9,
-    "transacoes": 9,
-    "transacoes_delta": -88.5,
-    "margem_media": 55.1,
-    "margem_delta": 22.7,
+    "faturamento": 264.71,
+    "faturamento_delta": -62.9,
+    "ticket_medio": 9.13,
+    "ticket_delta": -0.1,
+    "transacoes": 29,
+    "transacoes_delta": -62.8,
+    "margem_media": 50,
+    "margem_delta": 11.4,
     "por_hora": [
       4,
       1,
@@ -17,12 +17,12 @@
       2,
       1,
       0,
+      8,
+      2,
+      2,
       0,
-      0,
-      0,
-      0,
-      0,
-      0,
+      2,
+      6,
       0,
       0,
       0,
@@ -43,12 +43,12 @@
       2,
       1,
       0,
+      8,
+      2,
+      2,
       0,
-      0,
-      0,
-      0,
-      0,
-      0,
+      2,
+      5,
       0,
       0,
       0,
@@ -74,7 +74,7 @@
       0,
       0,
       0,
-      0,
+      1,
       0,
       0,
       0,
@@ -89,56 +89,96 @@
     "top_produtos": [
       {
         "nome": "FRESCOA ÁGUA MINERAL NATURAL SEM GÁS-1,5L",
-        "vendas": 3,
-        "receita": 17.97,
+        "vendas": 4,
+        "receita": 23.96,
         "margem": 58
       },
       {
-        "nome": "HOT POCKET X BURGUER PICANHA 145G",
-        "vendas": 1,
-        "receita": 13.99,
-        "margem": 43
-      },
-      {
-        "nome": "NUTRY BARRA DE CEREAL CASTANHA",
-        "vendas": 1,
-        "receita": 3.99,
-        "margem": 69
+        "nome": "COCA-COLA REFRIGERANTE SABOR ORIGINAL -2L",
+        "vendas": 2,
+        "receita": 27.98,
+        "margem": 36
       },
       {
         "nome": "NESTLÉ CAFÉ TORRADO EM GRÃOS",
-        "vendas": 1,
-        "receita": 7.99,
+        "vendas": 2,
+        "receita": 15.98,
         "margem": 75
       },
       {
-        "nome": "NESTLÉ BEBIDA CREMOSA",
-        "vendas": 1,
-        "receita": 10.99,
-        "margem": 64
+        "nome": "IOGURTE DESNATADO COM PREPARADO DE FRUTAS VERMELHAS HIBISCO E CEREAL PARA DIETAS COM RESTRICAO DE LACTOSE 250G",
+        "vendas": 2,
+        "receita": 21.98,
+        "margem": 42
       },
       {
-        "nome": "SADIA HOT POCKET SABOR BACON -145G",
-        "vendas": 1,
-        "receita": 13.99,
-        "margem": 43
+        "nome": "ESCOVA DE DENTE NAVY",
+        "vendas": 2,
+        "receita": 17.98,
+        "margem": 81
       },
       {
-        "nome": "DEL VALLE FRUT SABOR UVA-450ML",
+        "nome": "BAUDUCCO BOLINHO SABOR GOTAS DE CHOCOLATE-40G",
+        "vendas": 2,
+        "receita": 7.98,
+        "margem": 63
+      },
+      {
+        "nome": "GATORADE SUPLEMENTO ALIMENTAR SABOR LIMÃO-500ML",
         "vendas": 1,
-        "receita": 5.99,
-        "margem": 50
+        "receita": 7.99,
+        "margem": 38
+      },
+      {
+        "nome": "NEVE PAPEL HIGIÊNICO NEUTRO FOLHA DUPLA-CONTÉM 04 ROLOS",
+        "vendas": 1,
+        "receita": 18.99,
+        "margem": 42
+      },
+      {
+        "nome": "CRYSTAL  ÁGUA MIN C GÁS-500ML",
+        "vendas": 1,
+        "receita": 3.99,
+        "margem": 30
+      },
+      {
+        "nome": "PANCO BISNAGUINHAS ORIGINAIS",
+        "vendas": 1,
+        "receita": 11.99,
+        "margem": 33
       }
     ],
     "analise_margem": [
       {
+        "nome": "ESCOVA DE DENTE NAVY",
+        "margem": 81,
+        "tem_custo": true,
+        "giro": 2,
+        "receita": 17.98,
+        "lucro": 14.64,
+        "hora_pico": "8h",
+        "classificacao": "estrela",
+        "cls_label": "⭐ Prioridade"
+      },
+      {
         "nome": "FRESCOA ÁGUA MINERAL NATURAL SEM GÁS-1,5L",
         "margem": 58,
         "tem_custo": true,
-        "giro": 3,
-        "receita": 17.97,
-        "lucro": 10.5,
+        "giro": 4,
+        "receita": 23.96,
+        "lucro": 14,
         "hora_pico": "0h",
+        "classificacao": "estrela",
+        "cls_label": "⭐ Prioridade"
+      },
+      {
+        "nome": "NESTLÉ CAFÉ TORRADO EM GRÃOS",
+        "margem": 75,
+        "tem_custo": true,
+        "giro": 2,
+        "receita": 15.98,
+        "lucro": 11.98,
+        "hora_pico": "6h",
         "classificacao": "estrela",
         "cls_label": "⭐ Prioridade"
       },
@@ -154,13 +194,57 @@
         "cls_label": "⭐ Prioridade"
       },
       {
-        "nome": "NESTLÉ CAFÉ TORRADO EM GRÃOS",
-        "margem": 75,
+        "nome": "TABLETE AO LEITE COM CREME DE AVELÃ",
+        "margem": 44,
+        "tem_custo": true,
+        "giro": 1,
+        "receita": 13.99,
+        "lucro": 6.09,
+        "hora_pico": "8h",
+        "classificacao": "estrela",
+        "cls_label": "⭐ Prioridade"
+      },
+      {
+        "nome": "BAUDUCCO BOLINHO SABOR GOTAS DE CHOCOLATE-40G",
+        "margem": 63,
+        "tem_custo": true,
+        "giro": 2,
+        "receita": 7.98,
+        "lucro": 5,
+        "hora_pico": "13h",
+        "classificacao": "estrela",
+        "cls_label": "⭐ Prioridade"
+      },
+      {
+        "nome": "CLOSEUP MENTA",
+        "margem": 69,
+        "tem_custo": true,
+        "giro": 1,
+        "receita": 6.99,
+        "lucro": 4.81,
+        "hora_pico": "8h",
+        "classificacao": "estrela",
+        "cls_label": "⭐ Prioridade"
+      },
+      {
+        "nome": "H2O LIMÃO COM SUCO DE FRUTA NATURAL NÃO AÇUCARES-500ML",
+        "margem": 44,
         "tem_custo": true,
         "giro": 1,
         "receita": 7.99,
-        "lucro": 5.99,
-        "hora_pico": "6h",
+        "lucro": 3.5,
+        "hora_pico": "13h",
+        "classificacao": "estrela",
+        "cls_label": "⭐ Prioridade"
+      },
+      {
+        "nome": "DEL VALLE FRUT SABOR UVA-450ML",
+        "margem": 50,
+        "tem_custo": true,
+        "giro": 1,
+        "receita": 5.99,
+        "lucro": 3,
+        "hora_pico": "1h",
         "classificacao": "estrela",
         "cls_label": "⭐ Prioridade"
       },
@@ -174,6 +258,61 @@
         "hora_pico": "3h",
         "classificacao": "estrela",
         "cls_label": "⭐ Prioridade"
+      },
+      {
+        "nome": "FRESCA ÁGUA 510ML",
+        "margem": 65,
+        "tem_custo": true,
+        "giro": 1,
+        "receita": 3.99,
+        "lucro": 2.6,
+        "hora_pico": "9h",
+        "classificacao": "estrela",
+        "cls_label": "⭐ Prioridade"
+      },
+      {
+        "nome": "COCA-COLA REFRIGERANTE SABOR ORIGINAL -2L",
+        "margem": 36,
+        "tem_custo": true,
+        "giro": 2,
+        "receita": 27.98,
+        "lucro": 10,
+        "hora_pico": "8h",
+        "classificacao": "volume",
+        "cls_label": "📦 Volume"
+      },
+      {
+        "nome": "IOGURTE DESNATADO COM PREPARADO DE FRUTAS VERMELHAS HIBISCO E CEREAL PARA DIETAS COM RESTRICAO DE LACTOSE 250G",
+        "margem": 42,
+        "tem_custo": true,
+        "giro": 2,
+        "receita": 21.98,
+        "lucro": 9.28,
+        "hora_pico": "8h",
+        "classificacao": "volume",
+        "cls_label": "📦 Volume"
+      },
+      {
+        "nome": "NEVE PAPEL HIGIÊNICO NEUTRO FOLHA DUPLA-CONTÉM 04 ROLOS",
+        "margem": 42,
+        "tem_custo": true,
+        "giro": 1,
+        "receita": 18.99,
+        "lucro": 8,
+        "hora_pico": "12h",
+        "classificacao": "volume",
+        "cls_label": "📦 Volume"
+      },
+      {
+        "nome": "SANDUÍCHE NATURAL PEITO DE PERU",
+        "margem": 40,
+        "tem_custo": true,
+        "giro": 1,
+        "receita": 15.99,
+        "lucro": 6.39,
+        "hora_pico": "8h",
+        "classificacao": "volume",
+        "cls_label": "📦 Volume"
       },
       {
         "nome": "HOT POCKET X BURGUER PICANHA 145G",
@@ -198,13 +337,35 @@
         "cls_label": "📦 Volume"
       },
       {
-        "nome": "DEL VALLE FRUT SABOR UVA-450ML",
-        "margem": 50,
+        "nome": "PANCO BISNAGUINHAS ORIGINAIS",
+        "margem": 33,
         "tem_custo": true,
         "giro": 1,
-        "receita": 5.99,
+        "receita": 11.99,
+        "lucro": 4,
+        "hora_pico": "9h",
+        "classificacao": "volume",
+        "cls_label": "📦 Volume"
+      },
+      {
+        "nome": "CHEETOS REQUEIJÃO",
+        "margem": 39,
+        "tem_custo": true,
+        "giro": 1,
+        "receita": 7.99,
+        "lucro": 3.1,
+        "hora_pico": "12h",
+        "classificacao": "volume",
+        "cls_label": "📦 Volume"
+      },
+      {
+        "nome": "GATORADE SUPLEMENTO ALIMENTAR SABOR LIMÃO-500ML",
+        "margem": 38,
+        "tem_custo": true,
+        "giro": 1,
+        "receita": 7.99,
         "lucro": 3,
-        "hora_pico": "1h",
+        "hora_pico": "10h",
         "classificacao": "volume",
         "cls_label": "📦 Volume"
       }
@@ -213,24 +374,24 @@
     "instalacoes": {
       "soul_brooklin": {
         "nome": "Mercadinho 1",
-        "faturamento": 74.91,
-        "transacoes": 9
+        "faturamento": 256.72,
+        "transacoes": 28
       },
       "minimart": {
         "nome": "Mercadinho 2",
-        "faturamento": 0,
-        "transacoes": 0
+        "faturamento": 7.99,
+        "transacoes": 1
       }
     }
   },
   "semana": {
-    "faturamento": 9604.59,
+    "faturamento": 9794.39,
     "faturamento_delta": 0,
-    "ticket_medio": 10.15,
+    "ticket_medio": 10.14,
     "ticket_delta": 0,
-    "transacoes": 946,
+    "transacoes": 966,
     "transacoes_delta": 0,
-    "margem_media": 43.6,
+    "margem_media": 43.7,
     "margem_delta": 0,
     "por_hora": [
       54,
@@ -241,12 +402,12 @@
       18,
       14,
       21,
-      14,
-      39,
-      45,
+      22,
+      41,
+      47,
       30,
-      76,
-      34,
+      78,
+      40,
       52,
       29,
       42,
@@ -267,12 +428,12 @@
       18,
       11,
       21,
-      13,
-      39,
+      21,
       41,
+      43,
       29,
-      72,
-      34,
+      74,
+      39,
       51,
       25,
       34,
@@ -298,7 +459,7 @@
       4,
       1,
       4,
-      0,
+      1,
       1,
       4,
       8,
@@ -313,8 +474,8 @@
     "top_produtos": [
       {
         "nome": "FRESCOA ÁGUA MINERAL NATURAL SEM GÁS-1,5L",
-        "vendas": 84,
-        "receita": 503.16,
+        "vendas": 85,
+        "receita": 509.15,
         "margem": 58
       },
       {
@@ -325,8 +486,8 @@
       },
       {
         "nome": "CRYSTAL  ÁGUA MIN C GÁS-500ML",
-        "vendas": 39,
-        "receita": 155.61,
+        "vendas": 40,
+        "receita": 159.6,
         "margem": 30
       },
       {
@@ -337,8 +498,8 @@
       },
       {
         "nome": "FRESCA ÁGUA 510ML",
-        "vendas": 26,
-        "receita": 103.74,
+        "vendas": 27,
+        "receita": 107.73,
         "margem": 65
       },
       {
@@ -377,9 +538,9 @@
         "nome": "FRESCOA ÁGUA MINERAL NATURAL SEM GÁS-1,5L",
         "margem": 58,
         "tem_custo": true,
-        "giro": 84,
-        "receita": 503.16,
-        "lucro": 294,
+        "giro": 85,
+        "receita": 509.15,
+        "lucro": 297.5,
         "hora_pico": "20h",
         "classificacao": "estrela",
         "cls_label": "⭐ Prioridade"
@@ -410,10 +571,21 @@
         "nome": "NESTLÉ CAFÉ TORRADO EM GRÃOS",
         "margem": 75,
         "tem_custo": true,
-        "giro": 12,
-        "receita": 95.88,
-        "lucro": 71.88,
+        "giro": 13,
+        "receita": 103.87,
+        "lucro": 77.87,
         "hora_pico": "6h",
+        "classificacao": "estrela",
+        "cls_label": "⭐ Prioridade"
+      },
+      {
+        "nome": "FRESCA ÁGUA 510ML",
+        "margem": 65,
+        "tem_custo": true,
+        "giro": 27,
+        "receita": 107.73,
+        "lucro": 70.2,
+        "hora_pico": "0h",
         "classificacao": "estrela",
         "cls_label": "⭐ Prioridade"
       },
@@ -425,17 +597,6 @@
         "receita": 149.88,
         "lucro": 69.6,
         "hora_pico": "12h",
-        "classificacao": "estrela",
-        "cls_label": "⭐ Prioridade"
-      },
-      {
-        "nome": "FRESCA ÁGUA 510ML",
-        "margem": 65,
-        "tem_custo": true,
-        "giro": 26,
-        "receita": 103.74,
-        "lucro": 67.6,
-        "hora_pico": "0h",
         "classificacao": "estrela",
         "cls_label": "⭐ Prioridade"
       },
@@ -465,9 +626,9 @@
         "nome": "H2O LIMÃO COM SUCO DE FRUTA NATURAL NÃO AÇUCARES-500ML",
         "margem": 44,
         "tem_custo": true,
-        "giro": 14,
-        "receita": 111.86,
-        "lucro": 49,
+        "giro": 15,
+        "receita": 119.85,
+        "lucro": 52.5,
         "hora_pico": "19h",
         "classificacao": "estrela",
         "cls_label": "⭐ Prioridade"
@@ -495,6 +656,17 @@
         "cls_label": "⭐ Prioridade"
       },
       {
+        "nome": "BAUDUCCO BOLINHO SABOR GOTAS DE CHOCOLATE-40G",
+        "margem": 63,
+        "tem_custo": true,
+        "giro": 15,
+        "receita": 59.85,
+        "lucro": 37.5,
+        "hora_pico": "22h",
+        "classificacao": "estrela",
+        "cls_label": "⭐ Prioridade"
+      },
+      {
         "nome": "ENERGY MONST GREN",
         "margem": 50,
         "tem_custo": true,
@@ -517,17 +689,6 @@
         "cls_label": "⭐ Prioridade"
       },
       {
-        "nome": "BAUDUCCO BOLINHO SABOR GOTAS DE CHOCOLATE-40G",
-        "margem": 63,
-        "tem_custo": true,
-        "giro": 13,
-        "receita": 51.87,
-        "lucro": 32.5,
-        "hora_pico": "22h",
-        "classificacao": "estrela",
-        "cls_label": "⭐ Prioridade"
-      },
-      {
         "nome": "BIS XTRA",
         "margem": 60,
         "tem_custo": true,
@@ -535,6 +696,17 @@
         "receita": 52.43,
         "lucro": 31.5,
         "hora_pico": "0h",
+        "classificacao": "estrela",
+        "cls_label": "⭐ Prioridade"
+      },
+      {
+        "nome": "TABLETE AO LEITE COM CREME DE AVELÃ",
+        "margem": 44,
+        "tem_custo": true,
+        "giro": 5,
+        "receita": 69.95,
+        "lucro": 30.45,
+        "hora_pico": "9h",
         "classificacao": "estrela",
         "cls_label": "⭐ Prioridade"
       },
@@ -581,39 +753,28 @@
         "hora_pico": "21h",
         "classificacao": "estrela",
         "cls_label": "⭐ Prioridade"
-      },
-      {
-        "nome": "COCA-COLA REFRIGERANTE ZERO AÇÚCAR -350ML",
-        "margem": 47,
-        "tem_custo": true,
-        "giro": 9,
-        "receita": 53.91,
-        "lucro": 25.2,
-        "hora_pico": "18h",
-        "classificacao": "estrela",
-        "cls_label": "⭐ Prioridade"
       }
     ],
     "estoque_baixo": [],
     "instalacoes": {
       "soul_brooklin": {
         "nome": "Mercadinho 1",
-        "faturamento": 8895.11,
-        "transacoes": 864
+        "faturamento": 9076.92,
+        "transacoes": 883
       },
       "minimart": {
         "nome": "Mercadinho 2",
-        "faturamento": 709.48,
-        "transacoes": 82
+        "faturamento": 717.47,
+        "transacoes": 83
       }
     }
   },
   "mes": {
-    "faturamento": 40028.5,
+    "faturamento": 40218.3,
     "faturamento_delta": 0,
     "ticket_medio": 9.97,
     "ticket_delta": 0,
-    "transacoes": 4015,
+    "transacoes": 4035,
     "transacoes_delta": 0,
     "margem_media": 44.5,
     "margem_delta": 0,
@@ -626,12 +787,12 @@
       32,
       38,
       76,
-      97,
-      142,
-      155,
+      105,
+      144,
+      157,
       148,
-      198,
-      125,
+      200,
+      131,
       173,
       207,
       199,
@@ -652,12 +813,12 @@
       32,
       32,
       66,
-      86,
-      133,
-      139,
+      94,
       135,
-      174,
-      112,
+      141,
+      135,
+      176,
+      117,
       156,
       183,
       174,
@@ -683,7 +844,7 @@
       16,
       13,
       24,
-      13,
+      14,
       17,
       24,
       25,
@@ -698,8 +859,8 @@
     "top_produtos": [
       {
         "nome": "FRESCOA ÁGUA MINERAL NATURAL SEM GÁS-1,5L",
-        "vendas": 396,
-        "receita": 2372.04,
+        "vendas": 397,
+        "receita": 2378.03,
         "margem": 58
       },
       {
@@ -710,8 +871,8 @@
       },
       {
         "nome": "CRYSTAL  ÁGUA MIN C GÁS-500ML",
-        "vendas": 156,
-        "receita": 622.44,
+        "vendas": 157,
+        "receita": 626.43,
         "margem": 30
       },
       {
@@ -722,8 +883,8 @@
       },
       {
         "nome": "FRESCA ÁGUA 510ML",
-        "vendas": 126,
-        "receita": 502.74,
+        "vendas": 127,
+        "receita": 506.73,
         "margem": 65
       },
       {
@@ -740,8 +901,8 @@
       },
       {
         "nome": "NESTLÉ CAFÉ TORRADO EM GRÃOS",
-        "vendas": 75,
-        "receita": 599.25,
+        "vendas": 76,
+        "receita": 607.24,
         "margem": 75
       },
       {
@@ -762,9 +923,9 @@
         "nome": "FRESCOA ÁGUA MINERAL NATURAL SEM GÁS-1,5L",
         "margem": 58,
         "tem_custo": true,
-        "giro": 396,
-        "receita": 2372.04,
-        "lucro": 1386,
+        "giro": 397,
+        "receita": 2378.03,
+        "lucro": 1389.5,
         "hora_pico": "20h",
         "classificacao": "estrela",
         "cls_label": "⭐ Prioridade"
@@ -781,6 +942,17 @@
         "cls_label": "⭐ Prioridade"
       },
       {
+        "nome": "NESTLÉ CAFÉ TORRADO EM GRÃOS",
+        "margem": 75,
+        "tem_custo": true,
+        "giro": 76,
+        "receita": 607.24,
+        "lucro": 455.24,
+        "hora_pico": "9h",
+        "classificacao": "estrela",
+        "cls_label": "⭐ Prioridade"
+      },
+      {
         "nome": "COCA-COLA ZERO 600 ML",
         "margem": 47,
         "tem_custo": true,
@@ -792,23 +964,12 @@
         "cls_label": "⭐ Prioridade"
       },
       {
-        "nome": "NESTLÉ CAFÉ TORRADO EM GRÃOS",
-        "margem": 75,
-        "tem_custo": true,
-        "giro": 75,
-        "receita": 599.25,
-        "lucro": 449.25,
-        "hora_pico": "9h",
-        "classificacao": "estrela",
-        "cls_label": "⭐ Prioridade"
-      },
-      {
         "nome": "FRESCA ÁGUA 510ML",
         "margem": 65,
         "tem_custo": true,
-        "giro": 126,
-        "receita": 502.74,
-        "lucro": 327.6,
+        "giro": 127,
+        "receita": 506.73,
+        "lucro": 330.2,
         "hora_pico": "0h",
         "classificacao": "estrela",
         "cls_label": "⭐ Prioridade"
@@ -850,9 +1011,9 @@
         "nome": "BAUDUCCO BOLINHO SABOR GOTAS DE CHOCOLATE-40G",
         "margem": 63,
         "tem_custo": true,
-        "giro": 63,
-        "receita": 251.37,
-        "lucro": 157.5,
+        "giro": 65,
+        "receita": 259.35,
+        "lucro": 162.5,
         "hora_pico": "20h",
         "classificacao": "estrela",
         "cls_label": "⭐ Prioridade"
@@ -983,40 +1144,40 @@
     "instalacoes": {
       "soul_brooklin": {
         "nome": "Mercadinho 1",
-        "faturamento": 35979.75,
-        "transacoes": 3520
+        "faturamento": 36161.56,
+        "transacoes": 3539
       },
       "minimart": {
         "nome": "Mercadinho 2",
-        "faturamento": 4048.75,
-        "transacoes": 495
+        "faturamento": 4056.74,
+        "transacoes": 496
       }
     }
   },
   "todas": {
-    "faturamento": 81257.47,
+    "faturamento": 81213.47,
     "faturamento_delta": 0,
-    "ticket_medio": 10.16,
+    "ticket_medio": 10.15,
     "ticket_delta": 0,
     "transacoes": 8000,
     "transacoes_delta": 0,
     "margem_media": 44.7,
     "margem_delta": 0,
     "por_hora": [
-      347,
-      170,
+      346,
+      168,
       158,
       96,
       82,
-      63,
+      62,
       94,
-      159,
-      201,
-      273,
-      284,
+      147,
+      209,
+      275,
+      286,
       242,
-      352,
-      285,
+      354,
+      291,
       340,
       414,
       343,
@@ -1026,23 +1187,23 @@
       774,
       600,
       591,
-      467
+      463
     ],
     "por_hora_soul": [
-      274,
-      143,
+      273,
+      141,
       122,
       79,
       72,
-      63,
+      62,
       82,
-      144,
-      178,
-      255,
-      265,
+      132,
+      186,
+      257,
+      267,
       222,
-      319,
-      260,
+      321,
+      265,
       312,
       375,
       314,
@@ -1052,7 +1213,7 @@
       701,
       546,
       542,
-      412
+      408
     ],
     "por_hora_mini": [
       73,
@@ -1068,7 +1229,7 @@
       19,
       20,
       33,
-      25,
+      26,
       28,
       39,
       29,
@@ -1083,20 +1244,20 @@
     "top_produtos": [
       {
         "nome": "FRESCOA ÁGUA MINERAL NATURAL SEM GÁS-1,5L",
-        "vendas": 720,
-        "receita": 4312.8,
+        "vendas": 718,
+        "receita": 4300.82,
         "margem": 58
       },
       {
         "nome": "CRYSTAL  ÁGUA MIN C GÁS-500ML",
-        "vendas": 338,
-        "receita": 1348.62,
+        "vendas": 339,
+        "receita": 1352.61,
         "margem": 30
       },
       {
         "nome": "BUDWEISER CERVEJA 330ML",
-        "vendas": 291,
-        "receita": 2034.09,
+        "vendas": 288,
+        "receita": 2013.12,
         "margem": 30
       },
       {
@@ -1107,8 +1268,8 @@
       },
       {
         "nome": "FRESCA ÁGUA 510ML",
-        "vendas": 226,
-        "receita": 901.74,
+        "vendas": 227,
+        "receita": 905.73,
         "margem": 65
       },
       {
@@ -1131,8 +1292,8 @@
       },
       {
         "nome": "NESTLÉ BEBIDA CREMOSA",
-        "vendas": 150,
-        "receita": 1645.2,
+        "vendas": 149,
+        "receita": 1634.21,
         "margem": 64
       },
       {
@@ -1147,9 +1308,9 @@
         "nome": "FRESCOA ÁGUA MINERAL NATURAL SEM GÁS-1,5L",
         "margem": 58,
         "tem_custo": true,
-        "giro": 720,
-        "receita": 4312.8,
-        "lucro": 2520,
+        "giro": 718,
+        "receita": 4300.82,
+        "lucro": 2513,
         "hora_pico": "20h",
         "classificacao": "estrela",
         "cls_label": "⭐ Prioridade"
@@ -1158,9 +1319,9 @@
         "nome": "NESTLÉ BEBIDA CREMOSA",
         "margem": 64,
         "tem_custo": true,
-        "giro": 150,
-        "receita": 1645.2,
-        "lucro": 1045.2,
+        "giro": 149,
+        "receita": 1634.21,
+        "lucro": 1038.21,
         "hora_pico": "9h",
         "classificacao": "estrela",
         "cls_label": "⭐ Prioridade"
@@ -1191,9 +1352,9 @@
         "nome": "FRESCA ÁGUA 510ML",
         "margem": 65,
         "tem_custo": true,
-        "giro": 226,
-        "receita": 901.74,
-        "lucro": 587.6,
+        "giro": 227,
+        "receita": 905.73,
+        "lucro": 590.2,
         "hora_pico": "0h",
         "classificacao": "estrela",
         "cls_label": "⭐ Prioridade"
@@ -1235,21 +1396,10 @@
         "nome": "BAUDUCCO BOLINHO SABOR GOTAS DE CHOCOLATE-40G",
         "margem": 63,
         "tem_custo": true,
-        "giro": 111,
-        "receita": 442.49,
-        "lucro": 277.1,
+        "giro": 113,
+        "receita": 450.47,
+        "lucro": 282.1,
         "hora_pico": "20h",
-        "classificacao": "estrela",
-        "cls_label": "⭐ Prioridade"
-      },
-      {
-        "nome": "OVOS MANT",
-        "margem": 53,
-        "tem_custo": true,
-        "giro": 30,
-        "receita": 508,
-        "lucro": 268.3,
-        "hora_pico": "7h",
         "classificacao": "estrela",
         "cls_label": "⭐ Prioridade"
       },
@@ -1257,10 +1407,21 @@
         "nome": "LEITE ITALAC 3%",
         "margem": 54,
         "tem_custo": true,
-        "giro": 48,
-        "receita": 479.52,
-        "lucro": 259.2,
+        "giro": 47,
+        "receita": 469.53,
+        "lucro": 253.8,
         "hora_pico": "10h",
+        "classificacao": "estrela",
+        "cls_label": "⭐ Prioridade"
+      },
+      {
+        "nome": "OVOS MANT",
+        "margem": 53,
+        "tem_custo": true,
+        "giro": 28,
+        "receita": 474.02,
+        "lucro": 250.3,
+        "hora_pico": "8h",
         "classificacao": "estrela",
         "cls_label": "⭐ Prioridade"
       },
@@ -1368,44 +1529,44 @@
     "instalacoes": {
       "soul_brooklin": {
         "nome": "Mercadinho 1",
-        "faturamento": 74750.88,
-        "transacoes": 7196
+        "faturamento": 74698.89,
+        "transacoes": 7195
       },
       "minimart": {
         "nome": "Mercadinho 2",
-        "faturamento": 6506.59,
-        "transacoes": 804
+        "faturamento": 6514.58,
+        "transacoes": 805
       }
     }
   },
   "categorias_mes": [
     {
       "nome": "Águas",
-      "lucro": 1713.6,
-      "receita": 2874.78,
-      "giro": 522,
+      "lucro": 1719.7,
+      "receita": 2884.76,
+      "giro": 524,
       "margem_media": 62,
       "n_produtos": 2,
       "top3": [
         {
           "nome": "FRESCOA ÁGUA MINERAL NATURAL SEM GÁS-1,5L",
-          "lucro": 1386,
+          "lucro": 1389.5,
           "margem": 58,
-          "giro": 396
+          "giro": 397
         },
         {
           "nome": "FRESCA ÁGUA 510ML",
-          "lucro": 327.6,
+          "lucro": 330.2,
           "margem": 65,
-          "giro": 126
+          "giro": 127
         }
       ]
     },
     {
       "nome": "Laticínios/Café",
-      "lucro": 1203.2,
-      "receita": 1879.67,
-      "giro": 203,
+      "lucro": 1209.19,
+      "receita": 1887.66,
+      "giro": 204,
       "margem_media": 60,
       "n_produtos": 4,
       "top3": [
@@ -1417,9 +1578,9 @@
         },
         {
           "nome": "NESTLÉ CAFÉ TORRADO EM GRÃOS",
-          "lucro": 449.25,
+          "lucro": 455.24,
           "margem": 75,
-          "giro": 75
+          "giro": 76
         },
         {
           "nome": "LEITE ITALAC 3%",
@@ -1515,17 +1676,17 @@
     },
     {
       "nome": "Doces",
-      "lucro": 297.5,
-      "receita": 461.09,
-      "giro": 91,
+      "lucro": 302.5,
+      "receita": 469.07,
+      "giro": 93,
       "margem_media": 65,
       "n_produtos": 2,
       "top3": [
         {
           "nome": "BAUDUCCO BOLINHO SABOR GOTAS DE CHOCOLATE-40G",
-          "lucro": 157.5,
+          "lucro": 162.5,
           "margem": 63,
-          "giro": 63
+          "giro": 65
         },
         {
           "nome": "BIS XTRA BRANCO LACTA",
@@ -1578,14 +1739,30 @@
     {
       "manufacturer_id": 3301668,
       "nome": "FEMSA",
-      "receita": 4232.15,
-      "custo": 2635.34,
-      "lucro": 1596.81,
+      "receita": 4268.12,
+      "custo": 2657.81,
+      "lucro": 1610.31,
       "margem": 38,
       "margem_parcial": null,
       "pct_com_custo": 100,
-      "giro": 515,
+      "giro": 518,
       "produtos": [
+        {
+          "nome": "H2O LIMÃO COM SUCO DE FRUTA NATURAL NÃO AÇUCARES-500ML",
+          "qtd": 38,
+          "receita": 302.82,
+          "custo": 170.62,
+          "lucro": 132.2,
+          "margem": 44
+        },
+        {
+          "nome": "COCA-COLA REFRIGERANTE SABOR ORIGINAL -2L",
+          "qtd": 33,
+          "receita": 461.67,
+          "custo": 296.67,
+          "lucro": 165,
+          "margem": 36
+        },
         {
           "nome": "COCA-COLA REFRIGERANTE ZERO AÇÚCAR -2L",
           "qtd": 64,
@@ -1601,22 +1778,6 @@
           "custo": 29.9,
           "lucro": 25,
           "margem": 46
-        },
-        {
-          "nome": "H2O LIMÃO COM SUCO DE FRUTA NATURAL NÃO AÇUCARES-500ML",
-          "qtd": 37,
-          "receita": 294.83,
-          "custo": 166.13,
-          "lucro": 128.7,
-          "margem": 44
-        },
-        {
-          "nome": "COCA-COLA REFRIGERANTE SABOR ORIGINAL -2L",
-          "qtd": 31,
-          "receita": 433.69,
-          "custo": 278.69,
-          "lucro": 155,
-          "margem": 36
         },
         {
           "nome": "FANTA LARANJA-600ML",
@@ -1703,28 +1864,28 @@
     {
       "manufacturer_id": 3301671,
       "nome": "FRESCOA",
-      "receita": 2874.78,
-      "custo": 1161.18,
-      "lucro": 1713.6,
+      "receita": 2884.76,
+      "custo": 1165.06,
+      "lucro": 1719.7,
       "margem": 60,
       "margem_parcial": null,
       "pct_com_custo": 100,
-      "giro": 522,
+      "giro": 524,
       "produtos": [
         {
           "nome": "FRESCOA ÁGUA MINERAL NATURAL SEM GÁS-1,5L",
-          "qtd": 396,
-          "receita": 2372.04,
-          "custo": 986.04,
-          "lucro": 1386,
+          "qtd": 397,
+          "receita": 2378.03,
+          "custo": 988.53,
+          "lucro": 1389.5,
           "margem": 58
         },
         {
           "nome": "FRESCA ÁGUA 510ML",
-          "qtd": 126,
-          "receita": 502.74,
-          "custo": 175.14,
-          "lucro": 327.6,
+          "qtd": 127,
+          "receita": 506.73,
+          "custo": 176.53,
+          "lucro": 330.2,
           "margem": 65
         }
       ]
@@ -1942,14 +2103,22 @@
     {
       "manufacturer_id": 3301635,
       "nome": "PEPSICO",
-      "receita": 1588.3,
-      "custo": 892.67,
-      "lucro": 695.63,
+      "receita": 1596.29,
+      "custo": 897.56,
+      "lucro": 698.73,
       "margem": 44,
       "margem_parcial": null,
       "pct_com_custo": 100,
-      "giro": 140,
+      "giro": 141,
       "produtos": [
+        {
+          "nome": "CHEETOS REQUEIJÃO",
+          "qtd": 14,
+          "receita": 111.86,
+          "custo": 68.46,
+          "lucro": 43.4,
+          "margem": 39
+        },
         {
           "nome": "FANDANGOS SALGADINHO DE MILHO SABOR PRESUNTO-35G",
           "qtd": 8,
@@ -1997,14 +2166,6 @@
           "custo": 111.86,
           "lucro": 98.5,
           "margem": 47
-        },
-        {
-          "nome": "CHEETOS REQUEIJÃO",
-          "qtd": 13,
-          "receita": 103.87,
-          "custo": 63.57,
-          "lucro": 40.3,
-          "margem": 39
         },
         {
           "nome": "RUFFLES BATATA FRITA ONDULADA COM CEBOLA E SALSA-68G",
@@ -2445,20 +2606,20 @@
     {
       "manufacturer_id": 4209575,
       "nome": "MÁQUINA NESTLÉ",
-      "receita": 1420.2,
-      "custo": 450,
-      "lucro": 970.2,
+      "receita": 1428.19,
+      "custo": 452,
+      "lucro": 976.19,
       "margem": 68,
       "margem_parcial": null,
       "pct_com_custo": 100,
-      "giro": 150,
+      "giro": 151,
       "produtos": [
         {
           "nome": "NESTLÉ CAFÉ TORRADO EM GRÃOS",
-          "qtd": 75,
-          "receita": 599.25,
-          "custo": 150,
-          "lucro": 449.25,
+          "qtd": 76,
+          "receita": 607.24,
+          "custo": 152,
+          "lucro": 455.24,
           "margem": 75
         },
         {
@@ -2817,28 +2978,28 @@
     {
       "manufacturer_id": 6888947,
       "nome": "MANIA FOODS",
-      "receita": 1078.35,
-      "custo": 649.98,
-      "lucro": 428.37,
+      "receita": 1094.34,
+      "custo": 659.58,
+      "lucro": 434.76,
       "margem": 40,
       "margem_parcial": null,
       "pct_com_custo": 100,
-      "giro": 65,
+      "giro": 66,
       "produtos": [
+        {
+          "nome": "SANDUÍCHE NATURAL PEITO DE PERU",
+          "qtd": 23,
+          "receita": 367.77,
+          "custo": 220.8,
+          "lucro": 146.97,
+          "margem": 40
+        },
         {
           "nome": "SANDUÍCHE NATURAL SALAME E PROVOLONE",
           "qtd": 20,
           "receita": 319.8,
           "custo": 192,
           "lucro": 127.8,
-          "margem": 40
-        },
-        {
-          "nome": "SANDUÍCHE NATURAL PEITO DE PERU",
-          "qtd": 22,
-          "receita": 351.78,
-          "custo": 211.2,
-          "lucro": 140.58,
           "margem": 40
         },
         {
@@ -3108,28 +3269,28 @@
     {
       "manufacturer_id": 6502640,
       "nome": "CACAU OURO NEGRO",
-      "receita": 711.47,
-      "custo": 388.7,
-      "lucro": 322.77,
+      "receita": 725.46,
+      "custo": 396.6,
+      "lucro": 328.86,
       "margem": 45,
       "margem_parcial": null,
       "pct_com_custo": 100,
-      "giro": 53,
+      "giro": 54,
       "produtos": [
+        {
+          "nome": "TABLETE AO LEITE COM CREME DE AVELÃ",
+          "qtd": 19,
+          "receita": 265.81,
+          "custo": 150.1,
+          "lucro": 115.71,
+          "margem": 44
+        },
         {
           "nome": "TABLETE  BRANCO COM CREME DE AVELÃ",
           "qtd": 20,
           "receita": 279.8,
           "custo": 158,
           "lucro": 121.8,
-          "margem": 44
-        },
-        {
-          "nome": "TABLETE AO LEITE COM CREME DE AVELÃ",
-          "qtd": 18,
-          "receita": 251.82,
-          "custo": 142.2,
-          "lucro": 109.62,
           "margem": 44
         },
         {
@@ -3230,20 +3391,20 @@
     {
       "manufacturer_id": 3312059,
       "nome": "CRYSTAL",
-      "receita": 622.44,
-      "custo": 435.24,
-      "lucro": 187.2,
+      "receita": 626.43,
+      "custo": 438.03,
+      "lucro": 188.4,
       "margem": 30,
       "margem_parcial": null,
       "pct_com_custo": 100,
-      "giro": 156,
+      "giro": 157,
       "produtos": [
         {
           "nome": "CRYSTAL  ÁGUA MIN C GÁS-500ML",
-          "qtd": 156,
-          "receita": 622.44,
-          "custo": 435.24,
-          "lucro": 187.2,
+          "qtd": 157,
+          "receita": 626.43,
+          "custo": 438.03,
+          "lucro": 188.4,
           "margem": 30
         }
       ]
@@ -3548,6 +3709,43 @@
       ]
     },
     {
+      "manufacturer_id": 3301617,
+      "nome": "BAUDUCCO",
+      "receita": 391.16,
+      "custo": 158.66,
+      "lucro": 232.5,
+      "margem": 59,
+      "margem_parcial": null,
+      "pct_com_custo": 100,
+      "giro": 84,
+      "produtos": [
+        {
+          "nome": "BAUDUCCO BOLINHO SABOR GOTAS DE CHOCOLATE-40G",
+          "qtd": 65,
+          "receita": 259.35,
+          "custo": 96.85,
+          "lucro": 162.5,
+          "margem": 63
+        },
+        {
+          "nome": "BAUDUCCO ROLL",
+          "qtd": 11,
+          "receita": 43.89,
+          "custo": 21.89,
+          "lucro": 22,
+          "margem": 50
+        },
+        {
+          "nome": "BAUDUCCO CHOCO",
+          "qtd": 8,
+          "receita": 87.92,
+          "custo": 39.92,
+          "lucro": 48,
+          "margem": 55
+        }
+      ]
+    },
+    {
       "manufacturer_id": 3301678,
       "nome": "LEO PIPOCAS",
       "receita": 385.79,
@@ -3573,43 +3771,6 @@
           "custo": 156,
           "lucro": 77.87,
           "margem": 33
-        }
-      ]
-    },
-    {
-      "manufacturer_id": 3301617,
-      "nome": "BAUDUCCO",
-      "receita": 383.18,
-      "custo": 155.68,
-      "lucro": 227.5,
-      "margem": 59,
-      "margem_parcial": null,
-      "pct_com_custo": 100,
-      "giro": 82,
-      "produtos": [
-        {
-          "nome": "BAUDUCCO BOLINHO SABOR GOTAS DE CHOCOLATE-40G",
-          "qtd": 63,
-          "receita": 251.37,
-          "custo": 93.87,
-          "lucro": 157.5,
-          "margem": 63
-        },
-        {
-          "nome": "BAUDUCCO ROLL",
-          "qtd": 11,
-          "receita": 43.89,
-          "custo": 21.89,
-          "lucro": 22,
-          "margem": 50
-        },
-        {
-          "nome": "BAUDUCCO CHOCO",
-          "qtd": 8,
-          "receita": 87.92,
-          "custo": 39.92,
-          "lucro": 48,
-          "margem": 55
         }
       ]
     },
@@ -3822,28 +3983,28 @@
     {
       "manufacturer_id": 4157550,
       "nome": "MUAI WHEY",
-      "receita": 230.79,
-      "custo": 133.35,
-      "lucro": 97.44,
+      "receita": 252.77,
+      "custo": 146.05,
+      "lucro": 106.72,
       "margem": 42,
       "margem_parcial": null,
       "pct_com_custo": 100,
-      "giro": 21,
+      "giro": 23,
       "produtos": [
+        {
+          "nome": "IOGURTE DESNATADO COM PREPARADO DE FRUTAS VERMELHAS HIBISCO E CEREAL PARA DIETAS COM RESTRICAO DE LACTOSE 250G",
+          "qtd": 7,
+          "receita": 76.93,
+          "custo": 44.45,
+          "lucro": 32.48,
+          "margem": 42
+        },
         {
           "nome": "IOGURTE DESNATADO COM PEDAÇOS ABACAXI ZERO-250G",
           "qtd": 3,
           "receita": 32.97,
           "custo": 19.05,
           "lucro": 13.92,
-          "margem": 42
-        },
-        {
-          "nome": "IOGURTE DESNATADO COM PREPARADO DE FRUTAS VERMELHAS HIBISCO E CEREAL PARA DIETAS COM RESTRICAO DE LACTOSE 250G",
-          "qtd": 5,
-          "receita": 54.95,
-          "custo": 31.75,
-          "lucro": 23.2,
           "margem": 42
         },
         {
@@ -3896,28 +4057,28 @@
     {
       "manufacturer_id": 5063332,
       "nome": "GATORADE",
-      "receita": 207.74,
-      "custo": 129.74,
-      "lucro": 78,
+      "receita": 215.73,
+      "custo": 134.73,
+      "lucro": 81,
       "margem": 38,
       "margem_parcial": null,
       "pct_com_custo": 100,
-      "giro": 26,
+      "giro": 27,
       "produtos": [
+        {
+          "nome": "GATORADE SUPLEMENTO ALIMENTAR SABOR LIMÃO-500ML",
+          "qtd": 13,
+          "receita": 103.87,
+          "custo": 64.87,
+          "lucro": 39,
+          "margem": 38
+        },
         {
           "nome": "GATORADE TANGERINA-500MG",
           "qtd": 14,
           "receita": 111.86,
           "custo": 69.86,
           "lucro": 42,
-          "margem": 38
-        },
-        {
-          "nome": "GATORADE SUPLEMENTO ALIMENTAR SABOR LIMÃO-500ML",
-          "qtd": 12,
-          "receita": 95.88,
-          "custo": 59.88,
-          "lucro": 36,
           "margem": 38
         }
       ]
@@ -3940,6 +4101,27 @@
           "custo": 125.82,
           "lucro": 72,
           "margem": 36
+        }
+      ]
+    },
+    {
+      "manufacturer_id": 3301684,
+      "nome": "NEVE",
+      "receita": 177.9,
+      "custo": 109.9,
+      "lucro": 68,
+      "margem": 38,
+      "margem_parcial": null,
+      "pct_com_custo": 100,
+      "giro": 10,
+      "produtos": [
+        {
+          "nome": "NEVE PAPEL HIGIÊNICO NEUTRO FOLHA DUPLA-CONTÉM 04 ROLOS",
+          "qtd": 10,
+          "receita": 177.9,
+          "custo": 109.9,
+          "lucro": 68,
+          "margem": 38
         }
       ]
     },
@@ -3981,23 +4163,23 @@
       ]
     },
     {
-      "manufacturer_id": 3301684,
-      "nome": "NEVE",
-      "receita": 158.91,
-      "custo": 98.91,
-      "lucro": 60,
-      "margem": 38,
+      "manufacturer_id": 3337632,
+      "nome": "PANCO",
+      "receita": 166.66,
+      "custo": 111.86,
+      "lucro": 54.8,
+      "margem": 33,
       "margem_parcial": null,
       "pct_com_custo": 100,
-      "giro": 9,
+      "giro": 14,
       "produtos": [
         {
-          "nome": "NEVE PAPEL HIGIÊNICO NEUTRO FOLHA DUPLA-CONTÉM 04 ROLOS",
-          "qtd": 9,
-          "receita": 158.91,
-          "custo": 98.91,
-          "lucro": 60,
-          "margem": 38
+          "nome": "PANCO BISNAGUINHAS ORIGINAIS",
+          "qtd": 14,
+          "receita": 166.66,
+          "custo": 111.86,
+          "lucro": 54.8,
+          "margem": 33
         }
       ]
     },
@@ -4056,27 +4238,6 @@
           "custo": 90.87,
           "lucro": 65,
           "margem": 42
-        }
-      ]
-    },
-    {
-      "manufacturer_id": 3337632,
-      "nome": "PANCO",
-      "receita": 154.67,
-      "custo": 103.87,
-      "lucro": 50.8,
-      "margem": 33,
-      "margem_parcial": null,
-      "pct_com_custo": 100,
-      "giro": 13,
-      "produtos": [
-        {
-          "nome": "PANCO BISNAGUINHAS ORIGINAIS",
-          "qtd": 13,
-          "receita": 154.67,
-          "custo": 103.87,
-          "lucro": 50.8,
-          "margem": 33
         }
       ]
     },
@@ -4586,6 +4747,27 @@
       ]
     },
     {
+      "manufacturer_id": 6070973,
+      "nome": "ESCOVA NAVY",
+      "receita": 80.91,
+      "custo": 15.03,
+      "lucro": 65.88,
+      "margem": 81,
+      "margem_parcial": null,
+      "pct_com_custo": 100,
+      "giro": 9,
+      "produtos": [
+        {
+          "nome": "ESCOVA DE DENTE NAVY",
+          "qtd": 9,
+          "receita": 80.91,
+          "custo": 15.03,
+          "lucro": 65.88,
+          "margem": 81
+        }
+      ]
+    },
+    {
       "manufacturer_id": 3301672,
       "nome": "MAGUARY",
       "receita": 78.92,
@@ -4719,27 +4901,6 @@
           "custo": 46.2,
           "lucro": 19.77,
           "margem": 30
-        }
-      ]
-    },
-    {
-      "manufacturer_id": 6070973,
-      "nome": "ESCOVA NAVY",
-      "receita": 62.93,
-      "custo": 11.69,
-      "lucro": 51.24,
-      "margem": 81,
-      "margem_parcial": null,
-      "pct_com_custo": 100,
-      "giro": 7,
-      "produtos": [
-        {
-          "nome": "ESCOVA DE DENTE NAVY",
-          "qtd": 7,
-          "receita": 62.93,
-          "custo": 11.69,
-          "lucro": 51.24,
-          "margem": 81
         }
       ]
     },
@@ -4902,6 +5063,27 @@
       ]
     },
     {
+      "manufacturer_id": 4572479,
+      "nome": "CLOSEUP",
+      "receita": 48.93,
+      "custo": 15.26,
+      "lucro": 33.67,
+      "margem": 69,
+      "margem_parcial": null,
+      "pct_com_custo": 100,
+      "giro": 7,
+      "produtos": [
+        {
+          "nome": "CLOSEUP MENTA",
+          "qtd": 7,
+          "receita": 48.93,
+          "custo": 15.26,
+          "lucro": 33.67,
+          "margem": 69
+        }
+      ]
+    },
+    {
       "manufacturer_id": 3301659,
       "nome": "SCOTCH BRITE",
       "receita": 47.92,
@@ -5011,27 +5193,6 @@
           "custo": 21.98,
           "lucro": 20,
           "margem": 48
-        }
-      ]
-    },
-    {
-      "manufacturer_id": 4572479,
-      "nome": "CLOSEUP",
-      "receita": 41.94,
-      "custo": 13.08,
-      "lucro": 28.86,
-      "margem": 69,
-      "margem_parcial": null,
-      "pct_com_custo": 100,
-      "giro": 6,
-      "produtos": [
-        {
-          "nome": "CLOSEUP MENTA",
-          "qtd": 6,
-          "receita": 41.94,
-          "custo": 13.08,
-          "lucro": 28.86,
-          "margem": 69
         }
       ]
     },
@@ -5615,12 +5776,12 @@
     {
       "tipo": "positivo",
       "titulo": "🏆 Águas é sua categoria mais lucrativa",
-      "texto": "Gerou R$ 1713.60 de lucro em junho com margem média de 62%. Garanta sempre o estoque desta categoria."
+      "texto": "Gerou R$ 1719.70 de lucro em junho com margem média de 62%. Garanta sempre o estoque desta categoria."
     },
     {
       "tipo": "positivo",
       "titulo": "⭐ FRESCOA ÁGUA MINERAL NATURAL S é seu produto estrela",
-      "texto": "396 unidades vendidas, 58% de margem e R$ 1386.00 de lucro no mês. Posição nobre na gôndola."
+      "texto": "397 unidades vendidas, 58% de margem e R$ 1389.50 de lucro no mês. Posição nobre na gôndola."
     },
     {
       "tipo": "info",
@@ -5630,7 +5791,7 @@
     {
       "tipo": "info",
       "titulo": "🏪 Mercadinho 1 representa 90% do faturamento",
-      "texto": "Soul Brooklin: R$ 35979.75 (3520 transações) · Minimart: R$ 4048.75 (495 transações)."
+      "texto": "Soul Brooklin: R$ 36161.56 (3539 transações) · Minimart: R$ 4056.74 (496 transações)."
     },
     {
       "tipo": "info",
@@ -5933,6 +6094,6 @@
   "total_buscado": 8000,
   "produtos_com_custo": 1323,
   "total_fabricantes_mapeados": 328,
-  "atualizado_em": "2026-12-24T11:00:43.973Z",
-  "atualizado_brt": "2026-12-24 08:00"
+  "atualizado_em": "2026-12-24T17:00:51.553Z",
+  "atualizado_brt": "2026-12-24 14:00"
 }
