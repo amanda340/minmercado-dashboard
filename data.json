@@ -1,13 +1,13 @@
 {
   "hoje": {
-    "faturamento": 88.9,
-    "faturamento_delta": -92.9,
-    "ticket_medio": 8.89,
-    "ticket_delta": -9.4,
-    "transacoes": 10,
-    "transacoes_delta": -92.1,
-    "margem_media": 44.8,
-    "margem_delta": 5.2,
+    "faturamento": 208.44,
+    "faturamento_delta": -83.3,
+    "ticket_medio": 8.02,
+    "ticket_delta": -18.2,
+    "transacoes": 26,
+    "transacoes_delta": -79.5,
+    "margem_media": 45.6,
+    "margem_delta": 7,
     "por_hora": [
       5,
       2,
@@ -17,12 +17,12 @@
       0,
       0,
       1,
+      3,
+      2,
       0,
-      0,
-      0,
-      0,
-      0,
-      0,
+      2,
+      2,
+      7,
       0,
       0,
       0,
@@ -43,12 +43,12 @@
       0,
       0,
       1,
+      3,
+      2,
       0,
-      0,
-      0,
-      0,
-      0,
-      0,
+      2,
+      2,
+      6,
       0,
       0,
       0,
@@ -74,7 +74,7 @@
       0,
       0,
       0,
-      0,
+      1,
       0,
       0,
       0,
@@ -88,10 +88,34 @@
     ],
     "top_produtos": [
       {
+        "nome": "BUDWEISER CERVEJA 330ML",
+        "vendas": 6,
+        "receita": 41.94,
+        "margem": 30
+      },
+      {
         "nome": "CRYSTAL  ÁGUA MIN C GÁS-500ML",
         "vendas": 3,
         "receita": 11.97,
         "margem": 30
+      },
+      {
+        "nome": "FRESCA ÁGUA 510ML",
+        "vendas": 3,
+        "receita": 11.97,
+        "margem": 65
+      },
+      {
+        "nome": "NESTLÉ CAFÉ TORRADO EM GRÃOS",
+        "vendas": 2,
+        "receita": 15.98,
+        "margem": 75
+      },
+      {
+        "nome": "SANDUÍCHE NATURAL SALAME E PROVOLONE",
+        "vendas": 2,
+        "receita": 31.98,
+        "margem": 40
       },
       {
         "nome": "NESTLÉ WAFER  CHOCOLATE  LEITE- KITKAT-41,5G",
@@ -106,37 +130,47 @@
         "margem": 37
       },
       {
+        "nome": "GATORADE SUPLEMENTO ALIMENTAR SABOR LIMÃO-500ML",
+        "vendas": 1,
+        "receita": 7.99,
+        "margem": 38
+      },
+      {
         "nome": "ENERGY MONST GREN",
         "vendas": 1,
         "receita": 13.99,
         "margem": 50
       },
       {
-        "nome": "BIS XTRA BRANCO LACTA",
-        "vendas": 1,
-        "receita": 7.49,
-        "margem": 67
-      },
-      {
-        "nome": "BAUDUCCO CHOCO",
+        "nome": "NESTLÉ BEBIDA CREMOSA",
         "vendas": 1,
         "receita": 10.99,
-        "margem": 55
-      },
-      {
-        "nome": "H2O LIMÃO COM SUCO DE FRUTA NATURAL NÃO AÇUCARES-500ML",
-        "vendas": 1,
-        "receita": 7.99,
-        "margem": 44
-      },
-      {
-        "nome": "SANDUÍCHE NATURAL SALAME E PROVOLONE",
-        "vendas": 1,
-        "receita": 15.99,
-        "margem": 40
+        "margem": 64
       }
     ],
     "analise_margem": [
+      {
+        "nome": "NESTLÉ CAFÉ TORRADO EM GRÃOS",
+        "margem": 75,
+        "tem_custo": true,
+        "giro": 2,
+        "receita": 15.98,
+        "lucro": 11.98,
+        "hora_pico": "9h",
+        "classificacao": "estrela",
+        "cls_label": "⭐ Prioridade"
+      },
+      {
+        "nome": "FRESCA ÁGUA 510ML",
+        "margem": 65,
+        "tem_custo": true,
+        "giro": 3,
+        "receita": 11.97,
+        "lucro": 7.8,
+        "hora_pico": "8h",
+        "classificacao": "estrela",
+        "cls_label": "⭐ Prioridade"
+      },
       {
         "nome": "ENERGY MONST GREN",
         "margem": 50,
@@ -145,6 +179,17 @@
         "receita": 13.99,
         "lucro": 7,
         "hora_pico": "7h",
+        "classificacao": "estrela",
+        "cls_label": "⭐ Prioridade"
+      },
+      {
+        "nome": "NESTLÉ BEBIDA CREMOSA",
+        "margem": 64,
+        "tem_custo": true,
+        "giro": 1,
+        "receita": 10.99,
+        "lucro": 6.99,
+        "hora_pico": "11h",
         "classificacao": "estrela",
         "cls_label": "⭐ Prioridade"
       },
@@ -182,13 +227,35 @@
         "cls_label": "⭐ Prioridade"
       },
       {
+        "nome": "LIMPOL NEUTRO",
+        "margem": 51,
+        "tem_custo": true,
+        "giro": 1,
+        "receita": 4.69,
+        "lucro": 2.4,
+        "hora_pico": "12h",
+        "classificacao": "estrela",
+        "cls_label": "⭐ Prioridade"
+      },
+      {
         "nome": "SANDUÍCHE NATURAL SALAME E PROVOLONE",
         "margem": 40,
         "tem_custo": true,
-        "giro": 1,
-        "receita": 15.99,
-        "lucro": 6.39,
+        "giro": 2,
+        "receita": 31.98,
+        "lucro": 12.78,
         "hora_pico": "1h",
+        "classificacao": "volume",
+        "cls_label": "📦 Volume"
+      },
+      {
+        "nome": "BUDWEISER CERVEJA 330ML",
+        "margem": 30,
+        "tem_custo": true,
+        "giro": 6,
+        "receita": 41.94,
+        "lucro": 12.6,
+        "hora_pico": "13h",
         "classificacao": "volume",
         "cls_label": "📦 Volume"
       },
@@ -200,6 +267,17 @@
         "receita": 12.99,
         "lucro": 4.8,
         "hora_pico": "0h",
+        "classificacao": "volume",
+        "cls_label": "📦 Volume"
+      },
+      {
+        "nome": "MAGUARY  ABACAXI -1L",
+        "margem": 40,
+        "tem_custo": true,
+        "giro": 1,
+        "receita": 9.99,
+        "lucro": 4,
+        "hora_pico": "12h",
         "classificacao": "volume",
         "cls_label": "📦 Volume"
       },
@@ -224,28 +302,39 @@
         "hora_pico": "1h",
         "classificacao": "volume",
         "cls_label": "📦 Volume"
+      },
+      {
+        "nome": "GATORADE SUPLEMENTO ALIMENTAR SABOR LIMÃO-500ML",
+        "margem": 38,
+        "tem_custo": true,
+        "giro": 1,
+        "receita": 7.99,
+        "lucro": 3,
+        "hora_pico": "13h",
+        "classificacao": "volume",
+        "cls_label": "📦 Volume"
       }
     ],
     "estoque_baixo": [],
     "instalacoes": {
       "soul_brooklin": {
         "nome": "Mercadinho 1",
-        "faturamento": 49.94,
-        "transacoes": 6
+        "faturamento": 161.49,
+        "transacoes": 21
       },
       "minimart": {
         "nome": "Mercadinho 2",
-        "faturamento": 38.96,
-        "transacoes": 4
+        "faturamento": 46.95,
+        "transacoes": 5
       }
     }
   },
   "semana": {
-    "faturamento": 9567.29,
+    "faturamento": 9686.83,
     "faturamento_delta": 0,
-    "ticket_medio": 10.18,
+    "ticket_medio": 10.13,
     "ticket_delta": 0,
-    "transacoes": 940,
+    "transacoes": 956,
     "transacoes_delta": 0,
     "margem_media": 43.5,
     "margem_delta": 0,
@@ -258,12 +347,12 @@
       17,
       14,
       20,
-      21,
-      28,
+      24,
+      30,
       47,
-      25,
-      60,
-      38,
+      27,
+      62,
+      45,
       50,
       31,
       63,
@@ -284,12 +373,12 @@
       17,
       11,
       20,
-      20,
-      28,
+      23,
+      30,
       43,
-      24,
-      57,
-      37,
+      26,
+      59,
+      43,
       49,
       25,
       56,
@@ -315,7 +404,7 @@
       4,
       1,
       3,
-      1,
+      2,
       1,
       6,
       7,
@@ -348,9 +437,15 @@
       },
       {
         "nome": "BUDWEISER CERVEJA 330ML",
-        "vendas": 27,
-        "receita": 188.73,
+        "vendas": 33,
+        "receita": 230.67,
         "margem": 30
+      },
+      {
+        "nome": "FRESCA ÁGUA 510ML",
+        "vendas": 24,
+        "receita": 95.76,
+        "margem": 65
       },
       {
         "nome": "COCA-COLA ZERO 600 ML",
@@ -371,15 +466,9 @@
         "margem": 35
       },
       {
-        "nome": "FRESCA ÁGUA 510ML",
-        "vendas": 21,
-        "receita": 83.79,
-        "margem": 65
-      },
-      {
         "nome": "NESTLÉ BEBIDA CREMOSA",
-        "vendas": 18,
-        "receita": 196.72,
+        "vendas": 19,
+        "receita": 207.71,
         "margem": 63
       },
       {
@@ -405,9 +494,9 @@
         "nome": "NESTLÉ BEBIDA CREMOSA",
         "margem": 63,
         "tem_custo": true,
-        "giro": 18,
-        "receita": 196.72,
-        "lucro": 124.72,
+        "giro": 19,
+        "receita": 207.71,
+        "lucro": 131.71,
         "hora_pico": "7h",
         "classificacao": "estrela",
         "cls_label": "⭐ Prioridade"
@@ -427,9 +516,9 @@
         "nome": "NESTLÉ CAFÉ TORRADO EM GRÃOS",
         "margem": 75,
         "tem_custo": true,
-        "giro": 12,
-        "receita": 95.88,
-        "lucro": 71.88,
+        "giro": 14,
+        "receita": 111.86,
+        "lucro": 83.86,
         "hora_pico": "6h",
         "classificacao": "estrela",
         "cls_label": "⭐ Prioridade"
@@ -441,6 +530,17 @@
         "giro": 2,
         "receita": 151.98,
         "lucro": 67.22,
+        "hora_pico": "0h",
+        "classificacao": "estrela",
+        "cls_label": "⭐ Prioridade"
+      },
+      {
+        "nome": "FRESCA ÁGUA 510ML",
+        "margem": 65,
+        "tem_custo": true,
+        "giro": 24,
+        "receita": 95.76,
+        "lucro": 62.4,
         "hora_pico": "0h",
         "classificacao": "estrela",
         "cls_label": "⭐ Prioridade"
@@ -464,17 +564,6 @@
         "receita": 127.84,
         "lucro": 56,
         "hora_pico": "20h",
-        "classificacao": "estrela",
-        "cls_label": "⭐ Prioridade"
-      },
-      {
-        "nome": "FRESCA ÁGUA 510ML",
-        "margem": 65,
-        "tem_custo": true,
-        "giro": 21,
-        "receita": 83.79,
-        "lucro": 54.6,
-        "hora_pico": "0h",
         "classificacao": "estrela",
         "cls_label": "⭐ Prioridade"
       },
@@ -615,22 +704,22 @@
     "instalacoes": {
       "soul_brooklin": {
         "nome": "Mercadinho 1",
-        "faturamento": 8840.83,
-        "transacoes": 856
+        "faturamento": 8952.38,
+        "transacoes": 871
       },
       "minimart": {
         "nome": "Mercadinho 2",
-        "faturamento": 726.46,
-        "transacoes": 84
+        "faturamento": 734.45,
+        "transacoes": 85
       }
     }
   },
   "mes": {
-    "faturamento": 41288.32,
+    "faturamento": 41407.86,
     "faturamento_delta": 0,
-    "ticket_medio": 9.97,
+    "ticket_medio": 9.96,
     "ticket_delta": 0,
-    "transacoes": 4143,
+    "transacoes": 4159,
     "transacoes_delta": 0,
     "margem_media": 44.4,
     "margem_delta": 0,
@@ -643,12 +732,12 @@
       32,
       38,
       77,
-      105,
-      144,
+      108,
+      146,
       157,
-      148,
-      200,
-      131,
+      150,
+      202,
+      138,
       177,
       212,
       223,
@@ -669,12 +758,12 @@
       32,
       32,
       67,
-      94,
-      135,
+      97,
+      137,
       141,
-      135,
-      176,
-      117,
+      137,
+      178,
+      123,
       160,
       186,
       198,
@@ -700,7 +789,7 @@
       16,
       13,
       24,
-      14,
+      15,
       17,
       26,
       25,
@@ -727,8 +816,8 @@
       },
       {
         "nome": "BUDWEISER CERVEJA 330ML",
-        "vendas": 169,
-        "receita": 1181.31,
+        "vendas": 175,
+        "receita": 1223.25,
         "margem": 30
       },
       {
@@ -739,8 +828,8 @@
       },
       {
         "nome": "FRESCA ÁGUA 510ML",
-        "vendas": 127,
-        "receita": 506.73,
+        "vendas": 130,
+        "receita": 518.7,
         "margem": 65
       },
       {
@@ -757,14 +846,14 @@
       },
       {
         "nome": "NESTLÉ CAFÉ TORRADO EM GRÃOS",
-        "vendas": 76,
-        "receita": 607.24,
+        "vendas": 78,
+        "receita": 623.22,
         "margem": 75
       },
       {
         "nome": "NESTLÉ BEBIDA CREMOSA",
-        "vendas": 76,
-        "receita": 831.94,
+        "vendas": 77,
+        "receita": 842.93,
         "margem": 63
       },
       {
@@ -790,10 +879,21 @@
         "nome": "NESTLÉ BEBIDA CREMOSA",
         "margem": 63,
         "tem_custo": true,
-        "giro": 76,
-        "receita": 831.94,
-        "lucro": 527.94,
+        "giro": 77,
+        "receita": 842.93,
+        "lucro": 534.93,
         "hora_pico": "10h",
+        "classificacao": "estrela",
+        "cls_label": "⭐ Prioridade"
+      },
+      {
+        "nome": "NESTLÉ CAFÉ TORRADO EM GRÃOS",
+        "margem": 75,
+        "tem_custo": true,
+        "giro": 78,
+        "receita": 623.22,
+        "lucro": 467.22,
+        "hora_pico": "9h",
         "classificacao": "estrela",
         "cls_label": "⭐ Prioridade"
       },
@@ -809,23 +909,12 @@
         "cls_label": "⭐ Prioridade"
       },
       {
-        "nome": "NESTLÉ CAFÉ TORRADO EM GRÃOS",
-        "margem": 75,
-        "tem_custo": true,
-        "giro": 76,
-        "receita": 607.24,
-        "lucro": 455.24,
-        "hora_pico": "9h",
-        "classificacao": "estrela",
-        "cls_label": "⭐ Prioridade"
-      },
-      {
         "nome": "FRESCA ÁGUA 510ML",
         "margem": 65,
         "tem_custo": true,
-        "giro": 127,
-        "receita": 506.73,
-        "lucro": 330.2,
+        "giro": 130,
+        "receita": 518.7,
+        "lucro": 338,
         "hora_pico": "0h",
         "classificacao": "estrela",
         "cls_label": "⭐ Prioridade"
@@ -1000,20 +1089,20 @@
     "instalacoes": {
       "soul_brooklin": {
         "nome": "Mercadinho 1",
-        "faturamento": 37150.66,
-        "transacoes": 3639
+        "faturamento": 37262.21,
+        "transacoes": 3654
       },
       "minimart": {
         "nome": "Mercadinho 2",
-        "faturamento": 4137.66,
-        "transacoes": 504
+        "faturamento": 4145.65,
+        "transacoes": 505
       }
     }
   },
   "todas": {
-    "faturamento": 81244.37,
+    "faturamento": 81176.56,
     "faturamento_delta": 0,
-    "ticket_medio": 10.16,
+    "ticket_medio": 10.15,
     "ticket_delta": 0,
     "transacoes": 8000,
     "transacoes_delta": 0,
@@ -1028,12 +1117,12 @@
       62,
       94,
       148,
-      207,
-      262,
+      210,
+      264,
       281,
-      238,
-      351,
-      286,
+      240,
+      353,
+      293,
       337,
       400,
       363,
@@ -1041,8 +1130,8 @@
       600,
       642,
       774,
-      612,
-      592,
+      600,
+      588,
       472
     ],
     "por_hora_soul": [
@@ -1054,12 +1143,12 @@
       62,
       82,
       133,
-      184,
-      244,
+      187,
+      246,
       262,
-      218,
-      318,
-      260,
+      220,
+      320,
+      266,
       309,
       359,
       334,
@@ -1067,8 +1156,8 @@
       553,
       590,
       701,
-      563,
-      543,
+      551,
+      539,
       417
     ],
     "por_hora_mini": [
@@ -1085,7 +1174,7 @@
       19,
       20,
       33,
-      26,
+      27,
       28,
       41,
       29,
@@ -1100,8 +1189,8 @@
     "top_produtos": [
       {
         "nome": "FRESCOA ÁGUA MINERAL NATURAL SEM GÁS-1,5L",
-        "vendas": 710,
-        "receita": 4252.9,
+        "vendas": 709,
+        "receita": 4246.91,
         "margem": 58
       },
       {
@@ -1118,27 +1207,27 @@
       },
       {
         "nome": "BUDWEISER CERVEJA 330ML",
-        "vendas": 289,
-        "receita": 2020.11,
+        "vendas": 295,
+        "receita": 2062.05,
         "margem": 30
       },
       {
         "nome": "FRESCA ÁGUA 510ML",
-        "vendas": 226,
-        "receita": 901.74,
+        "vendas": 229,
+        "receita": 913.71,
         "margem": 65
       },
       {
         "nome": "COCA-COLA ZERO 600 ML",
-        "vendas": 215,
-        "receita": 1871.55,
+        "vendas": 214,
+        "receita": 1863.06,
         "margem": 46
       },
       {
         "nome": "STELLA ARTOIS PURE GOLD 330 ML",
-        "vendas": 185,
-        "receita": 1805.15,
-        "margem": 33
+        "vendas": 182,
+        "receita": 1776.68,
+        "margem": 34
       },
       {
         "nome": "COCA-COLA REFRIGERANTE ZERO AÇÚCAR -350ML",
@@ -1148,14 +1237,14 @@
       },
       {
         "nome": "NESTLÉ BEBIDA CREMOSA",
-        "vendas": 148,
-        "receita": 1623.22,
+        "vendas": 149,
+        "receita": 1634.21,
         "margem": 64
       },
       {
         "nome": "NESTLÉ CAFÉ TORRADO EM GRÃOS",
-        "vendas": 138,
-        "receita": 1102.62,
+        "vendas": 140,
+        "receita": 1118.6,
         "margem": 75
       }
     ],
@@ -1164,9 +1253,9 @@
         "nome": "FRESCOA ÁGUA MINERAL NATURAL SEM GÁS-1,5L",
         "margem": 58,
         "tem_custo": true,
-        "giro": 710,
-        "receita": 4252.9,
-        "lucro": 2485,
+        "giro": 709,
+        "receita": 4246.91,
+        "lucro": 2481.5,
         "hora_pico": "20h",
         "classificacao": "estrela",
         "cls_label": "⭐ Prioridade"
@@ -1175,9 +1264,9 @@
         "nome": "NESTLÉ BEBIDA CREMOSA",
         "margem": 64,
         "tem_custo": true,
-        "giro": 148,
-        "receita": 1623.22,
-        "lucro": 1031.22,
+        "giro": 149,
+        "receita": 1634.21,
+        "lucro": 1038.21,
         "hora_pico": "10h",
         "classificacao": "estrela",
         "cls_label": "⭐ Prioridade"
@@ -1186,9 +1275,9 @@
         "nome": "COCA-COLA ZERO 600 ML",
         "margem": 46,
         "tem_custo": true,
-        "giro": 215,
-        "receita": 1871.55,
-        "lucro": 863.2,
+        "giro": 214,
+        "receita": 1863.06,
+        "lucro": 859.4,
         "hora_pico": "20h",
         "classificacao": "estrela",
         "cls_label": "⭐ Prioridade"
@@ -1197,9 +1286,9 @@
         "nome": "NESTLÉ CAFÉ TORRADO EM GRÃOS",
         "margem": 75,
         "tem_custo": true,
-        "giro": 138,
-        "receita": 1102.62,
-        "lucro": 826.62,
+        "giro": 140,
+        "receita": 1118.6,
+        "lucro": 838.6,
         "hora_pico": "9h",
         "classificacao": "estrela",
         "cls_label": "⭐ Prioridade"
@@ -1208,9 +1297,9 @@
         "nome": "FRESCA ÁGUA 510ML",
         "margem": 65,
         "tem_custo": true,
-        "giro": 226,
-        "receita": 901.74,
-        "lucro": 587.6,
+        "giro": 229,
+        "receita": 913.71,
+        "lucro": 595.4,
         "hora_pico": "0h",
         "classificacao": "estrela",
         "cls_label": "⭐ Prioridade"
@@ -1385,22 +1474,22 @@
     "instalacoes": {
       "soul_brooklin": {
         "nome": "Mercadinho 1",
-        "faturamento": 74709.9,
-        "transacoes": 7194
+        "faturamento": 74634.1,
+        "transacoes": 7193
       },
       "minimart": {
         "nome": "Mercadinho 2",
-        "faturamento": 6534.47,
-        "transacoes": 806
+        "faturamento": 6542.46,
+        "transacoes": 807
       }
     }
   },
   "categorias_mes": [
     {
       "nome": "Águas",
-      "lucro": 1723.2,
-      "receita": 2890.75,
-      "giro": 525,
+      "lucro": 1731,
+      "receita": 2902.72,
+      "giro": 528,
       "margem_media": 62,
       "n_produtos": 2,
       "top3": [
@@ -1412,31 +1501,31 @@
         },
         {
           "nome": "FRESCA ÁGUA 510ML",
-          "lucro": 330.2,
+          "lucro": 338,
           "margem": 65,
-          "giro": 127
+          "giro": 130
         }
       ]
     },
     {
       "nome": "Laticínios/Café",
-      "lucro": 1225.08,
-      "receita": 1916.13,
-      "giro": 207,
+      "lucro": 1244.05,
+      "receita": 1943.1,
+      "giro": 210,
       "margem_media": 60,
       "n_produtos": 4,
       "top3": [
         {
           "nome": "NESTLÉ BEBIDA CREMOSA",
-          "lucro": 527.94,
+          "lucro": 534.93,
           "margem": 63,
-          "giro": 76
+          "giro": 77
         },
         {
           "nome": "NESTLÉ CAFÉ TORRADO EM GRÃOS",
-          "lucro": 455.24,
+          "lucro": 467.22,
           "margem": 75,
-          "giro": 76
+          "giro": 78
         },
         {
           "nome": "LEITE ITALAC 3%",
@@ -1595,14 +1684,22 @@
     {
       "manufacturer_id": 3301668,
       "nome": "FEMSA",
-      "receita": 4363.51,
-      "custo": 2717,
-      "lucro": 1646.51,
+      "receita": 4405.45,
+      "custo": 2746.34,
+      "lucro": 1659.11,
       "margem": 38,
       "margem_parcial": null,
       "pct_com_custo": 100,
-      "giro": 529,
+      "giro": 535,
       "produtos": [
+        {
+          "nome": "BUDWEISER CERVEJA 330ML",
+          "qtd": 175,
+          "receita": 1223.25,
+          "custo": 855.75,
+          "lucro": 367.5,
+          "margem": 30
+        },
         {
           "nome": "H2O LIMÃO COM SUCO DE FRUTA NATURAL NÃO AÇUCARES-500ML",
           "qtd": 41,
@@ -1618,14 +1715,6 @@
           "custo": 609.84,
           "lucro": 378,
           "margem": 38
-        },
-        {
-          "nome": "BUDWEISER CERVEJA 330ML",
-          "qtd": 169,
-          "receita": 1181.31,
-          "custo": 826.41,
-          "lucro": 354.9,
-          "margem": 30
         },
         {
           "nome": "FANTA REFRIGERANTE SABORIZADO COM FRUTAS SABOR UVA-350ML",
@@ -1720,14 +1809,22 @@
     {
       "manufacturer_id": 3301671,
       "nome": "FRESCOA",
-      "receita": 2890.75,
-      "custo": 1167.55,
-      "lucro": 1723.2,
+      "receita": 2902.72,
+      "custo": 1171.72,
+      "lucro": 1731,
       "margem": 60,
       "margem_parcial": null,
       "pct_com_custo": 100,
-      "giro": 525,
+      "giro": 528,
       "produtos": [
+        {
+          "nome": "FRESCA ÁGUA 510ML",
+          "qtd": 130,
+          "receita": 518.7,
+          "custo": 180.7,
+          "lucro": 338,
+          "margem": 65
+        },
         {
           "nome": "FRESCOA ÁGUA MINERAL NATURAL SEM GÁS-1,5L",
           "qtd": 398,
@@ -1735,14 +1832,6 @@
           "custo": 991.02,
           "lucro": 1393,
           "margem": 58
-        },
-        {
-          "nome": "FRESCA ÁGUA 510ML",
-          "qtd": 127,
-          "receita": 506.73,
-          "custo": 176.53,
-          "lucro": 330.2,
-          "margem": 65
         }
       ]
     },
@@ -2295,6 +2384,35 @@
       ]
     },
     {
+      "manufacturer_id": 4209575,
+      "nome": "MÁQUINA NESTLÉ",
+      "receita": 1466.15,
+      "custo": 464,
+      "lucro": 1002.15,
+      "margem": 68,
+      "margem_parcial": null,
+      "pct_com_custo": 100,
+      "giro": 155,
+      "produtos": [
+        {
+          "nome": "NESTLÉ CAFÉ TORRADO EM GRÃOS",
+          "qtd": 78,
+          "receita": 623.22,
+          "custo": 156,
+          "lucro": 467.22,
+          "margem": 75
+        },
+        {
+          "nome": "NESTLÉ BEBIDA CREMOSA",
+          "qtd": 77,
+          "receita": 842.93,
+          "custo": 308,
+          "lucro": 534.93,
+          "margem": 63
+        }
+      ]
+    },
+    {
       "manufacturer_id": 3301622,
       "nome": "MONDELEZ",
       "receita": 1460.59,
@@ -2456,35 +2574,6 @@
           "custo": 34.45,
           "lucro": 30.5,
           "margem": 47
-        }
-      ]
-    },
-    {
-      "manufacturer_id": 4209575,
-      "nome": "MÁQUINA NESTLÉ",
-      "receita": 1439.18,
-      "custo": 456,
-      "lucro": 983.18,
-      "margem": 68,
-      "margem_parcial": null,
-      "pct_com_custo": 100,
-      "giro": 152,
-      "produtos": [
-        {
-          "nome": "NESTLÉ BEBIDA CREMOSA",
-          "qtd": 76,
-          "receita": 831.94,
-          "custo": 304,
-          "lucro": 527.94,
-          "margem": 63
-        },
-        {
-          "nome": "NESTLÉ CAFÉ TORRADO EM GRÃOS",
-          "qtd": 76,
-          "receita": 607.24,
-          "custo": 152,
-          "lucro": 455.24,
-          "margem": 75
         }
       ]
     },
@@ -2725,20 +2814,20 @@
     {
       "manufacturer_id": 6888947,
       "nome": "MANIA FOODS",
-      "receita": 1174.29,
-      "custo": 707.58,
-      "lucro": 466.71,
+      "receita": 1190.28,
+      "custo": 717.18,
+      "lucro": 473.1,
       "margem": 40,
       "margem_parcial": null,
       "pct_com_custo": 100,
-      "giro": 71,
+      "giro": 72,
       "produtos": [
         {
           "nome": "SANDUÍCHE NATURAL SALAME E PROVOLONE",
-          "qtd": 22,
-          "receita": 351.78,
-          "custo": 211.2,
-          "lucro": 140.58,
+          "qtd": 23,
+          "receita": 367.77,
+          "custo": 220.8,
+          "lucro": 146.97,
           "margem": 40
         },
         {
@@ -3911,6 +4000,35 @@
       ]
     },
     {
+      "manufacturer_id": 5063332,
+      "nome": "GATORADE",
+      "receita": 223.72,
+      "custo": 139.72,
+      "lucro": 84,
+      "margem": 38,
+      "margem_parcial": null,
+      "pct_com_custo": 100,
+      "giro": 28,
+      "produtos": [
+        {
+          "nome": "GATORADE SUPLEMENTO ALIMENTAR SABOR LIMÃO-500ML",
+          "qtd": 14,
+          "receita": 111.86,
+          "custo": 69.86,
+          "lucro": 42,
+          "margem": 38
+        },
+        {
+          "nome": "GATORADE TANGERINA-500MG",
+          "qtd": 14,
+          "receita": 111.86,
+          "custo": 69.86,
+          "lucro": 42,
+          "margem": 38
+        }
+      ]
+    },
+    {
       "manufacturer_id": 3301715,
       "nome": "AURORA",
       "receita": 220.83,
@@ -3928,35 +4046,6 @@
           "custo": 118.83,
           "lucro": 102,
           "margem": 46
-        }
-      ]
-    },
-    {
-      "manufacturer_id": 5063332,
-      "nome": "GATORADE",
-      "receita": 215.73,
-      "custo": 134.73,
-      "lucro": 81,
-      "margem": 38,
-      "margem_parcial": null,
-      "pct_com_custo": 100,
-      "giro": 27,
-      "produtos": [
-        {
-          "nome": "GATORADE SUPLEMENTO ALIMENTAR SABOR LIMÃO-500ML",
-          "qtd": 13,
-          "receita": 103.87,
-          "custo": 64.87,
-          "lucro": 39,
-          "margem": 38
-        },
-        {
-          "nome": "GATORADE TANGERINA-500MG",
-          "qtd": 14,
-          "receita": 111.86,
-          "custo": 69.86,
-          "lucro": 42,
-          "margem": 38
         }
       ]
     },
@@ -4398,6 +4487,51 @@
       ]
     },
     {
+      "manufacturer_id": 3301672,
+      "nome": "MAGUARY",
+      "receita": 98.9,
+      "custo": 59.9,
+      "lucro": 39,
+      "margem": 39,
+      "margem_parcial": null,
+      "pct_com_custo": 100,
+      "giro": 10,
+      "produtos": [
+        {
+          "nome": "MAGUARY  ABACAXI -1L",
+          "qtd": 2,
+          "receita": 19.98,
+          "custo": 11.98,
+          "lucro": 8,
+          "margem": 40
+        },
+        {
+          "nome": "MAGUARY UVA-1L",
+          "qtd": 5,
+          "receita": 48.95,
+          "custo": 29.95,
+          "lucro": 19,
+          "margem": 39
+        },
+        {
+          "nome": "MAGUARY LARANJA-1L",
+          "qtd": 1,
+          "receita": 9.99,
+          "custo": 5.99,
+          "lucro": 4,
+          "margem": 40
+        },
+        {
+          "nome": "MAGUARY REFRESCO SABORIZADO COM FRUTA ADOÇADO SABOR MARACUJÁ-1L",
+          "qtd": 2,
+          "receita": 19.98,
+          "custo": 11.98,
+          "lucro": 8,
+          "margem": 40
+        }
+      ]
+    },
+    {
       "manufacturer_id": 3301719,
       "nome": "QUALY",
       "receita": 98.89,
@@ -4515,51 +4649,6 @@
           "custo": 45.73,
           "lucro": 47.6,
           "margem": 51
-        }
-      ]
-    },
-    {
-      "manufacturer_id": 3301672,
-      "nome": "MAGUARY",
-      "receita": 88.91,
-      "custo": 53.91,
-      "lucro": 35,
-      "margem": 39,
-      "margem_parcial": null,
-      "pct_com_custo": 100,
-      "giro": 9,
-      "produtos": [
-        {
-          "nome": "MAGUARY UVA-1L",
-          "qtd": 5,
-          "receita": 48.95,
-          "custo": 29.95,
-          "lucro": 19,
-          "margem": 39
-        },
-        {
-          "nome": "MAGUARY  ABACAXI -1L",
-          "qtd": 1,
-          "receita": 9.99,
-          "custo": 5.99,
-          "lucro": 4,
-          "margem": 40
-        },
-        {
-          "nome": "MAGUARY LARANJA-1L",
-          "qtd": 1,
-          "receita": 9.99,
-          "custo": 5.99,
-          "lucro": 4,
-          "margem": 40
-        },
-        {
-          "nome": "MAGUARY REFRESCO SABORIZADO COM FRUTA ADOÇADO SABOR MARACUJÁ-1L",
-          "qtd": 2,
-          "receita": 19.98,
-          "custo": 11.98,
-          "lucro": 8,
-          "margem": 40
         }
       ]
     },
@@ -4834,28 +4923,28 @@
     {
       "manufacturer_id": 3301658,
       "nome": "BOMBRIL",
-      "receita": 56.28,
-      "custo": 27.48,
-      "lucro": 28.8,
+      "receita": 60.97,
+      "custo": 29.77,
+      "lucro": 31.2,
       "margem": 51,
       "margem_parcial": null,
       "pct_com_custo": 100,
-      "giro": 12,
+      "giro": 13,
       "produtos": [
+        {
+          "nome": "LIMPOL NEUTRO",
+          "qtd": 6,
+          "receita": 28.14,
+          "custo": 13.74,
+          "lucro": 14.4,
+          "margem": 51
+        },
         {
           "nome": "LIMPOL DETERGENTE LAVA COCO COM GLICERINA-500ML",
           "qtd": 7,
           "receita": 32.83,
           "custo": 16.03,
           "lucro": 16.8,
-          "margem": 51
-        },
-        {
-          "nome": "LIMPOL NEUTRO",
-          "qtd": 5,
-          "receita": 23.45,
-          "custo": 11.45,
-          "lucro": 12,
           "margem": 51
         }
       ]
@@ -5632,7 +5721,7 @@
     {
       "tipo": "positivo",
       "titulo": "🏆 Águas é sua categoria mais lucrativa",
-      "texto": "Gerou R$ 1723.20 de lucro em junho com margem média de 62%. Garanta sempre o estoque desta categoria."
+      "texto": "Gerou R$ 1731.00 de lucro em junho com margem média de 62%. Garanta sempre o estoque desta categoria."
     },
     {
       "tipo": "positivo",
@@ -5647,7 +5736,7 @@
     {
       "tipo": "info",
       "titulo": "🏪 Mercadinho 1 representa 90% do faturamento",
-      "texto": "Soul Brooklin: R$ 37150.66 (3639 transações) · Minimart: R$ 4137.66 (504 transações)."
+      "texto": "Soul Brooklin: R$ 37262.21 (3654 transações) · Minimart: R$ 4145.65 (505 transações)."
     },
     {
       "tipo": "info",
@@ -6010,6 +6099,6 @@
   "total_buscado": 8000,
   "produtos_com_custo": 1323,
   "total_fabricantes_mapeados": 328,
-  "atualizado_em": "2026-12-25T11:01:09.325Z",
-  "atualizado_brt": "2026-12-25 08:01"
+  "atualizado_em": "2026-12-25T17:01:13.489Z",
+  "atualizado_brt": "2026-12-25 14:01"
 }
