@@ -1,13 +1,13 @@
 {
   "hoje": {
-    "faturamento": 101.88,
-    "faturamento_delta": -90.6,
-    "ticket_medio": 8.49,
-    "ticket_delta": -22.7,
-    "transacoes": 12,
-    "transacoes_delta": -87.9,
-    "margem_media": 44.6,
-    "margem_delta": 5.2,
+    "faturamento": 188.31,
+    "faturamento_delta": -82.7,
+    "ticket_medio": 9.91,
+    "ticket_delta": -9.7,
+    "transacoes": 19,
+    "transacoes_delta": -80.8,
+    "margem_media": 47.5,
+    "margem_delta": 12,
     "por_hora": [
       5,
       0,
@@ -18,11 +18,11 @@
       1,
       0,
       0,
+      1,
+      2,
       0,
-      0,
-      0,
-      0,
-      0,
+      3,
+      1,
       0,
       0,
       0,
@@ -44,10 +44,10 @@
       1,
       0,
       0,
+      1,
+      2,
       0,
-      0,
-      0,
-      0,
+      2,
       0,
       0,
       0,
@@ -73,8 +73,8 @@
       0,
       0,
       0,
-      0,
-      0,
+      1,
+      1,
       0,
       0,
       0,
@@ -89,8 +89,8 @@
     "top_produtos": [
       {
         "nome": "CRYSTAL  ÁGUA MIN C GÁS-500ML",
-        "vendas": 3,
-        "receita": 11.97,
+        "vendas": 4,
+        "receita": 15.96,
         "margem": 30
       },
       {
@@ -98,6 +98,12 @@
         "vendas": 2,
         "receita": 24.98,
         "margem": 46
+      },
+      {
+        "nome": "FRESCA ÁGUA 510ML",
+        "vendas": 2,
+        "receita": 7.98,
+        "margem": 65
       },
       {
         "nome": "PASSATEMPO SABOR CHOCOLATE-130G",
@@ -124,19 +130,36 @@
         "margem": 46
       },
       {
-        "nome": "FRESCA ÁGUA 510ML",
-        "vendas": 1,
-        "receita": 3.99,
-        "margem": 65
-      },
-      {
-        "nome": "TABLETE  BRANCO COM CREME DE AVELÃ",
+        "nome": "MONSTER ENERGY SEM AÇÚCARES",
         "vendas": 1,
         "receita": 13.99,
+        "margem": 46
+      },
+      {
+        "nome": "PÃO BRIOCHE FATIADO",
+        "vendas": 1,
+        "receita": 16.99,
+        "margem": 39
+      },
+      {
+        "nome": "RED BULL",
+        "vendas": 1,
+        "receita": 12.49,
         "margem": 44
       }
     ],
     "analise_margem": [
+      {
+        "nome": "TYPE CABLE 28A",
+        "margem": 75,
+        "tem_custo": true,
+        "giro": 1,
+        "receita": 19.99,
+        "lucro": 15,
+        "hora_pico": "12h",
+        "classificacao": "estrela",
+        "cls_label": "⭐ Prioridade"
+      },
       {
         "nome": "RED BULL ENERGY DRINK COM TAURINA-250ML",
         "margem": 46,
@@ -160,6 +183,39 @@
         "cls_label": "⭐ Prioridade"
       },
       {
+        "nome": "MONSTER ENERGY SEM AÇÚCARES",
+        "margem": 46,
+        "tem_custo": true,
+        "giro": 1,
+        "receita": 13.99,
+        "lucro": 6.5,
+        "hora_pico": "12h",
+        "classificacao": "estrela",
+        "cls_label": "⭐ Prioridade"
+      },
+      {
+        "nome": "FRESCA ÁGUA 510ML",
+        "margem": 65,
+        "tem_custo": true,
+        "giro": 2,
+        "receita": 7.98,
+        "lucro": 5.2,
+        "hora_pico": "5h",
+        "classificacao": "estrela",
+        "cls_label": "⭐ Prioridade"
+      },
+      {
+        "nome": "PASSATEMPO SABOR CHOCOLATE-130G",
+        "margem": 44,
+        "tem_custo": true,
+        "giro": 2,
+        "receita": 9.98,
+        "lucro": 4.4,
+        "hora_pico": "0h",
+        "classificacao": "estrela",
+        "cls_label": "⭐ Prioridade"
+      },
+      {
         "nome": "FRESCOA ÁGUA MINERAL NATURAL SEM GÁS-1,5L",
         "margem": 58,
         "tem_custo": true,
@@ -171,15 +227,26 @@
         "cls_label": "⭐ Prioridade"
       },
       {
-        "nome": "FRESCA ÁGUA 510ML",
-        "margem": 65,
+        "nome": "PÃO BRIOCHE FATIADO",
+        "margem": 39,
         "tem_custo": true,
         "giro": 1,
-        "receita": 3.99,
-        "lucro": 2.6,
-        "hora_pico": "5h",
-        "classificacao": "estrela",
-        "cls_label": "⭐ Prioridade"
+        "receita": 16.99,
+        "lucro": 6.65,
+        "hora_pico": "10h",
+        "classificacao": "volume",
+        "cls_label": "📦 Volume"
+      },
+      {
+        "nome": "IPANEMA QUEIJO PRATO-150G",
+        "margem": 43,
+        "tem_custo": true,
+        "giro": 1,
+        "receita": 14.99,
+        "lucro": 6.5,
+        "hora_pico": "10h",
+        "classificacao": "volume",
+        "cls_label": "📦 Volume"
       },
       {
         "nome": "TABLETE  BRANCO COM CREME DE AVELÃ",
@@ -189,6 +256,17 @@
         "receita": 13.99,
         "lucro": 6.09,
         "hora_pico": "0h",
+        "classificacao": "volume",
+        "cls_label": "📦 Volume"
+      },
+      {
+        "nome": "RED BULL",
+        "margem": 44,
+        "tem_custo": true,
+        "giro": 1,
+        "receita": 12.49,
+        "lucro": 5.5,
+        "hora_pico": "9h",
         "classificacao": "volume",
         "cls_label": "📦 Volume"
       },
@@ -204,23 +282,12 @@
         "cls_label": "📦 Volume"
       },
       {
-        "nome": "PASSATEMPO SABOR CHOCOLATE-130G",
-        "margem": 44,
-        "tem_custo": true,
-        "giro": 2,
-        "receita": 9.98,
-        "lucro": 4.4,
-        "hora_pico": "0h",
-        "classificacao": "volume",
-        "cls_label": "📦 Volume"
-      },
-      {
         "nome": "CRYSTAL  ÁGUA MIN C GÁS-500ML",
         "margem": 30,
         "tem_custo": true,
-        "giro": 3,
-        "receita": 11.97,
-        "lucro": 3.6,
+        "giro": 4,
+        "receita": 15.96,
+        "lucro": 4.8,
         "hora_pico": "5h",
         "classificacao": "volume",
         "cls_label": "📦 Volume"
@@ -230,24 +297,24 @@
     "instalacoes": {
       "soul_brooklin": {
         "nome": "Mercadinho 1",
-        "faturamento": 101.88,
-        "transacoes": 12
+        "faturamento": 170.33,
+        "transacoes": 17
       },
       "minimart": {
         "nome": "Mercadinho 2",
-        "faturamento": 0,
-        "transacoes": 0
+        "faturamento": 17.98,
+        "transacoes": 2
       }
     }
   },
   "semana": {
-    "faturamento": 6890.12,
+    "faturamento": 6976.55,
     "faturamento_delta": 0,
-    "ticket_medio": 10,
+    "ticket_medio": 10.02,
     "ticket_delta": 0,
-    "transacoes": 689,
+    "transacoes": 696,
     "transacoes_delta": 0,
-    "margem_media": 43.5,
+    "margem_media": 43.6,
     "margem_delta": 0,
     "por_hora": [
       35,
@@ -259,11 +326,11 @@
       16,
       3,
       21,
-      19,
-      37,
-      23,
       20,
-      31,
+      39,
+      23,
+      23,
+      32,
       49,
       25,
       51,
@@ -285,10 +352,10 @@
       16,
       3,
       19,
-      19,
-      34,
       20,
+      36,
       20,
+      22,
       29,
       45,
       19,
@@ -314,8 +381,8 @@
       0,
       3,
       3,
-      0,
-      2,
+      1,
+      3,
       4,
       6,
       1,
@@ -342,8 +409,8 @@
       },
       {
         "nome": "CRYSTAL  ÁGUA MIN C GÁS-500ML",
-        "vendas": 41,
-        "receita": 163.59,
+        "vendas": 42,
+        "receita": 167.58,
         "margem": 30
       },
       {
@@ -354,8 +421,8 @@
       },
       {
         "nome": "FRESCA ÁGUA 510ML",
-        "vendas": 17,
-        "receita": 67.83,
+        "vendas": 18,
+        "receita": 71.82,
         "margem": 65
       },
       {
@@ -449,9 +516,20 @@
         "nome": "FRESCA ÁGUA 510ML",
         "margem": 65,
         "tem_custo": true,
-        "giro": 17,
-        "receita": 67.83,
-        "lucro": 44.2,
+        "giro": 18,
+        "receita": 71.82,
+        "lucro": 46.8,
+        "hora_pico": "9h",
+        "classificacao": "estrela",
+        "cls_label": "⭐ Prioridade"
+      },
+      {
+        "nome": "RED BULL",
+        "margem": 44,
+        "tem_custo": true,
+        "giro": 7,
+        "receita": 87.43,
+        "lucro": 38.5,
         "hora_pico": "9h",
         "classificacao": "estrela",
         "cls_label": "⭐ Prioridade"
@@ -490,17 +568,6 @@
         "cls_label": "⭐ Prioridade"
       },
       {
-        "nome": "RED BULL",
-        "margem": 44,
-        "tem_custo": true,
-        "giro": 6,
-        "receita": 74.94,
-        "lucro": 33,
-        "hora_pico": "11h",
-        "classificacao": "estrela",
-        "cls_label": "⭐ Prioridade"
-      },
-      {
         "nome": "RED BULL ENERGY DRINK COM TAURINA-250ML",
         "margem": 46,
         "tem_custo": true,
@@ -508,6 +575,17 @@
         "receita": 62.45,
         "lucro": 29,
         "hora_pico": "0h",
+        "classificacao": "estrela",
+        "cls_label": "⭐ Prioridade"
+      },
+      {
+        "nome": "TYPE CABLE 28A",
+        "margem": 74,
+        "tem_custo": true,
+        "giro": 2,
+        "receita": 37.98,
+        "lucro": 28,
+        "hora_pico": "12h",
         "classificacao": "estrela",
         "cls_label": "⭐ Prioridade"
       },
@@ -530,6 +608,17 @@
         "receita": 55.96,
         "lucro": 26,
         "hora_pico": "15h",
+        "classificacao": "estrela",
+        "cls_label": "⭐ Prioridade"
+      },
+      {
+        "nome": "MONSTER ENERGY SEM AÇÚCARES",
+        "margem": 46,
+        "tem_custo": true,
+        "giro": 4,
+        "receita": 55.96,
+        "lucro": 26,
+        "hora_pico": "12h",
         "classificacao": "estrela",
         "cls_label": "⭐ Prioridade"
       },
@@ -587,52 +676,30 @@
         "hora_pico": "2h",
         "classificacao": "estrela",
         "cls_label": "⭐ Prioridade"
-      },
-      {
-        "nome": "ENERGY MONST GREN",
-        "margem": 50,
-        "tem_custo": true,
-        "giro": 3,
-        "receita": 41.97,
-        "lucro": 21,
-        "hora_pico": "7h",
-        "classificacao": "estrela",
-        "cls_label": "⭐ Prioridade"
-      },
-      {
-        "nome": "KERO COCO ÁGUA DE COCO RECONSTITUÍDA-1L",
-        "margem": 48,
-        "tem_custo": true,
-        "giro": 2,
-        "receita": 41.98,
-        "lucro": 20,
-        "hora_pico": "14h",
-        "classificacao": "estrela",
-        "cls_label": "⭐ Prioridade"
       }
     ],
     "estoque_baixo": [],
     "instalacoes": {
       "soul_brooklin": {
         "nome": "Mercadinho 1",
-        "faturamento": 6378.71,
-        "transacoes": 630
+        "faturamento": 6447.16,
+        "transacoes": 635
       },
       "minimart": {
         "nome": "Mercadinho 2",
-        "faturamento": 511.41,
-        "transacoes": 59
+        "faturamento": 529.39,
+        "transacoes": 61
       }
     }
   },
   "mes": {
-    "faturamento": 46130.83,
+    "faturamento": 46217.26,
     "faturamento_delta": 0,
-    "ticket_medio": 9.99,
+    "ticket_medio": 10,
     "ticket_delta": 0,
-    "transacoes": 4617,
+    "transacoes": 4624,
     "transacoes_delta": 0,
-    "margem_media": 44.1,
+    "margem_media": 44.2,
     "margem_delta": 0,
     "por_hora": [
       221,
@@ -644,11 +711,11 @@
       53,
       78,
       118,
-      160,
-      187,
+      161,
+      189,
       170,
-      211,
-      156,
+      214,
+      157,
       212,
       231,
       250,
@@ -670,10 +737,10 @@
       47,
       68,
       105,
-      151,
-      169,
+      152,
+      171,
       154,
-      187,
+      189,
       141,
       192,
       201,
@@ -699,8 +766,8 @@
       9,
       18,
       16,
-      24,
-      15,
+      25,
+      16,
       20,
       30,
       26,
@@ -733,14 +800,14 @@
       },
       {
         "nome": "CRYSTAL  ÁGUA MIN C GÁS-500ML",
-        "vendas": 193,
-        "receita": 770.07,
+        "vendas": 194,
+        "receita": 774.06,
         "margem": 30
       },
       {
         "nome": "FRESCA ÁGUA 510ML",
-        "vendas": 142,
-        "receita": 566.58,
+        "vendas": 143,
+        "receita": 570.57,
         "margem": 65
       },
       {
@@ -823,9 +890,9 @@
         "nome": "FRESCA ÁGUA 510ML",
         "margem": 65,
         "tem_custo": true,
-        "giro": 142,
-        "receita": 566.58,
-        "lucro": 369.2,
+        "giro": 143,
+        "receita": 570.57,
+        "lucro": 371.8,
         "hora_pico": "0h",
         "classificacao": "estrela",
         "cls_label": "⭐ Prioridade"
@@ -864,6 +931,17 @@
         "cls_label": "⭐ Prioridade"
       },
       {
+        "nome": "RED BULL",
+        "margem": 44,
+        "tem_custo": true,
+        "giro": 31,
+        "receita": 387.19,
+        "lucro": 170.5,
+        "hora_pico": "11h",
+        "classificacao": "estrela",
+        "cls_label": "⭐ Prioridade"
+      },
+      {
         "nome": "BAUDUCCO BOLINHO SABOR GOTAS DE CHOCOLATE-40G",
         "margem": 63,
         "tem_custo": true,
@@ -882,17 +960,6 @@
         "receita": 382.72,
         "lucro": 167.2,
         "hora_pico": "20h",
-        "classificacao": "estrela",
-        "cls_label": "⭐ Prioridade"
-      },
-      {
-        "nome": "RED BULL",
-        "margem": 44,
-        "tem_custo": true,
-        "giro": 30,
-        "receita": 374.7,
-        "lucro": 165,
-        "hora_pico": "11h",
         "classificacao": "estrela",
         "cls_label": "⭐ Prioridade"
       },
@@ -1000,18 +1067,18 @@
     "instalacoes": {
       "soul_brooklin": {
         "nome": "Mercadinho 1",
-        "faturamento": 41634.09,
-        "transacoes": 4071
+        "faturamento": 41702.54,
+        "transacoes": 4076
       },
       "minimart": {
         "nome": "Mercadinho 2",
-        "faturamento": 4496.74,
-        "transacoes": 546
+        "faturamento": 4514.72,
+        "transacoes": 548
       }
     }
   },
   "todas": {
-    "faturamento": 80958.6,
+    "faturamento": 80990.1,
     "faturamento_delta": 0,
     "ticket_medio": 10.12,
     "ticket_delta": 0,
@@ -1029,11 +1096,11 @@
       106,
       132,
       202,
-      262,
-      300,
+      263,
+      302,
       249,
-      347,
-      294,
+      350,
+      295,
       351,
       408,
       369,
@@ -1042,7 +1109,7 @@
       641,
       741,
       568,
-      576,
+      569,
       475
     ],
     "por_hora_soul": [
@@ -1055,10 +1122,10 @@
       94,
       121,
       177,
-      245,
-      279,
+      246,
+      281,
       227,
-      314,
+      316,
       268,
       320,
       363,
@@ -1068,7 +1135,7 @@
       589,
       667,
       516,
-      530,
+      523,
       417
     ],
     "por_hora_mini": [
@@ -1084,8 +1151,8 @@
       17,
       21,
       22,
-      33,
-      26,
+      34,
+      27,
       31,
       45,
       30,
@@ -1100,14 +1167,14 @@
     "top_produtos": [
       {
         "nome": "FRESCOA ÁGUA MINERAL NATURAL SEM GÁS-1,5L",
-        "vendas": 714,
-        "receita": 4276.86,
+        "vendas": 713,
+        "receita": 4270.87,
         "margem": 58
       },
       {
         "nome": "CRYSTAL  ÁGUA MIN C GÁS-500ML",
-        "vendas": 348,
-        "receita": 1388.52,
+        "vendas": 346,
+        "receita": 1380.54,
         "margem": 30
       },
       {
@@ -1124,8 +1191,8 @@
       },
       {
         "nome": "FRESCA ÁGUA 510ML",
-        "vendas": 238,
-        "receita": 949.62,
+        "vendas": 239,
+        "receita": 953.61,
         "margem": 65
       },
       {
@@ -1164,9 +1231,9 @@
         "nome": "FRESCOA ÁGUA MINERAL NATURAL SEM GÁS-1,5L",
         "margem": 58,
         "tem_custo": true,
-        "giro": 714,
-        "receita": 4276.86,
-        "lucro": 2499,
+        "giro": 713,
+        "receita": 4270.87,
+        "lucro": 2495.5,
         "hora_pico": "20h",
         "classificacao": "estrela",
         "cls_label": "⭐ Prioridade"
@@ -1208,9 +1275,9 @@
         "nome": "FRESCA ÁGUA 510ML",
         "margem": 65,
         "tem_custo": true,
-        "giro": 238,
-        "receita": 949.62,
-        "lucro": 618.8,
+        "giro": 239,
+        "receita": 953.61,
+        "lucro": 621.4,
         "hora_pico": "0h",
         "classificacao": "estrela",
         "cls_label": "⭐ Prioridade"
@@ -1348,6 +1415,17 @@
         "cls_label": "⭐ Prioridade"
       },
       {
+        "nome": "MONSTER ENERGY SEM AÇÚCARES",
+        "margem": 46,
+        "tem_custo": true,
+        "giro": 28,
+        "receita": 391.72,
+        "lucro": 182,
+        "hora_pico": "11h",
+        "classificacao": "estrela",
+        "cls_label": "⭐ Prioridade"
+      },
+      {
         "nome": "PRINGLES ORIGINAL",
         "margem": 46,
         "tem_custo": true,
@@ -1368,39 +1446,28 @@
         "hora_pico": "20h",
         "classificacao": "estrela",
         "cls_label": "⭐ Prioridade"
-      },
-      {
-        "nome": "ESCOVA DE DENTE NAVY",
-        "margem": 81,
-        "tem_custo": true,
-        "giro": 24,
-        "receita": 215.76,
-        "lucro": 175.68,
-        "hora_pico": "23h",
-        "classificacao": "estrela",
-        "cls_label": "⭐ Prioridade"
       }
     ],
     "estoque_baixo": [],
     "instalacoes": {
       "soul_brooklin": {
         "nome": "Mercadinho 1",
-        "faturamento": 74339.69,
-        "transacoes": 7179
+        "faturamento": 74353.21,
+        "transacoes": 7177
       },
       "minimart": {
         "nome": "Mercadinho 2",
-        "faturamento": 6618.91,
-        "transacoes": 821
+        "faturamento": 6636.89,
+        "transacoes": 823
       }
     }
   },
   "categorias_mes": [
     {
       "nome": "Águas",
-      "lucro": 1926.7,
-      "receita": 3232.13,
-      "giro": 587,
+      "lucro": 1929.3,
+      "receita": 3236.12,
+      "giro": 588,
       "margem_media": 62,
       "n_produtos": 2,
       "top3": [
@@ -1412,9 +1479,9 @@
         },
         {
           "nome": "FRESCA ÁGUA 510ML",
-          "lucro": 369.2,
+          "lucro": 371.8,
           "margem": 65,
-          "giro": 142
+          "giro": 143
         }
       ]
     },
@@ -1476,9 +1543,9 @@
     },
     {
       "nome": "Energéticos",
-      "lucro": 506.8,
-      "receita": 1090.15,
-      "giro": 85,
+      "lucro": 512.3,
+      "receita": 1102.64,
+      "giro": 86,
       "margem_media": 47,
       "n_produtos": 3,
       "top3": [
@@ -1490,9 +1557,9 @@
         },
         {
           "nome": "RED BULL",
-          "lucro": 165,
+          "lucro": 170.5,
           "margem": 44,
-          "giro": 30
+          "giro": 31
         },
         {
           "nome": "ENERGY MONST GREN",
@@ -1730,20 +1797,20 @@
     {
       "manufacturer_id": 3301671,
       "nome": "FRESCOA",
-      "receita": 3232.13,
-      "custo": 1305.43,
-      "lucro": 1926.7,
+      "receita": 3236.12,
+      "custo": 1306.82,
+      "lucro": 1929.3,
       "margem": 60,
       "margem_parcial": null,
       "pct_com_custo": 100,
-      "giro": 587,
+      "giro": 588,
       "produtos": [
         {
           "nome": "FRESCA ÁGUA 510ML",
-          "qtd": 142,
-          "receita": 566.58,
-          "custo": 197.38,
-          "lucro": 369.2,
+          "qtd": 143,
+          "receita": 570.57,
+          "custo": 198.77,
+          "lucro": 371.8,
           "margem": 65
         },
         {
@@ -3024,14 +3091,22 @@
     {
       "manufacturer_id": 3301670,
       "nome": "RED BULL",
-      "receita": 954.24,
-      "custo": 525.44,
-      "lucro": 428.8,
+      "receita": 966.73,
+      "custo": 532.43,
+      "lucro": 434.3,
       "margem": 45,
       "margem_parcial": null,
       "pct_com_custo": 100,
-      "giro": 76,
+      "giro": 77,
       "produtos": [
+        {
+          "nome": "RED BULL",
+          "qtd": 31,
+          "receita": 387.19,
+          "custo": 216.69,
+          "lucro": 170.5,
+          "margem": 44
+        },
         {
           "nome": "RED BULL ENERGY DRINK COM TAURINA-250ML",
           "qtd": 36,
@@ -3041,20 +3116,73 @@
           "margem": 46
         },
         {
-          "nome": "RED BULL",
-          "qtd": 30,
-          "receita": 374.7,
-          "custo": 209.7,
-          "lucro": 165,
-          "margem": 44
-        },
-        {
           "nome": "RED BULL SUGARFREE- 250ML",
           "qtd": 10,
           "receita": 129.9,
           "custo": 74.9,
           "lucro": 55,
           "margem": 42
+        }
+      ]
+    },
+    {
+      "manufacturer_id": 4209578,
+      "nome": "NORAC",
+      "receita": 874.4,
+      "custo": 517.92,
+      "lucro": 356.48,
+      "margem": 41,
+      "margem_parcial": null,
+      "pct_com_custo": 100,
+      "giro": 60,
+      "produtos": [
+        {
+          "nome": "PÃO BRIOCHE FATIADO",
+          "qtd": 13,
+          "receita": 220.87,
+          "custo": 134.42,
+          "lucro": 86.45,
+          "margem": 39
+        },
+        {
+          "nome": "PÃO DE LEITE",
+          "qtd": 22,
+          "receita": 285.78,
+          "custo": 167.2,
+          "lucro": 118.58,
+          "margem": 41
+        },
+        {
+          "nome": "MADELEINE TRAD RECHEADA CHOCOLATE",
+          "qtd": 5,
+          "receita": 69.95,
+          "custo": 39.5,
+          "lucro": 30.45,
+          "margem": 44
+        },
+        {
+          "nome": "WRAP FRANGO",
+          "qtd": 12,
+          "receita": 179.88,
+          "custo": 98.16,
+          "lucro": 81.72,
+          "margem": 45
+        },
+        {
+          "nome": "BRIOCHE PADERRI TRANÇADO À MÃO - 350G",
+          "qtd": 6,
+          "receita": 89.94,
+          "custo": 62.04,
+          "lucro": 27.9,
+          "margem": 31
+        },
+        {
+          "nome": "SANDUÍCHE CREMOSO FRANGO",
+          "qtd": 2,
+          "receita": 27.98,
+          "custo": 16.6,
+          "lucro": 11.38,
+          "margem": 41
         }
       ]
     },
@@ -3116,67 +3244,6 @@
           "custo": 5.9,
           "lucro": 6.09,
           "margem": 51
-        }
-      ]
-    },
-    {
-      "manufacturer_id": 4209578,
-      "nome": "NORAC",
-      "receita": 857.41,
-      "custo": 507.58,
-      "lucro": 349.83,
-      "margem": 41,
-      "margem_parcial": null,
-      "pct_com_custo": 100,
-      "giro": 59,
-      "produtos": [
-        {
-          "nome": "PÃO DE LEITE",
-          "qtd": 22,
-          "receita": 285.78,
-          "custo": 167.2,
-          "lucro": 118.58,
-          "margem": 41
-        },
-        {
-          "nome": "PÃO BRIOCHE FATIADO",
-          "qtd": 12,
-          "receita": 203.88,
-          "custo": 124.08,
-          "lucro": 79.8,
-          "margem": 39
-        },
-        {
-          "nome": "MADELEINE TRAD RECHEADA CHOCOLATE",
-          "qtd": 5,
-          "receita": 69.95,
-          "custo": 39.5,
-          "lucro": 30.45,
-          "margem": 44
-        },
-        {
-          "nome": "WRAP FRANGO",
-          "qtd": 12,
-          "receita": 179.88,
-          "custo": 98.16,
-          "lucro": 81.72,
-          "margem": 45
-        },
-        {
-          "nome": "BRIOCHE PADERRI TRANÇADO À MÃO - 350G",
-          "qtd": 6,
-          "receita": 89.94,
-          "custo": 62.04,
-          "lucro": 27.9,
-          "margem": 31
-        },
-        {
-          "nome": "SANDUÍCHE CREMOSO FRANGO",
-          "qtd": 2,
-          "receita": 27.98,
-          "custo": 16.6,
-          "lucro": 11.38,
-          "margem": 41
         }
       ]
     },
@@ -3289,20 +3356,20 @@
     {
       "manufacturer_id": 3312059,
       "nome": "CRYSTAL",
-      "receita": 770.07,
-      "custo": 538.47,
-      "lucro": 231.6,
+      "receita": 774.06,
+      "custo": 541.26,
+      "lucro": 232.8,
       "margem": 30,
       "margem_parcial": null,
       "pct_com_custo": 100,
-      "giro": 193,
+      "giro": 194,
       "produtos": [
         {
           "nome": "CRYSTAL  ÁGUA MIN C GÁS-500ML",
-          "qtd": 193,
-          "receita": 770.07,
-          "custo": 538.47,
-          "lucro": 231.6,
+          "qtd": 194,
+          "receita": 774.06,
+          "custo": 541.26,
+          "lucro": 232.8,
           "margem": 30
         }
       ]
@@ -3310,20 +3377,20 @@
     {
       "manufacturer_id": 4100823,
       "nome": "MONSTER",
-      "receita": 671.52,
-      "custo": 344.52,
-      "lucro": 327,
+      "receita": 685.51,
+      "custo": 352.01,
+      "lucro": 333.5,
       "margem": 49,
       "margem_parcial": null,
       "pct_com_custo": 100,
-      "giro": 48,
+      "giro": 49,
       "produtos": [
         {
           "nome": "MONSTER ENERGY SEM AÇÚCARES",
-          "qtd": 7,
-          "receita": 97.93,
-          "custo": 52.43,
-          "lucro": 45.5,
+          "qtd": 8,
+          "receita": 111.92,
+          "custo": 59.92,
+          "lucro": 52,
           "margem": 46
         },
         {
@@ -3429,28 +3496,28 @@
     {
       "manufacturer_id": 5928560,
       "nome": "IPANEMA",
-      "receita": 509.66,
-      "custo": 288.66,
-      "lucro": 221,
+      "receita": 524.65,
+      "custo": 297.15,
+      "lucro": 227.5,
       "margem": 43,
       "margem_parcial": null,
       "pct_com_custo": 100,
-      "giro": 34,
+      "giro": 35,
       "produtos": [
+        {
+          "nome": "IPANEMA QUEIJO PRATO-150G",
+          "qtd": 19,
+          "receita": 284.81,
+          "custo": 161.31,
+          "lucro": 123.5,
+          "margem": 43
+        },
         {
           "nome": "IPANEMA  QUEIJO MUSSARELA-150G",
           "qtd": 16,
           "receita": 239.84,
           "custo": 135.84,
           "lucro": 104,
-          "margem": 43
-        },
-        {
-          "nome": "IPANEMA QUEIJO PRATO-150G",
-          "qtd": 18,
-          "receita": 269.82,
-          "custo": 152.82,
-          "lucro": 117,
           "margem": 43
         }
       ]
@@ -4977,6 +5044,27 @@
       ]
     },
     {
+      "manufacturer_id": 3316761,
+      "nome": "EXOCELL",
+      "receita": 57.97,
+      "custo": 14.97,
+      "lucro": 43,
+      "margem": 74,
+      "margem_parcial": null,
+      "pct_com_custo": 100,
+      "giro": 3,
+      "produtos": [
+        {
+          "nome": "TYPE CABLE 28A",
+          "qtd": 3,
+          "receita": 57.97,
+          "custo": 14.97,
+          "lucro": 43,
+          "margem": 74
+        }
+      ]
+    },
+    {
       "manufacturer_id": 3301606,
       "nome": "P&G",
       "receita": 55.98,
@@ -5215,27 +5303,6 @@
           "custo": 20.23,
           "lucro": 18.2,
           "margem": 47
-        }
-      ]
-    },
-    {
-      "manufacturer_id": 3316761,
-      "nome": "EXOCELL",
-      "receita": 37.98,
-      "custo": 9.98,
-      "lucro": 28,
-      "margem": 74,
-      "margem_parcial": null,
-      "pct_com_custo": 100,
-      "giro": 2,
-      "produtos": [
-        {
-          "nome": "TYPE CABLE 28A",
-          "qtd": 2,
-          "receita": 37.98,
-          "custo": 9.98,
-          "lucro": 28,
-          "margem": 74
         }
       ]
     },
@@ -5748,7 +5815,7 @@
     {
       "tipo": "positivo",
       "titulo": "🏆 Águas é sua categoria mais lucrativa",
-      "texto": "Gerou R$ 1926.70 de lucro em junho com margem média de 62%. Garanta sempre o estoque desta categoria."
+      "texto": "Gerou R$ 1929.30 de lucro em junho com margem média de 62%. Garanta sempre o estoque desta categoria."
     },
     {
       "tipo": "positivo",
@@ -5763,7 +5830,7 @@
     {
       "tipo": "info",
       "titulo": "🏪 Mercadinho 1 representa 90% do faturamento",
-      "texto": "Soul Brooklin: R$ 41634.09 (4071 transações) · Minimart: R$ 4496.74 (546 transações)."
+      "texto": "Soul Brooklin: R$ 41702.54 (4076 transações) · Minimart: R$ 4514.72 (548 transações)."
     },
     {
       "tipo": "info",
@@ -6090,6 +6157,6 @@
   "total_buscado": 8000,
   "produtos_com_custo": 1328,
   "total_fabricantes_mapeados": 329,
-  "atualizado_em": "2026-12-30T11:01:18.076Z",
-  "atualizado_brt": "2026-12-30 08:01"
+  "atualizado_em": "2026-12-30T17:00:49.858Z",
+  "atualizado_brt": "2026-12-30 14:00"
 }
